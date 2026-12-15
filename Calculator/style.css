@@ -1,0 +1,39 @@
+*,::before,*::after{
+    box-sizing: border-box;
+
+}
+body{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+button{
+    background-color: rgba(180, 161, 54, 0.627);
+    border: none;
+    border-radius: 0.9rem;
+    color: rgb(44, 41, 41);
+    cursor: pointer;
+    transition: 0.4s;
+    padding: 0.5rem;
+    margin: 0.3rem;
+}
+button:hover{
+    opacity: 0.9;
+}
+#plus{
+    background-color:rgba(9, 101, 9, 0.619) ;
+}
+#minus{
+    background-color: rgba(170, 17, 17, 0.522);
+}
+#times{
+    background-color: rgb(247, 188, 111);
+}
+.paragraph{
+    font-style: italic;
+    font-size: 1.3rem;
+}
+.explication{
+    border:solid 2px gold;
+    border-radius: 0.7rem;
+    width: fit-content;
+    padding: 0.3rem;
+}

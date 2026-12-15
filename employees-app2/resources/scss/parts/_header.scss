@@ -1,0 +1,13 @@
+header{
+    nav{
+        background-color: $main-color;
+        display: flex;
+        padding: 2rem;
+        justify-content: space-between;
+        border-radius: $radius;
+        a{
+            color: white;
+        }
+    }
+    
+}

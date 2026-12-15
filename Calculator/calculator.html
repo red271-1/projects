@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Calculator</title>
+</head>
+
+<body>
+    <h1 id="title">Calculator</h1>
+    <div>
+
+    </div>
+    <div>
+        <button onclick="console.log (calculation+='1');">1</button>
+        <button onclick="console.log(calculation+='2');">2</button>
+        <button onclick="console.log(calculation+='3');">3</button>
+        <button id="plus" onclick="console.log(calculation += '+');">+</button>
+    </div>
+    <div> <button onclick="console.log(calculation+='4');">4</button>
+        <button onclick="console.log(calculation+='5');">5</button>
+        <button onclick="console.log(calculation+='6');">6</button>
+        <button id="minus" onclick="console.log(calculation += '-');">-</button>
+    </div>
+    <div>
+        <button onclick="console.log(calculation+='7');">7</button>
+        <button onclick="console.log(calculation+='8');">8</button>
+        <button onclick="console.log(calculation+='9');">9</button>
+        <button id="times" onclick="console.log(calculation += '*');">*</button>
+    </div>
+
+    <div>
+        <button onclick="console.log(calculation += '0');">0</button>
+        <button onclick="console.log(calculation += '.');">.</button>
+        <button id="equal" onclick="console.log(calculation = eval(calculation));">=</button>
+        <button id="cleared" onclick="calculation = ''
+        console.log('cleared')">cleared</button>
+        ;
+    </div>
+    <p class="paragraph">
+        The display is in the console 
+    </p>
+    <div class="explication">Click droit  ->  Inspecter  ->  Console  </p>
+
+    <script>
+        let calculation = '';
+
+    </script>
+</body>
+
+</html>
