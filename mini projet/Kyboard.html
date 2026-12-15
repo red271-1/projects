@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/Boutique.css">
+    <style>
+        #scroll-top {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 40px;
+            height: 40px;
+            position: fixed;
+            padding-bottom: 1rem;
+            right: 4px;
+            bottom: 4px;
+            background-color: #a200ff;
+            color: white;
+            border-radius: 50%;
+            font-size: 1rem;
+            cursor: pointer;
+            z-index: 1000;
+            margin-right: 1.5rem;
+            margin-bottom: 2rem;
+
+        }
+    </style>
+    <title>Keyboard</title>
+</head>
+
+<body>
+    <div id="scrollIndicator" class="scrollIndicator"></div>
+    <div class="panierMenu"><i id="iconRemove" class="fa-solid fa-xmark"></i>
+        <h1 data-key="YourPanier" class="Yourpanier">Your Panier</h1>
+        <h1 id="containerPanier"></h1>
+    </div>
+    <div id="allBody2">
+        <header class="parentNavBar">
+            <i class="fa-solid fa-bars" id="burger-on"></i>
+            <nav class="navbar">
+                <div data-aos="fade-down" data-aos-duration="2000" class="menu">
+                    <i class="fa-solid fa-x" id="burger-off"></i>
+                    <div>
+                        <h1><span>G-</span>TECH</h1>
+                    </div>
+                    <div class="lang-switch">
+                        <button id="lang-btn">AR</button>
+                    </div>
+                    <a data-key="nav_home" href="Accueil.html">Home</a>
+                    <a data-key="nav_shop" class="boutiqueMenu" href="Boutique.html">Shop</a>
+                    <a data-key="nav_builder" href="builder.html">Pc builder</a>
+                    <a data-key="nav_about" href="about.html">About</a>
+                    <a data-key="nav_contact" href="contact.html">Contact</a>
+                </div>
+            </nav>
+            <div class="panier">
+                <i id="panier" class="fa-solid fa-cart-shopping"></i>
+            </div>
+
+        </header>
+        <div id="scroll-top">
+            <i class="fa-solid fa-angle-up"></i>
+        </div>
+
+
+
+        <div class="cardProcesseur">
+            <div class="product-card">
+                <img class="product-img" src="photo.fichier/a820aea929194fe98a126caeeffac566-1006.webp"
+                    alt="imgProcesseeur">
+                <hr>
+                <h3 class="product-title" data-key="kb_redragon_k552">Redragon K552</h3>
+                <h1 class="product-price">450 MAD</h1>
+                <p data-key="desc_kb_redragon_k552">Redragon K552 RGB | 100% | Mechanical Blue Switches</p>
+                <button class="buttonAcessoire btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+            </div>
+            <div class="product-card">
+                <img class="product-img" src="photo.fichier/maxsize(800x800).png" alt="imgProcesseeur">
+                <hr>
+                <h3 class="product-title" data-key="kb_steelseries_apex5">SteelSeries Apex 5</h3>
+                <h1 class="product-price">1.000 MAD</h1>
+                <p data-key="desc_kb_steelseries_apex5">SteelSeries Apex 5 | 100% | Hybrid Mechanical | RGB</p>
+                <button class="buttonAcessoire btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+            </div>
+            <div class="product-card">
+                <img class="product-img" src="photo.fichier/redragonk552.webp" alt="imgProcesseeur">
+                <hr>
+                <h3 class="product-title" data-key="kb_corsair_k70">Corsair K70 kyboard</h3>
+                <h1 class="product-price">1.700 MAD</h1>
+                <p data-key="desc_kb_corsair_k70">Corsair K70 RGB PRO | Cherry MX | PBT</p>
+                <button class="buttonAcessoire btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+            </div>
+            <div class="product-card">
+                <img class="product-img" src="photo.fichier/razer Kyboard.png" alt="imgProcesseeur">
+                <hr>
+                <h3 class="product-title" data-key="kb_razer_v3_pro">Razer kyboard V3 Pro</h3>
+                <h1 class="product-price">250 MAD</h1>
+                <p data-key="desc_kb_razer_v3_pro">Razer Huntsman V3 Pro | Analog Optical | Rapid</p>
+                <button class="buttonAcessoire btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+            </div>
+
+            <div class="product-card">
+                <img class="product-img" src="photo.fichier/bdc3f08562a94e988898c0f520f82b19-2858.webp"
+                    alt="imgProcesseeur">
+                <hr>
+                <h3 class="product-title" data-key="kb_redragon_fizz_300">Redragon K617 Fizz</h3>
+                <h1 class="product-price">300 MAD</h1>
+                <p data-key="desc_kb_redragon_fizz_300">Redragon K617 Fizz | Blue Switches | TKL</p>
+                <button class="buttonAcessoire btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+            </div>
+            <div class="product-card">
+                <img class="product-img" src="photo.fichier/shieKyboard.webp" alt="imgProcesseeur">
+                <hr>
+                <h3 class="product-title" data-key="kb_redragon_k630">Redragon K630</h3>
+                <h1 class="product-price">1.000 MAD</h1>
+                <p data-key="desc_kb_redragon_k630">Redragon K630 RGB | Blue Switches | TKL</p>
+                <button class="buttonAcessoire btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+            </div>
+            <div class="product-card">
+                <img class="product-img" src="photo.fichier/readragon11111111222.png" alt="imgProcesseeur">
+                <hr>
+                <h3 class="product-title" data-key="kb_hyperx_alloy">HyperX Alloy TKL</h3>
+                <h1 class="product-price">1.000 MAD</h1>
+                <p data-key="desc_kb_hyperx_alloy">HyperX Alloy | Red Switches | TKL 80%</p>
+                <button class="buttonAcessoire btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+            </div>
+            <div class="product-card">
+                <img class="product-img" src="photo.fichier/kyb8.png" alt="imgProcesseeur">
+                <hr>
+                <h3 class="product-title" data-key="kb_redragon_fizz_900">Readragon K617 60%</h3>
+                <h1 class="product-price">900 MAD</h1>
+                <p data-key="desc_kb_redragon_fizz_900">Redragon K617 Fizz | Aqua Switches (Brown-like)</p>
+                <button class="buttonAcessoire btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+            </div>
+            <div class="product-card">
+                <img class="product-img" src="photo.fichier/kyb1.png" alt="imgProcesseeur">
+                <hr>
+                <h3 class="product-title" data-key="kb_steelseries_apex">SteelSeries Apex</h3>
+                <h1 class="product-price">450 MAD</h1>
+                <p data-key="desc_kb_steelseries_apex">SteelSeries Apex 4 | Hybrid Mechanical | RGB</p>
+                <button class="buttonAcessoire btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+            </div>
+            <div class="product-card">
+                <img class="product-img" src="photo.fichier/bdc3f08562a94e988898c0f520f82b19-2858.webp"
+                    alt="imgProcesseeur">
+                <hr>
+                <h3 class="product-title" data-key="kb_logitech_g715">Logitech G715</h3>
+                <h1 class="product-price">1.000 MAD</h1>
+                <p data-key="desc_kb_logitech_g715">Logitech G715 Wireless | Brown Switches | RGB</p>
+                <button class="buttonAcessoire btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+            </div>
+            <div class="product-card">
+                <img class="product-img" src="photo.fichier/K70_RGB_PRO_PBT_01.avif" alt="imgProcesseeur">
+                <hr>
+                <h3 class="product-title" data-key="mouse_razer_deathadder_v2_high">Razer DeathAdder</h3>
+                <h1 class="product-price">1.700 MAD</h1>
+                <p data-key="desc_mouse_razer_deathadder_v2_high">Razer DeathAdder V2 | Cherry MX | PBT</p>
+                <button class="buttonAcessoire btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+            </div>
+            <div class="product-card">
+                <img class="product-img" src="photo.fichier/kyb2.png" alt="imgProcesseeur">
+                <hr>
+                <h3 class="product-title" data-key="headset_logitech_g435_high">Logitech G435</h3>
+                <h1 class="product-price">1.800 MAD</h1>
+                <p data-key="desc_headset_logitech_g435_high">Logitech G435 Lightspeed | Wireless | Dolby Atmos</p>
+                <button class="buttonAcessoire btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+            </div>
+
+            <div class="product-card">
+                <img class="product-img" src="photo.fichier/kyb3.png" alt="imgProcesseeur">
+                <hr>
+                <h3 class="product-title" data-key="mouse_xtrmlab_vortex">XTRMLAB Vortex</h3>
+                <h1 class="product-price">300 MAD</h1>
+                <p data-key="desc_mouse_xtrmlab_vortex">XTRMLAB Vortex | 8K DPI | RGB 75% Browen Swsitches</p>
+                <button class="buttonAcessoire btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+            </div>
+            <div class="product-card">
+                <img class="product-img" src="photo.fichier/kyb4.png" alt="imgProcesseeur">
+                <hr>
+                <h3 class="product-title" data-key="mouse_xtrmlab_scope">XTRMLAB Scope</h3>
+                <h1 class="product-price">600 MAD</h1>
+                <p data-key="desc_mouse_xtrmlab_scope">XTRMLAB Scope | 20K Optical | Ergonomic</p>
+                <button class="buttonAcessoire btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+            </div>
+            <div class="product-card">
+                <img class="product-img" src="photo.fichier/kyb5.png" alt="imgProcesseeur">
+                <hr>
+                <h3 class="product-title" data-key="kb_xtrmlab_xgc">XTRMLAB XGC</h3>
+                <h1 class="product-price">500 MAD</h1>
+                <p data-key="desc_kb_xtrmlab_xgc">XTRMLAB XGC | Lightweight red switches 60%</p>
+                <button class="buttonAcessoire btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+            </div>
+            <div class="product-card">
+                <img class="product-img" src="photo.fichier/kyb6.png" alt="imgProcesseeur">
+                <hr>
+                <h3 class="product-title" data-key="mouse_xtrmlab_matrix">XTRMLAB Matrix</h3>
+                <h1 class="product-price">800 MAD</h1>
+                <p data-key="desc_mouse_xtrmlab_matrix">XTRMLAB Matrix | 8K DPI | RGB 60% Blue switches magnetique</p>
+                <button class="buttonAcessoire btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+            </div>
+        </div>
+
+        <footer class="main-footer">
+            <div class="footer-content">
+                <div class="footer-section about">
+                    <h2 class="footer-logo"><span class="g-letter">G</span>-TECH</h2>
+                    <p data-key="footer_desc">Your ultimate destination for high-performance gaming PCs and premium
+                        accessories.</p>
+                    <div class="socials">
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#"><i class="fa-brands fa-discord"></i></a>
+                        <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section links">
+                    <h3 data-key="footer_links_title">Quick Links</h3>
+                    <ul>
+                        <li><a data-key="nav_home" href="Accueil.html">Home</a></li>
+                        <li><a data-key="nav_shop" href="Boutique.html">Shop</a></li>
+                        <li><a data-key="nav_builder" href="builder.html">Build PC</a></li>
+                        <li><a data-key="nav_about" href="about.html">About</a></li>
+                        <li><a data-key="nav_contact" href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section contact">
+                    <h3 data-key="footer_contact_title">Contact Us</h3>
+                    <p><i class="fa-solid fa-location-dot"></i><span> Oujda, Morocco</span></p>
+                    <p><i class="fa-solid fa-envelope"></i> contact@g-tech.ma</p>
+                    <p><i class="fa-solid fa-phone"></i> +212 600-000000</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 G-Tech | Designed by Oussama Jbari & Reda Ramadi</p>
+            </div>
+        </footer>
+
+
+        <script src="js/main2.js"></script>
+
+        <script>
+            const langData = {
+                en: {
+                    nav_home: "Home",
+                    nav_shop: "Shop",
+                    nav_builder: "Pc builder",
+                    nav_about: "About",
+                    nav_contact: "Contact",
+                    lang_btn: "AR",
+
+                    kb_redragon_k552: "Redragon K552",
+                    desc_kb_redragon_k552: "Redragon K552 RGB | 100% | Mechanical Blue Switches",
+                    kb_steelseries_apex5: "SteelSeries Apex 5",
+                    desc_kb_steelseries_apex5: "SteelSeries Apex 5 | 100% | Hybrid Mechanical | RGB",
+                    kb_corsair_k70: "Corsair K70 Keyboard",
+                    desc_kb_corsair_k70: "Corsair K70 RGB PRO | Cherry MX | PBT",
+                    kb_razer_v3_pro: "Razer Keyboard V3 Pro",
+                    desc_kb_razer_v3_pro: "Razer Huntsman V3 Pro | Analog Optical | Rapid",
+                    kb_redragon_fizz_300: "Redragon K617 Fizz",
+                    desc_kb_redragon_fizz_300: "Redragon K617 Fizz | Blue Switches | TKL",
+                    kb_redragon_k630: "Redragon K630",
+                    desc_kb_redragon_k630: "Redragon K630 RGB | Blue Switches | TKL",
+                    kb_hyperx_alloy: "HyperX Alloy TKL",
+                    desc_kb_hyperx_alloy: "HyperX Alloy | Red Switches | TKL 80%",
+                    kb_redragon_fizz_900: "Redragon K617 60%",
+                    desc_kb_redragon_fizz_900: "Redragon K617 Fizz | Aqua Switches (Brown-like)",
+                    kb_steelseries_apex: "SteelSeries Apex",
+                    desc_kb_steelseries_apex: "SteelSeries Apex 4 | Hybrid Mechanical | RGB",
+                    kb_logitech_g715: "Logitech G715",
+                    desc_kb_logitech_g715: "Logitech G715 Wireless | Brown Switches | RGB",
+
+                    kb_hyperx_alloy: "HyperX Alloy TKL",
+                    desc_kb_hyperx_alloy: "HyperX Alloy | Red Switches | TKL 80%",
+                    kb_redragon_fizz_900: "Redragon K617 60%",
+                    desc_kb_redragon_fizz_900: "Redragon K617 Fizz | Aqua Switches (Brown-like)",
+                    kb_steelseries_apex: "SteelSeries Apex",
+                    desc_kb_steelseries_apex: "SteelSeries Apex 4 | Hybrid Mechanical | RGB",
+                    kb_logitech_g715: "Logitech G715",
+                    desc_kb_logitech_g715: "Logitech G715 Wireless | Brown Switches | RGB",
+                    mouse_razer_deathadder_v2_high: "Razer DeathAdder",
+                    desc_mouse_razer_deathadder_v2_high: "Razer DeathAdder V2 | Cherry MX | PBT",
+                    headset_logitech_g435_high: "Logitech G435",
+                    desc_headset_logitech_g435_high: "Logitech G435 Lightspeed | Wireless | Dolby Atmos",
+                    mouse_xtrmlab_vortex: "XTRMLAB Vortex",
+                    desc_mouse_xtrmlab_vortex: "XTRMLAB Vortex | 8K DPI | RGB 75% Brown Switches",
+
+
+                    mouse_xtrmlab_scope: "XTRMLAB Scope",
+                    desc_mouse_xtrmlab_scope: "XTRMLAB Scope | 20K Optical | Ergonomic",
+                    kb_xtrmlab_xgc: "XTRMLAB XGC",
+                    desc_kb_xtrmlab_xgc: "XTRMLAB XGC | Lightweight red switches 60%",
+                    mouse_xtrmlab_matrix: "XTRMLAB Matrix",
+                    desc_mouse_xtrmlab_matrix: "XTRMLAB Matrix | 8K DPI | RGB 60% Blue Magnetic Switches",
+
+                    footer_desc: "Your ultimate destination for high-performance gaming PCs and premium accessories.",
+                    footer_links_title: "Quick Links",
+                    footer_home: "Home",
+                    footer_shop: "Shop",
+                    footer_builder: "Build PC",
+                    footer_support: "Support",
+                    footer_contact_title: "Contact Us",
+                    footer_location: " Oujda, Morocco",
+                    footer_credits: "© 2026 G-Tech | Designed by Oussama Jbari & Reda Ramadi",
+                },
+                ar: {
+                    nav_home: "الرئيسية",
+                    nav_shop: "المتجر",
+                    nav_builder: "بناء الكمبيوتر",
+                    nav_about: "عنّا",
+                    nav_contact: "اتصل بنا",
+                    lang_btn: "AR",
+
+                    kb_redragon_k552: "ريدراغون K552",
+                    desc_kb_redragon_k552: "ريدراغون K552 RGB | حجم كامل 100% | سويتشات زرقاء ميكانيكية",
+
+                    kb_steelseries_apex5: "ستيل سيريز أيبكس 5",
+                    desc_kb_steelseries_apex5: "ستيل سيريز أيبكس 5 | حجم 100% | ميكانيكال هجين | إضاءة RGB",
+
+                    kb_corsair_k70: "لوحة مفاتيح كورسير K70",
+                    desc_kb_corsair_k70: "كورسير K70 RGB PRO | سويتشات Cherry MX | أغطية PBT",
+
+                    kb_razer_v3_pro: "لوحة مفاتيح ريزر V3 برو",
+                    desc_kb_razer_v3_pro: "ريزر هانتسمان V3 برو | أوبتيكال تناظري | استجابة فائقة السرعة",
+
+                    kb_redragon_fizz_300: "ريدراغون K617 فيز",
+                    desc_kb_redragon_fizz_300: "ريدراغون K617 فيز | سويتشات زرقاء | بدون لوحة أرقام TKL",
+
+                    kb_redragon_k630: "ريدراغون K630",
+                    desc_kb_redragon_k630: "ريدراغون K630 RGB | سويتشات زرقاء | بدون لوحة أرقام TKL",
+                    kb_hyperx_alloy: "هايبير إكس ألوي TKL",
+                    desc_kb_hyperx_alloy: "هايبير إكس ألوي | سويتشات حمراء | حجم 80%",
+                    kb_redragon_fizz_900: "ريدراغون K617 60%",
+                    desc_kb_redragon_fizz_900: "ريدراغون K617 فيز | سويتشات أكوا (شبه بنية)",
+                    kb_steelseries_apex: "ستيل سيريس أبيكس",
+                    desc_kb_steelseries_apex: "ستيل سيريس أبيكس 4 | ميكانيكي هجين | إضاءة RGB",
+                    kb_logitech_g715: "لوجيتك G715",
+                    desc_kb_logitech_g715: "لوجيتك G715 لاسلكي | سويتشات بنية | إضاءة RGB",
+                    mouse_razer_deathadder_v2_high: "ريزر ديث أدير",
+                    desc_mouse_razer_deathadder_v2_high: "ريزر ديث أدير V2 | شيري MX | أغطية PBT",
+                    headset_logitech_g435_high: "لوجيتك G435",
+                    desc_headset_logitech_g435_high: "لوجيتك G435 لايت سبيد | لاسلكية | تقنية دولبي أتموس",
+                    mouse_xtrmlab_vortex: "إكستريم لاب فورتيكس",
+                    desc_mouse_xtrmlab_vortex: "إكستريم لاب فورتيكس | 8K DPI | إضاءة RGB | سويتشات بنية",
+
+
+                    mouse_xtrmlab_scope: "إكستريم لاب سكوب",
+                    desc_mouse_xtrmlab_scope: "إكستريم لاب سكوب | مستشعر بصري 20K | مريح لليد",
+                    kb_xtrmlab_xgc: "إكستريم لاب XGC",
+                    desc_kb_xtrmlab_xgc: "إكستريم لاب XGC | سويتشات حمراء خفيفة الوزن 60%",
+                    mouse_xtrmlab_matrix: "إكستريم لاب ماتريكس",
+                    desc_mouse_xtrmlab_matrix: "إكستريم لاب ماتريكس | 8K DPI | إضاءة RGB 60% | سويتشات مغناطيسية زرقاء"
+                    , footer_desc: "وجهتك المثالية لأجهزة الكمبيوتر المخصصة للألعاب عالية الأداء والإكسسوارات المميزة.",
+                    footer_links_title: "روابط سريعة",
+                    footer_home: "الرئيسية",
+                    footer_shop: "المتجر",
+                    footer_builder: "تجميع الكمبيوتر",
+                    footer_support: "الدعم الفني",
+                    footer_contact_title: "اتصل بنا",
+                    footer_location: " وجدة، المغرب",
+                    footer_credits: "© 2026 G-Tech | تم التطوير بواسطة أسامة جباري ورضا رمدي"
+                }
+
+
+            };
+
+            let currentLang = localStorage.getItem('selectedLang') || 'en';
+            const langBtn = document.getElementById('lang-btn');
+            function applyLanguage(lang) {
+                document.querySelectorAll('[data-key]').forEach(el => {
+                    const key = el.getAttribute('data-key');
+                    if (langData[lang][key]) {
+                        el.innerText = langData[lang][key];
+                    }
+                });
+                if (lang === 'ar') {
+                    document.body.classList.add('rtl-mode');
+                } else {
+                    document.body.classList.remove('rtl-mode');
+                }
+                langBtn.innerText = langData[lang].lang_btn;
+            }
+            langBtn.addEventListener('click', () => {
+                currentLang = (currentLang === 'en') ? 'ar' : 'en';
+                localStorage.setItem('selectedLang', currentLang);
+                applyLanguage(currentLang);
+            });
+            applyLanguage(currentLang);
+
+
+
+
+
+        </script>
+
+
+</body>
+
+</html>

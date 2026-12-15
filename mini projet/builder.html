@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>G-Tech | Build Your PC</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css"
+        integrity="sha512-1cK78a1o+ht2JcaW6g8OXYwqpev9+6GqOkz9xmBN9iUUhIndKtxwILGWYOSibOKjLsEdjyjZvYDq/cZwNeak0w=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+        crossorigin="anonymous" />
+    <link rel="stylesheet" href="css/stylem.css">
+</head>
+
+<body>
+    <div class="panierMenu">
+        <i id="iconRemove" class="fa-solid fa-xmark"></i>
+        <h1 data-key="YourPanier" class="Yourpanier">Your Panier</h1><br><br><br><br>
+        <h1 id="containerPanier"></h1>
+    </div>
+    <div id="allBody">
+       <header>
+        <div class="container">
+            <nav class="navbar">
+
+                <i class="fa-solid fa-bars" id="burger-on"></i>
+
+                <div data-aos="fade-down" data-aos-duration="2000" class="menu links-side">
+
+                    <i class="fa-solid fa-xmark" id="burger-off"></i>
+
+                    <h1><span>G-</span>TECH</h1>
+
+                    <div class="lang-switch">
+                        <button id="lang-btn">AR</button>
+                    </div>
+
+                    <a data-key="nav_home" href="Accueil.html">Home</a>
+                    <a data-key="nav_shop"class="boutiqueMenu" href="Boutique.html">Shop</a>
+                    <a data-key="nav_builder"  href="builder.html">Builder pc</a>
+                    <a data-key="nav_about" href="about.html">About</a>
+                    <a data-key="nav_contact" href="contact.html">Contact</a>
+                    <i id="panier" class="fa-solid fa-cart-shopping"></i>
+
+                </div>
+            </nav>
+        </div>
+    </header>
+    <section class="container">
+        <h1 class="main-title" data-key="builder_title">Configure Your PC</h1>
+        <p id="note" style="text-align:center;" data-key="builder_subtitle">Select your components from our quality selection</p>
+        <div class="build">
+            <div class="options">
+                <div class="option">
+                    <h3><i class="fa-solid fa-microchip"></i> <span data-key="lbl_cpu">processeur (CPU)</span></h3>
+                    <select name="" id="" class="choices" data-type="CPU">
+                        <option value="" data-price="0" data-key="select_cpu">-- select a CPU --</option>
+                        <option value="i5-13400F" data-price="2600.00">Ryzen 5 7600X (2600.00)</option>
+                        <option value="i7-13600K" data-price="2800.00">Ryzen 5 5600 (2800.00)</option>
+                        <option value="i9-14900K" data-price="4500.00">Ryzen 9 9900X (4500.00)</option>
+                    </select>
+                </div>
+
+                <div class="option">
+                    <h3><i class="fa-solid fa-eye"></i> <span data-key="lbl_gpu"> Graphics Card (GPU)</span></h3>
+                    <select name="" id="" class="choices" data-type="GPU">
+                        <option value="" data-price="0" data-key="select_gpu">-- Select a GPU --</option>
+                        <option value="RTX 4060 8GB" data-price="4100.00">ASUS OC RX 7700 XT (4100.00)</option>
+                        <option value="RTX 5060 10 GB" data-price="5200.00">ASUS TUF RX 7900 XT (5200.00)</option>
+                        <option value="RTX 4070 12 GB" data-price="8000.00">MSI Gaming Trio RX 7900 (8000.00)</option>
+                    </select>
+                </div>
+
+                <div class="option">
+                    <h3><i class="fa-solid fa-network-wired"></i> <span data-key="lbl_motherboard"> Motherboard </span></h3>
+                    <select name="" id="" class="choices" data-type="Motherboard">
+                        <option value="" data-price="0" data-key="select_motherboard">-- Select a Motherboard --</option>
+                        <option value="Asus prime B660M-A" data-price="2200.00">MSI MPG Z790 Carbon WiFi (2200.00)</option>
+                        <option value="MSI PRO Z790-A" data-price="3000.00">ASUS ROG Maximus Z790 (3000.00)</option>
+                        <option value="Gigabyte B650" data-price="6200.00">ASUS ROG X670E (6200.00)</option>
+                    </select>
+                </div>
+
+                <div class="option">
+                    <h3><i class="fa-solid fa-memory"></i> <span data-key="lbl_ram">Memory (RAM)</span></h3>
+                    <select name="" id="" class="choices" data-type="RAM">
+                        <option value="" data-price="0" data-key="select_ram">-- Select RAM --</option>
+                        <option value="Corsair Vengeance LPX 16GB" data-price="1800.00">G.Skill Trident Z5 RGB 32GB (1800.00)</option>
+                        <option value="G.Skill trident Z5" data-price="2200.00">Kingston FURY Beast 64GB (2200.00)</option>
+                        <option value="Corsair Vengeance LPX 8GB" data-price="3200.00">G.Skill Ripjaws V 16GB ddr5(3200.00) </option>
+                    </select>
+                    <select name="" class="quantity">
+                        <option value="1">1</option>
+                        <option value="2">2</option>
+                    </select>
+                </div>
+
+                <div class="option">
+                    <h3><i class="fa-solid fa-hard-drive"></i> <span data-key="lbl_storage">Storage</span></h3>
+                    <select name="" id="" class="choices" data-type="Storage" >
+                        <option value="" data-price="0" data-key="select_storage">-- Select Storage --</option>
+                        <option value="samsung normal" data-price="1200.00"> Samsung 250 GB (1200.00)</option>
+                        <option value="samsung ultra" data-price="2000.00"> Samsung 500 GB (2000.00)</option>
+                    </select>
+                    <select name="" class="quantity">
+                        <option value="1">1</option>
+                        <option value="2">2</option>
+                        <option value="3">3</option>
+                    </select>
+                </div>
+
+                <div class="option">
+                    <h3><i class="fa-solid fa-plug"></i> <span data-key="lbl_psu">Power Supply (PSU)</span></h3>
+                    <select name="" id="" class="choices" data-type="PSU" >
+                        <option value="" data-price="0" data-key="select_psu">-- Select a Power Supply --</option>
+                        <option value="650w-bronze" data-price="650.00">EVGA 650 BP, 80+ Bronze 650W (650.00)</option>
+                        <option value="750w-gold" data-price="1050.00">Corsair RM750e, 80+ Gold Modular (1000.00)</option>
+                        <option value="850w-gold" data-price="1300.00">MSI MAG A850GL, 80+ Gold Modular (1300.00)</option>
+                    </select>
+                </div>
+
+                <div class="option">
+                    <h3><i class="fa-solid fa-box"></i> <span data-key="lbl_case">PC Case</span></h3>
+                    <select name="" id="" class="choices" data-type="Case" >
+                        <option value="" data-price="0" data-key="select_case">-- Select a Case --</option>
+                        <option value="nzxt-h5" data-price="850.00">NZXT H5 Flow RGB (850.00 MAD)</option>
+                        <option value="lianli-o11" data-price="1500.00">Lian Li PC-O11 (1500.00 MAD)</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="summary">
+                <h4 id="summary-title" data-key="summary_title">Configuration Summary</h4>
+                <div class="summary-body">
+                    <div class="summary-item" data-type="CPU">
+                        <!-- <span data-key="lbl_cpu">CPU: </span>  -->
+                        <i class="fa-solid fa-microchip"></i> <span class="name_">-</span> <span class="content"> 0</span></div>
+                    <div class="summary-item" data-type="GPU">
+                        <!-- <span data-key="lbl_gpu">GPU: </span>  -->
+                        <i class="fa-solid fa-eye"></i> <span class="name_">-</span> <span class="content"> 0</span></div>
+                    <div class="summary-item" data-type="Motherboard">
+                        <!-- <span data-key="lbl_motherboard">Motherboard: </span>  -->
+                        <i class="fa-solid fa-network-wired"></i> <span class="name_">-</span>  <span class="content"> 0</span></div>
+                    <div class="summary-item" data-type="RAM">
+                        <!-- <span data-key="lbl_ram">RAM: </span>  -->
+                        <i class="fa-solid fa-memory"></i> <span class="name_">-</span>  <span class="content"> 0</span></div>
+                    <div class="summary-item" data-type="Storage" >
+                        <!-- <span data-key="lbl_storage">Storage: </span>  -->
+                        <i class="fa-solid fa-hard-drive"></i> <span class="name_">-</span>  <span class="content"> 0</span></div>
+                    <div class="summary-item" data-type="PSU">
+                        <!-- <span data-key="lbl_psu">PSU: </span>  -->
+                        <i class="fa-solid fa-plug"></i> <span class="name_">-</span>  <span class="content"> 0</span></div>
+                    <div class="summary-item" data-type="Case">
+                        <!-- <span data-key="lbl_case">Case: </span>  -->
+                        <i class="fa-solid fa-box"></i> <span class="name_">-</span>  <span class="content"> 0</span>
+                    </div>
+                </div>
+                
+
+                <div>
+                    <p class="total-text" >Total: <span class="summary-total">0</span> <span class="currency">MAD</span></p>
+                </div>
+                <div>
+                    <button id="addBuildToCart" class="summary-addCart" data-key="summary_addCart">Order your build</button>
+                </div>
+                
+            </div>
+        </div>
+
+
+    </section>
+    <footer class="main-footer">
+        <div class="footer-content">
+            <div class="footer-section about">
+                <h2 class="footer-logo"><span class="g-letter">G</span>-TECH</h2>
+                <p data-key="footer_desc">Your ultimate destination for high-performance gaming PCs and premium
+                    accessories.</p>
+                <div class="socials">
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-discord"></i></a>
+                    <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+            </div>
+            <div class="footer-section links">
+                <h3 data-key="footer_links_title">Quick Links</h3>
+                <ul>
+                    <li><a data-key="nav_home" href="Accueil.html">Home</a></li>
+                    <li><a data-key="nav_shop" href="Boutique.html">Shop</a></li>
+                    <li><a data-key="nav_builder" href="builder.html">Build PC</a></li>
+                    <li><a data-key="nav_about" href="about.html">About</a></li>
+                    <li><a data-key="nav_contact" href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section contact">
+                <h3 data-key="footer_contact_title">Contact Us</h3>
+                <p><i class="fa-solid fa-location-dot"></i><span> Oujda, Morocco</span></p>
+                <p><i class="fa-solid fa-envelope"></i> contact@g-tech.ma</p>
+                <p><i class="fa-solid fa-phone"></i> +212 600-000000</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 G-Tech | Designed by Oussama Jbari & Reda Ramadi</p>
+        </div>
+    </footer>
+    </div>
+    <script>
+        const langData = {
+    en: {
+        lang_btn: "AR",
+        nav_home: "Home",
+        nav_shop: "Shop",
+        nav_builder: "Builder pc",
+        nav_about: "About",
+        nav_contact: "Contact",
+        YourPanier: "Your Panier",
+        footer_desc: "Your ultimate destination for high-performance gaming PCs and premium accessories.",
+        footer_links_title: "Quick Links",
+        footer_contact_title: "Contact Us",
+        
+        // PC Builder specific text
+        builder_title: "Configure Your PC",
+        builder_subtitle: "Select your components from our quality selection",
+        summary_title: "Configuration Summary",
+        total_text: "Total: ",
+        currency: " MAD",
+        add_to_cart: "Add complete build to Cart",
+        qty_label: "x",
+        lbl_cpu: "Processor (CPU)",
+        lbl_gpu: "Graphics Card (GPU)",
+        lbl_motherboard: "Motherboard",
+        lbl_ram: "Memory (RAM)",
+        lbl_storage: "Storage",
+        lbl_psu: "Power Supply (PSU)",
+        lbl_case: "PC Case",
+
+        // Dropdown Placeholders
+        select_cpu: "-- select a CPU --",
+        select_gpu: "-- Select a GPU --",
+        select_motherboard: "-- Select a Motherboard --",
+        select_ram: "-- Select RAM --",
+        select_storage: "-- Select Storage --",
+        select_psu: "-- Select a Power Supply --",
+        select_case: "-- Select a Case --",
+        summary_addCart:"Order your build"
+    },
+    ar: {
+        lang_btn: "EN",
+        nav_home: "الرئيسية",
+        nav_shop: "المتجر",
+        nav_builder: "بناء الكمبيوتر",
+        nav_about: "عنّا",
+        nav_contact: "اتصل بنا",
+        YourPanier: "سلة التسوق",
+        footer_desc: "وجهتك المثالية لأجهزة الكمبيوتر المخصصة للألعاب عالية الأداء والإكسسوارات المميزة.",
+        footer_links_title: "روابط سريعة",
+        footer_contact_title: "اتصل بنا",
+        
+        // PC Builder specific text
+        builder_title: "بناء الكمبيوتر",
+        builder_subtitle: "اختر مكوناتك من تشكيلتنا المتميزة",
+        summary_title: "ملخص التجميعة",
+        total_text: "الإجمالي: ",
+        currency: " درهم",
+        add_to_cart: "إضافة التجميعة كاملة إلى السلة",
+        qty_label: "×",
+
+        lbl_cpu: "المعالج",
+        lbl_gpu: "كرت الشاشة",
+        lbl_motherboard: "اللوحة الأم",
+        lbl_ram: "الذاكرة العشوائية",
+        lbl_storage: "وحدة التخزين",
+        lbl_psu: "مزود الطاقة",
+        lbl_case: "صندوق الكمبيوتر",
+
+        // Dropdown Placeholders (Translated to Arabic)
+        select_cpu: "-- اختر المعالج --",
+        select_gpu: "-- اختر كرت الشاشة --",
+        select_motherboard: "-- اختر اللوحة الأم --",
+        select_ram: "-- اختر الذاكرة العشوائية --",
+        select_storage: "-- اختر مساحة التخزين --",
+        select_psu: "-- اختر مزود الطاقة --",
+        select_case: "-- اختر الصندوق --",
+         summary_addCart :"اطلب تصميمك"
+
+    }
+};
+
+        let currentLang = localStorage.getItem('lang') || 'en';
+        const langBtn = document.getElementById('lang-btn');
+
+        function applyLanguage(lang) {
+            document.querySelectorAll('[data-key]').forEach(el => {
+                const key = el.getAttribute('data-key');
+                if (langData[lang][key]) {
+                    if (el.tagName === "INPUT" && el.type === "submit") {
+                        el.value = langData[lang][key];
+                    } else {
+                        el.innerText = langData[lang][key];
+                    }
+                }
+            });
+            if (lang === 'ar') {
+                document.body.classList.add('rtl-mode');
+            } else {
+                document.body.classList.remove('rtl-mode');
+            }
+            langBtn.innerText = langData[lang].lang_btn;
+        }
+
+        langBtn.addEventListener('click', () => {
+            currentLang = (currentLang === 'en') ? 'ar' : 'en';
+            localStorage.setItem('lang', currentLang);
+            applyLanguage(currentLang);
+        });
+        applyLanguage(currentLang)
+    </script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    <script>AOS.init();</script>
+    <script src="js/script.js"></script>
+</body>
+
+</html>

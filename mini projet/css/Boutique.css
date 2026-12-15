@@ -1,0 +1,1221 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Montserrat', sans-serif;
+
+}
+body {
+    overflow-x: hidden;
+    color: white;
+    direction: ltr !important;
+}
+.boutiqueMenu {
+    color: #850f85 !important;
+
+}
+
+.boutiqueMenu:hover {
+    color: #5913d0 !important;
+    
+}
+
+.rtl-mode .hero-content {
+    direction: rtl;
+    text-align: right;
+}
+
+
+.rtl-mode .nav-links {
+    direction: rtl;
+    text-align: right;
+}
+
+
+.rtl-mode .imagelogo {
+    direction: ltr;
+}
+
+
+.lang-switch button {
+    border: none;
+    background-color: #5f15a3fd;
+    color: white;
+    padding: .4rem 1rem;
+    border-radius: 40px;
+    font-size: 1.3rem;
+    display: flex;
+    margin-top: .4rem;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.lang-switch button:hover {
+    background-color: #300d6d;
+    transform: scale(1.1);
+}
+
+.SearchProduct {
+    width: 75%;
+    margin: 0 auto !important;
+}
+
+
+
+
+
+.panierMenu {
+    visibility: hidden;
+    opacity: 0;
+    overflow-y: auto;
+    position: fixed;
+    top: 0;
+    right: 0;
+    width: 600px;
+    height: 100vh;
+    background: #7240c8;
+    z-index: 1000;
+    transform: translateX(100%);
+    transition: transform 0.4s ease-in-out, opacity 0.4s ease, visibility 0.4s;
+}
+
+.panierMenu.show {
+    z-index: 1001;
+    visibility: visible;
+    opacity: 1;
+    transform: translateX(0%);
+}
+
+#burger-off,
+#burger-on {
+    display: none;
+}
+
+.blur {
+    filter: blur(3px);
+
+}
+
+
+.panierMenu i {
+
+    position: absolute;
+    top: 4rem;
+    right: 1rem;
+    font-size: 3rem;
+    color: white;
+    cursor: pointer;
+}
+
+.panierMenu i:hover {
+    color: #a200ff;
+
+}
+
+#panier {
+    position: relative !important;
+    display: inline-block;
+    z-index: 99;
+}
+
+#panier .badge-count {
+
+    position: absolute !important;
+    top: -10px;
+    /* كيطّلع الدائرة الفوق */
+    right: -12px;
+    /* كيدي الدائرة لليمن */
+    background-color: #ff3838;
+    /* لون أحمر زاهي */
+    color: white;
+    font-size: 12px;
+    font-weight: bold;
+    width: 20px;
+    /* طول الدائرة */
+    height: 20px;
+    /* عرض الدائرة */
+    border-radius: 50%;
+    display: flex !important;
+    align-items: center;
+    justify-content: center;
+}
+
+.Yourpanier {
+    text-align: center;
+    font-size: 3rem;
+    color: white;
+}
+
+
+
+
+body {
+    width: 100%;
+    background: #080A12 !important;
+    position: relative;
+    margin: 0;
+    min-height: 100vh;
+    color: white !important;
+    background:
+        radial-gradient(circle at 80% 50%, rgba(120, 0, 255, 0.4), transparent 40%),
+        linear-gradient(to right, #0b0030 0%, #1a004d 40%, #2d0066 70%, #3b007a 100%);
+}
+
+
+
+/* #burger-on,#burger-off
+{
+    display: none;
+} */
+.navbar {
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 1.8rem;
+}
+
+.parentNavBar {
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    position: sticky !important;
+    z-index: 1000;
+    top: 0;
+    background-color: transparent;
+    height: 7rem;
+    margin: 0.3rem 1rem;
+    align-items: center;
+}
+
+/* backdrop-filter now lives on this pseudo-element instead of .parentNavBar
+   itself. Putting filter/backdrop-filter directly on .parentNavBar would turn
+   it into a new containing block for its position:fixed descendants (like
+   .menu on mobile), making the fixed burger menu jump around while scrolling
+   instead of staying locked to the viewport. Isolating it here avoids that. */
+.parentNavBar::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    border-radius: inherit;
+    transition: background-color 0.3s ease, backdrop-filter 0.3s ease;
+}
+
+.parentNavBar.scrolled::before {
+    backdrop-filter: blur(24px);
+    -webkit-backdrop-filter: blur(24px);
+    background-color: rgba(0, 0, 0, 0.2);
+}
+
+.scrollIndicator {
+    position: fixed;
+    top: 0;
+    left: 0;
+    background: #850f85;
+    z-index: 2000;
+    height: .3rem;
+}
+
+.navbar {
+    width: 75%;
+    margin: 0 auto;
+}
+
+.navbar span {
+    color: #7b2cff;
+    font-size: 2rem;
+}
+
+.navbar h1 {
+    margin-top: .2rem;
+    font-size: 1.6rem;
+}
+
+.panier {
+    margin-right: 1rem;
+}
+
+
+.menu {
+    display: flex;
+    gap: 2.5rem !important;
+    border-radius: 50px;
+    padding-top: .8rem;
+    z-index: 1000;
+
+
+}
+
+.menu a {
+    font-weight: 700;
+    font-size: 2rem;
+    text-decoration: none;
+    margin-top: .5rem;
+    color: white;
+    cursor: pointer;
+    z-index: 1000;
+}
+
+.menu a:hover {
+    color: #4d044d;
+    border-bottom: solid #a200ff 3px;
+}
+
+.panier i {
+    color: white;
+    cursor: pointer;
+    font-size: 1.9rem;
+
+}
+
+.panier {
+    display: flex;
+    align-items: center;
+    z-index: 99;
+}
+
+.panier i:hover {
+    color: #a200ff;
+}
+
+.section1 {
+    width: 80%;
+    margin: 0 auto;
+    margin-top: 10rem;
+}
+
+.section2 {
+    width: 85% !important;
+    margin: 0 auto !important;
+    max-width: 1200px;
+}
+
+.cardProcesseur {
+    max-width: 1200px;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 1rem;
+    margin: 0 auto !important;
+    justify-content: center;
+    z-index: 10;
+
+
+}
+
+.cardProcesseur h1 {
+    color: #B94FFF;
+    text-align: center;
+    font-size: 1.5rem !important;
+}
+
+.cardProcesseur div {
+    text-align: center;
+    background-color: #0E1128;
+    border-radius: 20px;
+    width: 100%;
+    max-width: 270px;
+    height: auto;
+    margin-top: 7rem;
+    box-sizing: border-box;
+    z-index: -1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 1.2rem;
+
+
+}
+
+.cardProcesseur div hr {
+    width: 100%;
+    border: none;
+    border-top: 1px solid rgba(255, 255, 255, 0.87);
+    margin: 1rem 0;
+
+}
+
+.cardProcesseur div h3 {
+    font-size: 1.2rem;
+    margin-top: -3rem;
+    text-align: center;
+
+}
+
+.cardProcesseur div p {
+    font-size: 1rem;
+    text-align: center;
+
+}
+
+.cardProcesseur div h1 {
+    font-size: 1.5rem;
+    padding-left: 1rem;
+
+    margin-top: 1.5rem;
+
+
+}
+
+.cardProcesseur button {
+    background: #B94FFF;
+    color: white;
+}
+
+.cardProcesseur button:hover {
+    background: #720fab;
+}
+
+.cardProcesseur .buttonCpu {
+    border: none;
+    cursor: pointer;
+    margin-top: 2rem;
+    font-size: 1.3rem;
+    width: 93%;
+    height: 3rem;
+    border-radius: 30px;
+}
+
+.card1 .buttonCpu {
+    cursor: pointer !important;
+    z-index: 10;
+    position: relative;
+    pointer-events: auto !important;
+    cursor: pointer !important;
+
+}
+
+
+
+.cardProcesseur {
+    position: relative;
+}
+
+.cardProcesseur .buttonGpu {
+    position: relative;
+    cursor: pointer;
+    border: none;
+    z-index: 999;
+    margin-top: 1rem;
+    font-size: 1.3rem;
+    height: 3rem;
+    width: 93%;
+    border-radius: 30px;
+    pointer-events: auto;
+}
+
+
+.cardProcesseur .buttonCarteMere {
+    border: none;
+    margin-top: 1rem;
+    cursor: pointer;
+    font-size: 1.3rem;
+    height: 3rem;
+    width: 93%;
+
+    border-radius: 30px;
+
+}
+
+.cardProcesseur .buttonRam {
+    border: none;
+    margin-top: 1rem;
+    cursor: pointer;
+    font-size: 1.3rem;
+    height: 3rem;
+    width: 93%;
+    border-radius: 30px;
+
+}
+
+.cardProcesseur .buttonRefroidissement {
+    border: none;
+    margin-top: 1rem;
+    cursor: pointer;
+    font-size: 1.3rem;
+    height: 3rem;
+    width: 93%;
+
+    border-radius: 30px;
+
+}
+
+.cardProcesseur .buttonPc {
+    border: none;
+    margin-top: 1rem;
+    cursor: pointer;
+    font-size: 1.3rem;
+    height: 3rem;
+    width: 93%;
+
+    border-radius: 30px;
+
+}
+
+.cardProcesseur .buttonAcessoire {
+    border: none;
+    margin-top: 1rem;
+    cursor: pointer;
+    font-size: 1.3rem;
+    height: 3rem;
+    width: 93%;
+
+    border-radius: 30px;
+
+}
+
+
+
+.cardProcesseur div img {
+    margin-bottom: 2rem;
+    padding-top: 2rem;
+    width: 14rem;
+    height: 15rem;
+
+
+
+
+}
+
+.h1PTitle {
+    margin-left: 5rem;
+    font-size: 2rem;
+
+
+}
+
+.inputSearch {
+    padding-left: 3rem;
+    font-size: 2rem;
+    width: 40rem;
+    height: 4rem;
+    border-radius: 30px;
+    border: none;
+    background: #0E1128;
+    border: white solid;
+
+}
+
+.SearchProduct {
+    display: flex;
+    gap: 2rem;
+    justify-content: center;
+
+}
+
+.filters {
+    display: flex;
+    gap: .5rem;
+
+
+}
+
+
+.filters button {
+    width: 9rem;
+    height: 4rem;
+    border-radius: 10px;
+    color: white;
+    font-size: 2rem;
+    border: none;
+    cursor: pointer;
+    background: #0E1128;
+    border: solid white;
+}
+
+.filters button:hover {
+    background-color: #4d044d;
+    transform: scale(1.19);
+}
+
+.searchAndlogo {
+    display: flex;
+    gap: 1rem;
+}
+
+.buttonSearch {
+    display: flex;
+    font-size: 2.5rem;
+    align-items: center;
+    cursor: pointer;
+}
+
+.buttonSearch:hover {
+    color: #721aff;
+}
+
+#scroll-top {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 40px;
+    height: 40px;
+    padding-top: 1.2rem;
+    position: fixed;
+    right: 4px;
+    bottom: 4px;
+    background-color: #a200ff;
+    color: white;
+    border-radius: 50%;
+    font-size: 1rem;
+    cursor: pointer;
+    z-index: 1000;
+    margin-right: 1.5rem;
+    margin-bottom: 2rem;
+
+}
+
+#scroll-top:hover {
+    background-color: #720fab;
+    transform: scale(1.2);
+}
+
+
+.main-footer {
+    background-color: #070314;
+    color: white;
+    padding: 3rem 0 1rem 0;
+    margin-top: 5rem;
+    border-top: 2px solid #a200ff;
+}
+
+.footer-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    padding: 0 20px;
+}
+
+.footer-section {
+    flex: 1;
+    min-width: 250px;
+    margin-bottom: 2rem;
+}
+
+.footer-logo {
+    font-size: 1.8rem;
+    margin-bottom: 1rem;
+}
+
+.footer-logo .g-letter {
+    color: #a200ff;
+    text-shadow: 0 0 10px #7b2cff;
+}
+
+.footer-section h3 {
+    color: #00d2ff;
+    margin-bottom: 1.2rem;
+    font-size: 1.3rem;
+}
+
+.footer-section p {
+    line-height: 1.6;
+    color: #b3b3b3;
+}
+
+.footer-section ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-section ul li {
+    margin-bottom: 0.8rem;
+}
+
+.footer-section ul li a {
+    color: #b3b3b3;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.footer-section ul li a:hover {
+    color: #a200ff;
+    padding-left: 5px;
+}
+
+.socials a {
+    color: white;
+    font-size: 1.5rem;
+    margin-right: 15px;
+    transition: 0.3s;
+}
+
+.socials a:hover {
+    color: #a200ff;
+}
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 2rem;
+    border-top: 1px solid #1a1a1a;
+    font-size: 0.9rem;
+    color: #666;
+}
+
+
+
+
+
+html,
+body {
+    position: relative;
+    height: 100%;
+}
+
+body {
+    background: #000;
+    font-family: Helvetica Neue, Helvetica, Arial, sans-serif;
+    font-size: 14px;
+    color: #fff;
+    margin: 0;
+    padding: 0;
+}
+
+.swiper {
+    width: 100%;
+    height: 100%;
+}
+
+.swiper-slide {
+    text-align: center;
+    font-size: 18px;
+    background: #444;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.swiper-slide img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.mySwiper {
+
+    width: 70%;
+    margin: 0 auto;
+    margin-top: 4rem;
+    aspect-ratio: 22 / 5;
+    border-radius: 50px;
+
+}
+
+@media (max-width: 1470px) {
+    .menu {
+        width: 100%;
+        margin: 0 auto !important;
+        display: flex;
+        gap: 2.5rem !important;
+        border-radius: 50px;
+        padding-top: .8rem;
+        z-index: 1000;
+        align-items: center;
+        
+
+
+    }
+
+    .navbar span {
+        font-size: 1.72rem;
+    }
+
+    .navbar h1 {
+        font-size: 1.8rem;
+    }
+
+    .menu a {
+        font-size: 2rem;
+
+    }
+
+    .lang-switch button {
+        font-size: 1rem;
+        padding: .4rem .4rem;
+    }
+
+    .panier i {
+        color: white;
+        cursor: pointer;
+        font-size: 1.5rem;
+    }
+
+    .mySwiper {
+        width: 90%;
+    }
+
+    .swiper-slide img {
+        width: 100%;
+        height: 100%;
+
+    }
+
+}
+
+@media (max-width: 1223px) {
+    .menu {
+        width: 100%;
+        margin: 0 auto !important;
+        display: flex;
+        gap: 1rem !important;
+        border-radius: 50px;
+        padding-top: .8rem;
+        z-index: 1000;
+        font-size: 1.5rem;
+
+
+    }
+
+    .navbar span {
+        font-size: 1.72rem !important;
+    }
+
+    .navbar h1 {
+        font-size: 1.1rem !important;
+    }
+
+    .menu a {
+        font-size: 2rem;
+
+    }
+
+    .lang-switch button {
+        font-size: .9rem;
+        padding: .4rem .4rem !important;
+    }
+
+    .panier i {
+        color: white;
+        cursor: pointer;
+        font-size: 1.5rem;
+    }
+
+    .section2 {
+        width: 90%;
+        margin: 0 auto !important;
+
+    }
+
+    .cardProcesseur {
+        display: grid;
+        gap: .8rem !important;
+        grid-template-columns: repeat(4, 1fr);
+        width: 90%;
+    }
+
+    .mySwiper {
+        width: 90%;
+    }
+
+    .swiper-slide img {
+        width: 100%;
+        height: 100%;
+
+    }
+}
+
+@media (max-width: 1199px) {
+    .menu {
+        width: 100%;
+        margin: 0 auto !important;
+        display: flex;
+        gap: 1rem !important;
+        border-radius: 50px;
+        padding-top: .8rem;
+        z-index: 1000;
+        font-size: 1.5rem;
+
+
+    }
+
+    .navbar span {
+        font-size: 1.5rem;
+    }
+
+    .navbar h1 {
+        font-size: 1.3rem;
+    }
+
+    .menu a {
+        font-size: 2rem;
+    }
+
+    .lang-switch button {
+        font-size: 1rem;
+        padding: .1rem .4rem;
+    }
+
+    .panier i {
+        color: white;
+        cursor: pointer;
+        font-size: 1.5rem;
+    }
+
+    .section2 {
+        width: 90%;
+        margin: 0 auto !important;
+
+    }
+
+    #scroll-top {
+        z-index: 9999 !important;
+    }
+
+    .cardProcesseur {
+        gap: .4rem;
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+    .mySwiper {
+        width: 90%;
+    }
+
+    .swiper-slide img {
+        width: 100%;
+        height: 100%;
+
+    }
+}
+
+@media (max-width: 1024px) {
+    .menu {
+        width: 100%;
+        margin: 0 auto !important;
+        display: flex;
+        gap: 1rem !important;
+        border-radius: 50px;
+        padding-top: .8rem;
+        z-index: 1000;
+        align-items: flex-start;
+
+
+    }
+
+    #scroll-top {
+        z-index: 9999 !important;
+    }
+
+    .navbar span {
+        font-size: 1.5rem;
+    }
+
+    .navbar h1 {
+        font-size: 1.3rem;
+    }
+
+    .menu a {
+        font-size: 2rem;
+
+    }
+
+    .lang-switch button {
+        font-size: 1rem;
+        padding: .1rem .4rem;
+    }
+
+    .panier i {
+        color: white;
+        cursor: pointer;
+        font-size: 1.5rem;
+    }
+
+    .section2 {
+        width: 90%;
+        margin: 0 auto !important;
+
+    }
+
+    .cardProcesseur {
+        gap: .4rem;
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+    .mySwiper {
+        width: 90%;
+    }
+
+    .swiper-slide img {
+        width: 100%;
+        height: 100%;
+
+    }
+}
+
+@media (max-width: 890px) {
+    .menu {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100vh;
+        /* Fond opaque solide pour éviter la transparence */
+        background-color: #0c002b !important; 
+        
+        /* État masqué par défaut */
+        transform: translateX(-100%);
+        opacity: 0;
+        visibility: hidden;
+        transition: transform 0.4s ease-in-out, opacity 0.3s ease, visibility 0.3s;
+        
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+        gap: 2rem !important;
+        padding: 2rem 2rem !important;
+        z-index: 99999 !important; /* Reste au-dessus de tout le site */
+        border-radius: 0 !important;
+    }
+
+    /* Quand le menu est ouvert (Devient totalement visible et opaque) */
+    .menu.active {
+        transform: translateX(0);
+        opacity: 1 !important;
+        visibility: visible;
+    }
+
+    /* Icône Burger d'ouverture (Trois barres) */
+    #burger-on {
+        display: block !important;
+        font-size: 1.8rem;
+        cursor: pointer;
+        z-index: 1000;
+        color: #ffffff !important;
+        opacity: 1 !important;
+    }
+
+    /* Icône de fermeture (La croix X) */
+    #burger-off {
+        display: block !important;
+        font-size: 1.8rem;
+        cursor: pointer;
+        position: absolute;
+        top: 2rem;
+        right: 2rem;
+        z-index: 100000 !important; /* S'assure d'être au-dessus du fond du menu */
+        color: #ffffff !important;
+        opacity: 1 !important;
+    }
+
+    #scroll-top {
+        z-index: 9999 !important;
+    }
+
+    .navbar span {
+        font-size: 1.3rem;
+    }
+
+    .navbar h1 {
+        font-size: 1.3rem;
+    }
+
+    .menu a {
+        font-size: 1rem;
+
+    }
+
+    .lang-switch button {
+        font-size: 1rem;
+        padding: .1rem .4rem;
+    }
+
+    .panier i {
+        color: white;
+        cursor: pointer;
+        font-size: 1.5rem;
+    }
+
+    .cardProcesseur {
+        grid-template-columns: repeat(3, 1fr);
+        gap: .1rem;
+    }
+
+    .mySwiper {
+        width: 90%;
+    }
+
+    .swiper-slide img {
+        width: 100%;
+        height: 100%;
+
+    }
+}
+
+@media (max-width: 600px) {
+
+ 
+    @media (max-width: 890px) {
+    .menu {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100vh;
+        /* Fond opaque solide pour éviter la transparence */
+        background-color: #0c002b !important; 
+        
+        /* État masqué par défaut */
+        transform: translateX(-100%);
+        opacity: 0;
+        visibility: hidden;
+        transition: transform 0.4s ease-in-out, opacity 0.3s ease, visibility 0.3s;
+        
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+        gap: 2.5rem !important;
+        padding: 6rem 2rem !important;
+        z-index: 99999 !important; /* Reste au-dessus de tout le site */
+        border-radius: 0 !important;
+    }
+
+    /* Quand le menu est ouvert (Devient totalement visible et opaque) */
+    .menu.active {
+        transform: translateX(0);
+        opacity: 1 !important;
+        visibility: visible;
+    }
+
+    /* Icône Burger d'ouverture (Trois barres) */
+    #burger-on {
+        display: block !important;
+        font-size: 1.8rem;
+        cursor: pointer;
+        z-index: 1000;
+        color: #ffffff !important;
+        opacity: 1 !important;
+    }
+
+    /* Icône de fermeture (La croix X) */
+    #burger-off {
+        display: block !important;
+        font-size: 1.8rem;
+        cursor: pointer;
+        position: absolute;
+        top: 2rem;
+        right: 2rem;
+        z-index: 100000 !important; /* S'assure d'être au-dessus du fond du menu */
+        color: #ffffff !important;
+        opacity: 1 !important;
+    }
+}
+
+    #scroll-top {
+        z-index: 9999 !important;
+    }
+
+    .section2 {
+        width: 40%;
+        margin: 0 auto !important;
+
+    }
+
+    .cardProcesseur {
+        grid-template-columns: repeat(1, 250px);
+        gap: .4rem;
+
+    }
+
+    .mySwiper {
+        width: 90%;
+    }
+
+    .swiper-slide img {
+        width: 100%;
+        height: 100%;
+
+    }
+}
+
+
+
+.namepanier1 b {
+    color: rgb(236, 149, 37);
+}
+
+.pricepanier1 b {
+    color: rgb(236, 149, 37);
+}
+
+.container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+}
+
+.panier-item {
+
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+
+    border-radius: 12px;
+
+}
+
+.panier-item div {
+
+    background: #2d0066;
+    display: flex;
+
+
+}
+
+.panier-img {
+    width: 90%;
+    border-radius: 10px;
+
+}
+
+.namepanier1,
+.pricepanier1 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    font-size: 1rem;
+
+
+}
+
+.h2price b {
+    color: rgb(236, 149, 37);
+}
+
+.btnPanier1,
+.btnPanier2 {
+    background: #3b007a;
+    border: none;
+    padding: .5rem;
+    border-radius: 10px;
+    font-size: 1.2rem;
+    color: white;
+    cursor: pointer;
+    height: 3rem;
+}
+
+.buttonPanier {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: .4rem;
+}
+
+.btnPanier1:hover,
+.btnPanier2:hover {
+    background: #720fab;
+    transform: scale(1.08);
+}
+
+.btnPanier2:hover {
+    background: #720fab;
+    transform: scale(1.08);
+
+}
+.menu a{
+    font-size: 1.7rem;
+}

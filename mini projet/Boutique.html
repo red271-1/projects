@@ -1,0 +1,1964 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css"
+        integrity="sha512-1cK78a1o+ht2JcaW6g8OXYwqpev9+6GqOkz9xmBN9iUUhIndKtxwILGWYOSibOKjLsEdjyjZvYDq/cZwNeak0w=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/Boutique.css">
+
+    <title>G-Tech | Shop</title>
+</head>
+
+<body>
+
+    <div id="scrollIndicator" class="scrollIndicator"></div>
+    <div class="panierMenu"><i id="iconRemove" class="fa-solid fa-xmark"></i>
+        <h1 data-key="YourPanier" class="Yourpanier">Your Panier</h1><br><br><br><br>
+        <h1 id="containerPanier"></h1>
+    </div>
+    <div id="allBody2">
+        <header class="parentNavBar">
+            <i class="fa-solid fa-bars" id="burger-on"></i>
+            <nav class="navbar">
+                <div data-aos="fade-down" data-aos-duration="2000" class="menu">
+                    <i class="fa-solid fa-x" id="burger-off"></i>
+                    <div>
+                        <h1><span>G-</span>TECH</h1>
+                    </div>
+                    <div class="lang-switch">
+                        <button id="lang-btn">AR</button>
+                    </div>
+                    <a data-key="nav_home" href="Accueil.html">Home</a>
+                    <a data-key="nav_shop" class="boutiqueMenu" href="Boutique.html">Shop</a>
+                    <a data-key="nav_builder" href="builder.html">Pc builder</a>
+                    <a data-key="nav_about" href="about.html">About</a>
+                    <a data-key="nav_contact" href="contact.html">Contact</a>
+                </div>
+            </nav>
+            <div class="panier">
+                <i id="panier" class="fa-solid fa-cart-shopping"></i>
+            </div>
+            
+        </header>
+        <!-- Swiper -->
+        <div class="swiper mySwiper">
+            <div class="swiper-wrapper">
+                <div class="swiper-slide">
+                    <img src="photo.fichier/banner4.jpg" alt="">
+                </div>
+                <div class="swiper-slide">
+                    <img src="photo.fichier/banner5.jpg" alt="">
+                </div>
+                <div class="swiper-slide">
+                    <img src="photo.fichier/banner6.jpg" alt="">
+                </div>
+                <div class="swiper-slide">
+                    <img src="photo.fichier/banner8.jpg" alt="">
+                </div>
+                <div class="swiper-slide">
+                    <img src="photo.fichier/banner10.jpg" alt="">
+                </div>
+            </div>
+            <div class="swiper-pagination"></div>
+        </div>
+
+        <section class="section2">
+
+            <div class="cardProcesseur ">
+                <div class="product-card">
+
+                    <img class="product-img" src="photo.fichier/EFF9D6D8-2F6C-4E76-989F-E5DB594052BA.png"
+                        alt="imgProcesseeur"><br>
+                    <h3 class="product-title" data-key="gpu_asus_rog_4090">ASUS ROG RTX 4090 OC</h3>
+                    <hr>
+                    <h1 class="product-price">19.000 MAD</h1>
+                    <p data-key="desc_asus_rog_4090">Ultimate GPU. Premium components</p>
+                    <button class="buttonGpu btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+                </div>
+                <div class="product-card">
+
+                    <img class="product-img" src="photo.fichier/product_1672973049d3245b229885c758b95ae58c93a179ff.webp"
+                        alt="imgProcesseeur"><br>
+                    <h3 class="product-title" data-key="gpu_msi_suprim_4090">MSI RTX 4090 Suprim X</h3>
+                    <hr>
+                    <h1 class="product-price">22.000 MAD</h1>
+                    <p data-key="desc_msi_suprim_4090">The pinnacle of luxury cold, and incredibly fast for 4K</p>
+                    <button class="buttonGpu btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+
+                </div>
+
+                <div class="product-card">
+                    <img class="product-img" src="photo.fichier/4080 super.png" alt="imgProcesseeur"><br>
+                    <h3 class="product-title" data-key="gpu_gigabyte_4080_super">Gigabyte RTX 4080 Super</h3>
+                    <hr>
+                    <h1 class="product-price">15.000 MAD</h1>
+                    <p data-key="desc_gigabyte_4080_super">LCD screen and massive heatsinks for overclocking</p>
+                    <button class="buttonGpu  btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+                </div>
+                <div class="product-card">
+                    <img class="product-img" src="photo.fichier/téléchargement (2).png" alt="imgProcesseeur"><br>
+                    <h3 class="product-title" data-key="gpu_asus_tuf_4070_super">ASUS TUF RTX 4070 Super</h3>
+                    <hr>
+                    <h1 class="product-price">8.000 MAD</h1>
+                    <p data-key="desc_asus_tuf_4070_super">Built components for long-term durability.</p>
+                    <button class="buttonGpu  btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+                </div>
+
+
+
+                <div class="product-card">
+                    <img class="product-img" src="photo.fichier/fwebp.webp" alt="imgProcesseeur"><br>
+                    <h3 class="product-title" data-key="gpu_asus_rog_5070">ASUS ROG Strix RTX 5070</h3>
+                    <hr>
+                    <h1 class="product-price">6.500 MAD</h1>
+                    <p data-key="desc_asus_rog_5070">The latest next-gen AI performance wrapped </p>
+                    <button class="buttonGpu btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+                </div>
+                <div class="product-card">
+                    <img class="product-img" src="photo.fichier/4070Ti Super.png" alt="imgProcesseeur"><br>
+                    <h3 class="product-title" data-key="gpu_gigabyte_4070_super">Gigabyte RTX 4070 Super</h3>
+                    <hr>
+                    <h1 class="product-price">8.700 MAD</h1>
+                    <p data-key="desc_gigabyte_4070_super">Factory overclocked for extra speed. Sleek gray design</p>
+                    <button class="buttonGpu btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+                </div>
+                <div class="product-card">
+                    <img class="product-img" src="photo.fichier/4060 Ti.png" alt="imgProcesseeur"><br>
+                    <h3 class="product-title" data-key="gpu_msi_dual_4060_ti">MSI Dual RTX 4060 Ti</h3>
+                    <hr>
+                    <h1 class="product-price">4.300 MAD</h1>
+                    <p data-key="desc_msi_dual_4060_ti">Iconic RGB design with Twin Frozr cooling high-FPS 1080p</p>
+                    <button class="buttonGpu btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+                </div>
+                <div class="product-card">
+                    <img class="product-img" src="photo.fichier/téléchargement (3).png" alt="imgProcesseeur"><br>
+                    <h3 class="product-title" data-key="gpu_asus_dual_4060">ASUS Dual OC RTX 4060</h3>
+                    <hr>
+                    <h1 class="product-price">3.200 MAD</h1>
+                    <p data-key="desc_asus_dual_4060">Simple, effective, and reliable. Ideal for entry-level</p>
+                    <button class="buttonGpu btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+                </div>
+
+                <div class="product-card">
+                    <img class="product-img" src="photo.fichier/3060 12 vam.png" alt="imgProcesseeur">
+                    <h3 class="product-title" data-key="gpu_msi_ventus_3060">MSI Ventus 2X RTX 3060</h3>
+                    <hr>
+                    <h1 class="product-price">2.899 MAD</h1>
+                    <p data-key="desc_msi_ventus_3060">Compact dual-fan design. The best value</p>
+                    <button class="buttonGpu btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+                </div>
+                <div class="product-card">
+                    <img class="product-img" src="photo.fichier/Radeon RX 7900.png" alt="imgProcesseeur">
+                    <h3 class="product-title" data-key="gpu_msi_gaming_7900">MSI Gaming Trio RX 7900</h3>
+                    <hr>
+                    <h1 class="product-price">8.000 MAD</h1>
+                    <p data-key="desc_msi_gaming_7900">AMD powerhouse with MSI signature build quality</p>
+                    <button class="buttonGpu btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+                </div>
+                <div class="product-card">
+                    <img class="product-img" src="photo.fichier/product_167099478756ff28994e29a81f98230fda6b07300c.webp"
+                        alt="imgProcesseeur">
+                    <h3 class="product-title" data-key="gpu_asus_tuf_7900_xt">ASUS TUF RX 7900 XT</h3>
+                    <hr>
+                    <h1 class="product-price">5.200 MAD</h1>
+                    <p data-key="desc_asus_tuf_7900_xt">The 1440p value king. Durable build and DLSS</p>
+                    <button class="buttonGpu btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+                </div>
+                <div class="product-card">
+                    <img class="product-img" src="photo.fichier/téléchargement (4).png" alt="imgProcesseeur"><br>
+                    <h3 class="product-title" data-key="gpu_asus_oc_7700_xt">ASUS OC RX 7700 XT</h3>
+                    <hr>
+                    <h1 class="product-price">4.100 MAD</h1>
+                    <p data-key="desc_asus_oc_7700_xt">High-speed 1440p gaming performance</p>
+                    <button class="buttonGpu btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+                </div>
+
+                <div class="product-card">
+                    <img class="product-img" src="photo.fichier/msi-nvidia-geforce-rtx-3050-ventus-2x-6g-oc.jpg"
+                        alt="imgProcesseeur">
+                    <h3 class="product-title" data-key="gpu_msi_ventus_3050">MSI Ventus 2X RTX 3050 6GB</h3>
+                    <hr>
+                    <h1 class="product-price">1.800 MAD</h1>
+                    <p data-key="desc_msi_ventus_3050">The most affordable way to get Ray Tracing and DLSS</p>
+                    <button class="buttonGpu btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+                </div>
+                <div class="product-card">
+                    <img class="product-img" src="photo.fichier/22554.png" alt="imgProcesseeur">
+                    <h3 class="product-title" data-key="gpu_gigabyte_2060">Gigabyte RTX 2060</h3>
+                    <hr>
+                    <h1 class="product-price">1.900 MAD</h1>
+                    <p data-key="desc_gigabyte_2060">A classic high-performer. Still great for smooth 1080p</p>
+                    <button class="buttonGpu btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+                </div>
+                <div class="product-card">
+                    <img class="product-img" src="photo.fichier/6600rx.png" alt="imgProcesseeur"><br>
+                    <h3 class="product-title" data-key="gpu_asus_oc_6600">ASUS OC RX 6600</h3>
+                    <hr>
+                    <h1 class="product-price">1.500 MAD</h1>
+                    <p data-key="desc_asus_oc_6600">The king of budget gaming. Incredible raw performance</p>
+                    <button class="buttonGpu btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+                </div>
+                <div class="product-card">
+                    <img class="product-img" src="photo.fichier/30743.png" alt="imgProcesseeur">
+                    <h3 class="product-title" data-key="gpu_gigabyte_6500_xt">Gigabyte RX 6500 XT</h3>
+                    <hr>
+                    <h1 class="product-price">1.200 MAD</h1>
+                    <p data-key="desc_gigabyte_6500_xt">Ultra-budget entry card. Perfect for Esports games</p>
+                    <button class="buttonGpu btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+                </div>
+
+
+                <div id="scroll-top">
+                    <i class="fa-solid fa-angle-up"></i>
+                </div>
+
+            </div>
+
+            <div class="cardProcesseur">
+                <div class="product-card">
+                    <img class="product-img" src="photo.fichier/carte_mere1.png" alt="imgProcesseeur">
+                    <h3 class="product-title" data-key="mobo_asus_maximus_z790">ASUS ROG Maximus Z790</h3>
+                    <hr>
+                    <h1 class="product-price">3.000 MAD</h1>
+                    <p data-key="desc_asus_maximus_z790">ultimate Intel board. High-end power delivery and WiFi7</p>
+                    <button class="buttonCarteMere btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+                </div>
+                <div class="product-card">
+                    <img class="product-img" src="photo.fichier/MSI MPG Z790 Carbon WiFi.jpg" alt="imgProcesseeur">
+                    <h3 class="product-title" data-key="mobo_msi_z790_carbon">MSI MPG Z790 Carbon WiFi</h3>
+                    <hr>
+                    <h1 class="product-price">2.200 MAD</h1>
+                    <p data-key="desc_msi_z790_carbon">Premium aesthetics with massive heatsinks</p>
+                    <button class="buttonCarteMere btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+                </div>
+                <div class="product-card">
+                    <img class="product-img" src="photo.fichier/ASUS TUF Gaming B760-Plus WiFi.png"
+                        alt="imgProcesseeur">
+                    <h3 class="product-title" data-key="mobo_gigabyte_b760">Gigabyte B760 No-WIFI</h3>
+                    <hr>
+                    <h1 class="product-price">1.900 MAD</h1>
+                    <p data-key="desc_gigabyte_b760">Excellent features for the price. Fast storage slots</p>
+                    <button class="buttonCarteMere btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+                </div>
+                <div class="product-card">
+                    <img class="product-img" src="photo.fichier/MSI PRO H610M-G.png" alt="imgProcesseeur">
+                    <h3 class="product-title" data-key="mobo_msi_h610m">MSI PRO H610M-G</h3>
+                    <hr>
+                    <h1 class="product-price">4.500 MAD</h1>
+                    <p data-key="desc_msi_h610m">The best "Drawech" entry-level board. Simple, effective fastest</p>
+                    <button class="buttonCarteMere btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+                </div>
+
+
+
+                <div class="product-card">
+                    <img class="product-img" src="photo.fichier/ASUS ROG X670E.png" alt="imgProcesseeur">
+                    <h3 class="product-title" data-key="mobo_asus_rog_x670e">ASUS ROG X670E</h3>
+                    <hr>
+                    <h1 class="product-price">6.200 MAD</h1>
+                    <p data-key="desc_asus_rog_x670e">Top-tier AM5 board. Ready for PCIe 5.0 and the fastest Ryzen
+                        available</p>
+                    <button class="buttonCarteMere btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+                </div>
+                <div class="product-card">
+                    <img class="product-img" src="photo.fichier/ASUS ROG X670E.png" alt="imgProcesseeur">
+                    <h3 class="product-title" data-key="mobo_asus_rog_x670e">ASUS ROG X670E</h3>
+                    <hr>
+                    <h1 class="product-price">1.200 MAD</h1>
+                    <p data-key="desc_asus_rog_x670e">Top-tier AM5 board. Ready for PCIe 5.0 and the fastest Ryzen
+                        available</p>
+                    <button class="buttonCarteMere btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+                </div>
+                <div class="product-card">
+                    <img class="product-img" src="photo.fichier/ASUS ROG X670E.png" alt="imgProcesseeur">
+                    <h3 class="product-title" data-key="mobo_asus_rog_x670e">ASUS ROG X670E</h3>
+                    <hr>
+                    <h1 class="product-price">3.000 MAD</h1>
+                    <p data-key="desc_asus_rog_x670e">Top-tier AM5 board. Ready for PCIe 5.0 and the fastest Ryzen
+                        available</p>
+                    <button class="buttonCarteMere btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+                </div>
+                <div class="product-card">
+                    <img class="product-img" src="photo.fichier/ASUS ROG X670E.png" alt="imgProcesseeur">
+                    <h3 class="product-title" data-key="mobo_asus_rog_x670e">ASUS ROG X670E</h3>
+                    <hr>
+                    <h1 class="product-price">3.500 MAD</h1>
+                    <p data-key="desc_asus_rog_x670e">Top-tier AM5 board. Ready for PCIe 5.0 and the fastest Ryzen
+                        available</p>
+                    <button class="buttonCarteMere btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+                </div>
+
+
+                <div class="product-card">
+                    <img class="product-img" src="photo.fichier/ASUS ROG X670E.png" alt="imgProcesseeur">
+                    <h3 class="product-title" data-key="mobo_asus_rog_x670e">ASUS ROG X670E</h3>
+                    <hr>
+                    <h1 class="product-price">6.200 MAD</h1>
+                    <p data-key="desc_asus_rog_x670e">Top-tier AM5 board. Ready for PCIe 5.0 and the fastest Ryzen
+                        available</p>
+                    <button class="buttonCarteMere btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+                </div>
+                <div class="product-card">
+                    <img class="product-img" src="photo.fichier/ASUS ROG X670E.png" alt="imgProcesseeur">
+                    <h3 class="product-title" data-key="mobo_asus_rog_x670e">ASUS ROG X670E</h3>
+                    <hr>
+                    <h1 class="product-price">3.000 MAD</h1>
+                    <p data-key="desc_asus_rog_x670e">Top-tier AM5 board. Ready for PCIe 5.0 and the fastest Ryzen
+                        available</p>
+                    <button class="buttonCarteMere btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+                </div>
+                <div class="product-card">
+                    <img class="product-img" src="photo.fichier/ASUS A320M-K2.png" alt="imgProcesseeur"><br>
+                    <h3 class="product-title" data-key="mobo_asus_a320m">ASUS A320M-K</h3>
+                    <hr>
+                    <h1 class="product-price">2.000 MAD</h1>
+                    <p data-key="desc_asus_a320m">Ultra-budget entry point. Ideal for basic office or light gaming PCs
+                    </p>
+                    <button class="buttonCarteMere btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+                </div>
+                <div class="product-card">
+                    <img class="product-img" src="photo.fichier/ASUS A320M-K2.png" alt="imgProcesseeur"><br>
+                    <h3 class="product-title" data-key="mobo_asus_a320m">ASUS A320M-K</h3>
+                    <hr>
+                    <h1 class="product-price">3.000 MAD</h1>
+                    <p data-key="desc_asus_a320m">Ultra-budget entry point. Ideal for basic office or light gaming PCs
+                    </p>
+                    <button class="buttonCarteMere btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+                </div>
+
+            </div><br><br>
+
+            <div class="cardProcesseur">
+                <div class="product-card">
+                    <img class="product-img" src="photo.fichier/G.Skill Trident Z5 RGB 32GB (2x16).webp"
+                        alt="imgProcesseeur">
+                    <h3 class="product-title" data-key="ram_gskill_trident_z5">G.Skill Trident Z5 32GB</h3>
+                    <hr>
+                    <h1 class="product-price">1.800 MAD</h1>
+                    <p data-key="desc_gskill_trident_z5">The gold standard for DDR5. Ultra-fast speeds with premium RGB
+                    </p>
+                    <button class="buttonRam btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+                </div>
+                <div class="product-card">
+                    <img class="product-img" src="photo.fichier/Corsair Vengeance RGB 32GB (2x16).avif"
+                        alt="imgProcesseeur">
+                    <h3 class="product-title" data-key="ram_corsair_vengeance_32gb">Corsair Vengeance 32GB</h3>
+                    <hr>
+                    <h1 class="product-price">1.200 MAD</h1>
+                    <p data-key="desc_corsair_vengeance_32gb">Extremely popular and reliable. Optimized for both Intel
+                        XMP</p>
+                    <button class="buttonRam btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+                </div>
+                <div class="product-card">
+                    <img class="product-img" src="photo.fichier/Kingston FURY Beast 64GB22.png" alt="imgProcesseeur">
+                    <h3 class="product-title" data-key="ram_kingston_fury_64gb">Kingston FURY Beast 64GB</h3>
+                    <hr>
+                    <h1 class="product-price">2.200 MAD</h1>
+                    <p data-key="desc_kingston_fury_64gb">Great entry-level DDR5. Low profile design that fits under any
+                        CPU</p>
+                    <button class="buttonRam btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+                </div>
+                <div class="product-card">
+                    <img class="product-img" src="photo.fichier/TeamGroup T-Force Delta 32GB (2x16).webp"
+                        alt="imgProcesseeur">
+                    <h3 class="product-title" data-key="ram_teamgroup_tforce_32gb">TeamGroup T-Force 32GB</h3>
+                    <hr>
+                    <h1 class="product-price">1.500 MAD</h1>
+                    <p data-key="desc_teamgroup_tforce_32gb">Bold 120° wide-angle RGB lighting. High-performance RAM</p>
+                    <button class="buttonRam btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+                </div>
+
+                <div class="product-card">
+                    <img class="product-img" src="photo.fichier/G.Skill Ripjaws V 32.avif" alt="imgProcesseeur">
+                    <h3 class="product-title" data-key="ram_gskill_ripjaws_16gb">G.Skill Ripjaws V 16GB</h3>
+                    <hr>
+                    <h1 class="product-price">3.200 MAD</h1>
+                    <p data-key="desc_gskill_ripjaws_16gb">Excellent high-frequency DDR4. Classic design with great heat
+                    </p>
+                    <button class="buttonRam btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+                </div>
+                <div class="product-card">
+                    <img class="product-img" src="photo.fichier/Corsair Vengeance LPX 16GB.avif" alt="imgProcesseeur">
+                    <h3 class="product-title" data-key="ram_corsair_lpx_16gb">Corsair Vengeance LPX 16GB</h3>
+                    <hr>
+                    <h1 class="product-price">1.300 MAD</h1>
+                    <p data-key="desc_corsair_lpx_16gb">The legendary budget king. No RGB, just pure performance</p>
+                    <button class="buttonRam btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+                </div>
+                <div class="product-card">
+                    <img class="product-img" src="photo.fichier/TeamGroup T-Force Vulcan Z 16GB.png"
+                        alt="imgProcesseeur">
+                    <h3 class="product-title" data-key="ram_teamgroup_vulcan_16gb">TeamGroup Vulcan Z 16GB</h3>
+                    <hr>
+                    <h1 class="product-price">2.500 MAD</h1>
+                    <p data-key="desc_teamgroup_vulcan_16gb">The good choice. Solid build quality and very stable for
+                        everyday gaming</p>
+                    <button class="buttonRam btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+                </div>
+                <div class="product-card">
+                    <img class="product-img" src="photo.fichier/Crucial Pro 32GB DDR4.png" alt="imgProcesseeur">
+                    <h3 class="product-title" data-key="ram_crucial_pro_32gb">Crucial Pro 32GB DDR4</h3>
+                    <hr>
+                    <h1 class="product-price">1.000 MAD</h1>
+                    <p data-key="desc_crucial_pro_32gb">Best for heavy multitasking and editing. Clean, professional
+                        look</p>
+                    <button class="buttonRam btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+                </div>
+            </div><br><br>
+
+            <div class="cardProcesseur">
+                <div class="product-card">
+                    <img class="product-img" src="photo.fichier/NZXT Kraken Elite 360 RGB 360mm.webp"
+                        alt="imgProcesseeur">
+                    <h3 class="product-title" data-key="cooler_nzxt_kraken_360">NZXT Kraken Elite 360mm</h3>
+                    <hr>
+                    <h1 class="product-price">1.500 MAD</h1>
+                    <p data-key="desc_nzxt_kraken_360">Premium AIO with a customizable LCD screen for real-time CPU
+                        temps</p>
+                    <button class="buttonRefroidissement btn-add-to-cart" data-key="btn_add_to_cart">Add To
+                        panier</button>
+                </div>
+                <div class="product-card">
+                    <img class="product-img" src="photo.fichier/ASUS ROG Ryujin III 360 360mm.png" alt="imgProcesseeur">
+                    <h3 class="product-title" data-key="cooler_asus_ryujin_iii">ASUS ROG Ryujin III 360mm</h3>
+                    <hr>
+                    <h1 class="product-price">2.300 MAD</h1>
+                    <p data-key="desc_asus_ryujin_iii">The ultimate cooling beast. Features a 3.5" LCD and a built-in
+                    </p>
+                    <button class="buttonRefroidissement btn-add-to-cart" data-key="btn_add_to_cart">Add To
+                        panier</button>
+                </div>
+                <div class="product-card">
+                    <img class="product-img" src="photo.fichier/MSI MAG Liquid M360.png" alt="imgProcesseeur">
+                    <h3 class="product-title" data-key="cooler_msi_mag_m360">MSI MAG Liquid M360</h3>
+                    <hr>
+                    <h1 class="product-price">1.100 MAD</h1>
+                    <p data-key="desc_msi_mag_m360">Aggressive gaming design, Great performance for price</p>
+                    <button class="buttonRefroidissement btn-add-to-cart" data-key="btn_add_to_cart">Add To
+                        panier</button>
+                </div>
+                <div class="product-card">
+                    <img class="product-img" src="photo.fichier/DeepCool LS720 SE 360mm.webp" alt="imgProcesseeur">
+                    <h3 class="product-title" data-key="cooler_deepcool_ls720">DeepCool LS720 SE 360mm</h3>
+                    <hr>
+                    <h1 class="product-price">8.00 MAD</h1>
+                    <p data-key="desc_deepcool_ls720">Clean infinity mirror design. Excellent value for high-end cooling
+                    </p>
+                    <button class="buttonRefroidissement btn-add-to-cart" data-key="btn_add_to_cart">Add To
+                        panier</button>
+                </div>
+
+                <div class="product-card">
+                    <img class="product-img" src="photo.fichier/DeepCool AK620 Digital Dual Tower.avif"
+                        alt="imgProcesseeur">
+                    <h3 class="product-title" data-key="cooler_corsair_rgb_tower">corsair rgb 360mm Tower</h3>
+                    <hr>
+                    <h1 class="product-price">1.500 MAD</h1>
+                    <p data-key="desc_corsair_rgb_tower">The king of air coolers. Silent and powerful enough to compete
+                        with liquid coolers</p>
+                    <button class="buttonRefroidissement btn-add-to-cart" data-key="btn_add_to_cart">Add To
+                        panier</button>
+                </div>
+                <div class="product-card">
+                    <img class="product-img" src="photo.fichier/h1 corssair.avif" alt="imgProcesseeur">
+                    <h3 class="product-title" data-key="cooler_corsair_h100">Corsair H100 RGBTower</h3>
+                    <hr>
+                    <h1 class="product-price">1.000 MAD</h1>
+                    <p data-key="desc_corsair_h100">Extremely quiet and stealthy. All-black design that looks
+                        professional and clean</p>
+                    <button class="buttonRefroidissement btn-add-to-cart" data-key="btn_add_to_cart">Add To
+                        panier</button>
+                </div>
+                <div class="product-card">
+                    <img class="product-img" src="photo.fichier/DeepCool AK620 Digital Dual Tower.webp"
+                        alt="imgProcesseeur">
+                    <h3 class="product-title" data-key="cooler_deepcool_ak620">DeepCool AK620 Dual</h3>
+                    <hr>
+                    <h1 class="product-price">120 MAD</h1>
+                    <p data-key="desc_deepcool_ak620">Modern look with a digital display on top showing real-time CPU
+                        temperature</p>
+                    <button class="buttonRefroidissement btn-add-to-cart" data-key="btn_add_to_cart">Add To
+                        panier</button>
+                </div>
+                <div class="product-card">
+                    <img class="product-img" src="photo.fichier/CORSAIR iCUE LINK TITAN 360 RX LCD Liquid CPU.webp"
+                        alt="imgProcesseeur">
+                    <h3 class="product-title" data-key="cooler_thermalright_x120">Thermalright X120 Tower</h3>
+                    <hr>
+                    <h1 class="product-price">1.300 MAD</h1>
+                    <p data-key="desc_thermalright_x120">Unbeatable value for cooling i5 or Ryzen 5 processors, Best
+                        performance</p>
+                    <button class="buttonRefroidissement btn-add-to-cart" data-key="btn_add_to_cart">Add To
+                        panier</button>
+                </div>
+            </div><br><br>
+
+
+            <div class="cardProcesseur">
+                <div class="product-card">
+                    <img class="product-img" src="photo.fichier/ryzen7.png" alt="imgProcesseeur">
+                    <h3 class="product-title" data-key="cpu_ryzen5_7600x">Ryzen 5 7600X</h3>
+                    <hr>
+                    <h1 class="product-price">2.600 MAD</h1>
+                    <p data-key="desc_ryzen5_7600x">The perfect entry for the AM5 platform.high-speed DDR5</p>
+                    <button class="buttonCpu btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+                </div>
+                <div class="product-card">
+                    <img class="product-img" src="photo.fichier/ryzen7.png" alt="imgProcesseeur">
+                    <h3 class="product-title" data-key="cpu_ryzen5_5600">Ryzen 5 5600</h3>
+                    <hr>
+                    <h1 class="product-price">2.800 MAD</h1>
+                    <p data-key="desc_ryzen5_5600">The ultimate value king for budget 1080p gaming builds</p>
+                    <button class="buttonCpu btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+                </div>
+                <div class="product-card">
+                    <img class="product-img" src="photo.fichier/ryzen7.png" alt="imgProcesseeur">
+                    <h3 class="product-title" data-key="cpu_ryzen5_7500x">Ryzen 5 7500X</h3>
+                    <hr>
+                    <h1 class="product-price">3.100 MAD</h1>
+                    <p data-key="desc_ryzen5_7500x">Elite mid-range power that rivals previous-gen i9 models.</p>
+                    <button class="buttonCpu btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+                </div>
+                <div class="product-card">
+                    <img class="product-img" src="photo.fichier/ryzen7.png" alt="imgProcesseeur">
+                    <h3 class="product-title" data-key="cpu_ryzen5_5800x">Ryzen 5 5800x</h3>
+                    <hr>
+                    <h1 class="product-price">1.300 MAD</h1>
+                    <p data-key="desc_ryzen5_5800x">High-performance 12-core CPU, great for gaming</p>
+                    <button class="buttonCpu btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+                </div>
+
+                <div class="product-card">
+                    <img class="product-img" src="photo.fichier/ryzen9.png" alt="imgProcesseeur">
+                    <h3 class="product-title" data-key="cpu_ryzen9_7950x3d">Ryzen9 7950X3D</h3>
+                    <hr>
+                    <h1 class="product-price">2.000 MAD</h1>
+                    <p data-key="desc_ryzen9_7950x3d">The ultimate hybrid for pro work and elite gaming.</p>
+                    <button class="buttonCpu btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+                </div>
+                <div class="product-card">
+                    <img class="product-img" src="photo.fichier/ryzen9.png" alt="imgProcesseeur">
+                    <h3 class="product-title" data-key="cpu_ryzen9_9900x">Ryzen 9 9900X</h3>
+                    <hr>
+                    <h1 class="product-price">4.500 MAD</h1>
+                    <p data-key="desc_ryzen9_9900x">Next-gen Zen 5 power for future-proof performance</p>
+                    <button class="buttonCpu btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+                </div>
+                <div class="product-card">
+                    <img class="product-img" src="photo.fichier/ryzen5.png" alt="imgProcesseeur">
+                    <h3 class="product-title" data-key="cpu_ryzen7_7800x3d">Ryzen 7 7800X3D</h3>
+                    <hr>
+                    <h1 class="product-price">3.500 MAD</h1>
+                    <p data-key="desc_ryzen7_7800x3d">The World's Best Gaming CPU. Maximum FPS</p>
+                    <button class="buttonCpu btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+                </div>
+                <div class="product-card">
+                    <img class="product-img" src="photo.fichier/ryzen5.png" alt="imgProcesseeur">
+                    <h3 class="product-title" data-key="cpu_ryzen7_9700x">Ryzen 7 9700X</h3>
+                    <hr>
+                    <h1 class="product-price">2.000 MAD</h1>
+                    <p data-key="desc_ryzen7_9700x">Ultra-efficient 8-core CPU for cool, fast gaming</p>
+                    <button class="buttonCpu btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+                </div>
+
+                <div class="product-card">
+                    <img class="product-img" src="photo.fichier/cpu1.png" alt="imgProcesseeur">
+                    <h3 class="product-title" data-key="cpu_i9_14900ks">i9-14900KS</h3>
+                    <hr>
+                    <h1 class="product-price">6.000 MAD</h1>
+                    <p data-key="desc_i9_14900ks">Extreme 6.2 GHz speed for world-record performance.</p>
+                    <button class="buttonCpu btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+                </div>
+                <div class="product-card">
+                    <img class="product-img" src="photo.fichier/cpu1.png" alt="imgProcesseeur">
+                    <h3 class="product-title" data-key="cpu_i9_13200k">i9-13200K</h3>
+                    <hr>
+                    <h1 class="product-price">7.500 MAD</h1>
+                    <p data-key="desc_i9_13200k">Best for heavy multitasking and 8K video editing</p>
+                    <button class="buttonCpu btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+                </div>
+                <div class="product-card">
+                    <img class="product-img" src="photo.fichier/cpu3.png" alt="imgProcesseeur">
+                    <h3 class="product-title" data-key="cpu_intel_ultra_7265k">Intel Ultra 7265K</h3>
+                    <hr>
+                    <h1 class="product-price">5.800 MAD</h1>
+                    <p data-key="desc_intel_ultra_7265k">High-end power with improved thermal efficiency</p>
+                    <button class="buttonCpu btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+                </div>
+                <div class="product-card">
+                    <img class="product-img" src="photo.fichier/i5.png" alt="imgProcesseeur">
+                    <h3 class="product-title" data-key="cpu_i5_14600k">i5-14600K</h3>
+                    <hr>
+                    <h1 class="product-price">4.200 MAD</h1>
+                    <p data-key="desc_i5_14600k">The go-to choice for high-FPS mid-range gaming</p>
+                    <button class="buttonCpu btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+                </div>
+
+                <div class="product-card">
+                    <img class="product-img" src="photo.fichier/i7.png" alt="imgProcesseeur">
+                    <h3 class="product-title" data-key="cpu_i7_13700k">i7-13700K</h3>
+                    <hr>
+                    <h1 class="product-price">3.500 MAD</h1>
+                    <p data-key="desc_i7_13700k">Reliable high-performance for gaming and streaming</p>
+                    <button class="buttonCpu btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+                </div>
+                <div class="product-card">
+                    <img class="product-img" src="photo.fichier/i5.png" alt="imgProcesseeur">
+                    <h3 class="product-title" data-key="cpu_i5_13400f">i5-13400F</h3>
+                    <hr>
+                    <h1 class="product-price">2.500 MAD</h1>
+                    <p data-key="desc_i5_13400f">Budget-friendly king for cool and quiet gaming</p>
+                    <button class="buttonCpu btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+                </div>
+                <div class="product-card">
+                    <img class="product-img" src="photo.fichier/i5.png" alt="imgProcesseeur">
+                    <h3 class="product-title" data-key="cpu_i5_14100f">i5-14100F</h3>
+                    <hr>
+                    <h1 class="product-price">1.400 MAD</h1>
+                    <p data-key="desc_i5_14100f">Solid entry-level quad-core for 1080p gaming</p>
+                    <button class="buttonCpu btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+                </div>
+                <div class="product-card">
+                    <img class="product-img" src="photo.fichier/ryzen9.png" alt="imgProcesseeur">
+                    <h3 class="product-title" data-key="cpu_ryzen9_9950x">Ryzen9 9950X</h3>
+                    <hr>
+                    <h1 class="product-price">7.000 MAD</h1>
+                    <p data-key="desc_ryzen9_9950x">16-core monster for intense workstation workloads</p>
+                    <button class="buttonCpu btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+                </div>
+            </div> <br><br>
+
+            <div class="cardProcesseur">
+                <div class="product-card">
+                    <img class="product-img" src="photo.fichier/PC num11.png" alt="imgProcesseeur">
+                    <p class="product-title" data-key="pc_extreme_i9">i9-14900KS | RTX 4090 OC | 96GB DDR5 | 4TB NVMe
+                        Gen5 SSD</p>
+                    <hr>
+                    <h1 class="product-price">20.000 MAD</h1>
+                    <button class="buttonPc btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+                </div>
+                <div class="product-card">
+                    <img class="product-img" src="photo.fichier/PC num1.png" alt="imgProcesseeur">
+                    <p class="product-title" data-key="pc_high_ryzen7">Ryzen 7 7800X3D | RTX 4070 Ti Super | 32GB DDR5 |
+                        2TB NVMe</p>
+                    <hr>
+                    <h1 class="product-price">7.000 MAD</h1>
+                    <button class="buttonPc btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+                </div>
+                <div class="product-card">
+                    <img class="product-img" src="photo.fichier/PC num10.png" alt="imgProcesseeur">
+                    <p class="product-title" data-key="pc_strix_ryzen9">Ryzen 9 9950X | RTX 4090 Strix OC | 128GB DDR5 |
+                        4TB NVMe</p>
+                    <hr>
+                    <h1 class="product-price">50.000 MAD</h1>
+                    <button class="buttonPc btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+                </div>
+                <div class="product-card">
+                    <img class="product-img" src="photo.fichier/PC num13.png" alt="imgProcesseeur">
+                    <p class="product-title" data-key="pc_threadripper_dual">Threadripper 7970X | 2x RTX 4090 Dual |
+                        256GB DDR5 ECC | 16TB</p>
+                    <hr>
+                    <h1 class="product-price">60.000 MAD</h1>
+                    <button class="buttonPc btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+                </div>
+
+                <div class="product-card">
+                    <img class="product-img" src="photo.fichier/PC num5.png" alt="imgProcesseeur">
+                    <p class="product-title" data-key="pc_mid_i5">i5-13600K | RTX 4060 Ti | 32GB DDR5 | 1TB NVMe</p>
+                    <hr>
+                    <h1 class="product-price">12.000 MAD</h1>
+                    <button class="buttonPc btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+                </div>
+                <div class="product-card">
+                    <img class="product-img" src="photo.fichier/PC num7.webp" alt="imgProcesseeur">
+                    <p class="product-title" data-key="pc_mid_i7">i7-14700K | RTX 4070 Super | 32GB DDR5 | 2TB NVMe</p>
+                    <hr>
+                    <h1 class="product-price">16.000 MAD</h1>
+                    <button class="buttonPc btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+                </div>
+                <div class="product-card">
+                    <img class="product-img" src="photo.fichier/PC num9.png" alt="imgProcesseeur">
+                    <p class="product-title" data-key="pc_high_i9">i9-14900K | RTX 4080 Super | 64GB DDR5 | 2TB NVMe</p>
+                    <hr>
+                    <h1 class="product-price">24.000 MAD</h1>
+                    <button class="buttonPc btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+                </div>
+                <div class="product-card">
+                    <img class="product-img" src="photo.fichier/PC num12.png" alt="imgProcesseeur">
+                    <p class="product-title" data-key="pc_elite_ryzen9">Ryzen 9 7950X3D | RTX 4090 | 64GB DDR5 | 2TB</p>
+                    <hr>
+                    <h1 class="product-price">32.000 MAD</h1>
+                    <button class="buttonPc btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+                </div>
+
+                <div class="product-card">
+                    <img class="product-img" src="photo.fichier/pc_3.webp" alt="imgProcesseeur">
+                    <p class="product-title" data-key="pc_budget_i3">i3-12100F | RX 6500 XT | 16GB DDR4 | 500GB SSD</p>
+                    <hr>
+                    <h1 class="product-price">4.500 MAD</h1>
+                    <button class="buttonPc btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+                </div>
+                <div class="product-card">
+                    <img class="product-img" src="photo.fichier/PC num2.png" alt="imgProcesseeur">
+                    <p class="product-title" data-key="pc_budget_ryzen5">Ryzen 5 5500 | RX 6600 | 16GB DDR4 | 500GB SSD
+                    </p>
+                    <hr>
+                    <h1 class="product-price">5500 MAD</h1>
+                    <button class="buttonPc btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+                </div>
+                <div class="product-card">
+                    <img class="product-img" src="photo.fichier/PC num3.png" alt="imgProcesseeur">
+                    <p class="product-title" data-key="pc_entry_i3">i3-13100F | RTX 3050 | 16GB DDR4 | 1TB SSD</p>
+                    <hr>
+                    <h1 class="product-price">6.550 MAD</h1>
+                    <button class="buttonPc btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+                </div>
+                <div class="product-card">
+                    <img class="product-img" src="photo.fichier/PC num4.webp" alt="imgProcesseeur">
+                    <p class="product-title" data-key="pc_mid_ryzen5">Ryzen 5 7600 | RTX 4060 | 16GB DDR5 | 1TB NVMe</p>
+                    <hr>
+                    <h1 class="product-price">8.500 MAD</h1>
+                    <button class="buttonPc btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+                </div>
+
+                <div class="product-card">
+                    <img class="product-img" src="photo.fichier/a820aea929194fe98a126caeeffac566-1006.webp"
+                        alt="imgProcesseeur">
+                    <hr>
+                    <h3 class="product-title" data-key="kb_redragon_k552">Redragon K552</h3>
+                    <h1 class="product-price">450 MAD</h1>
+                    <p data-key="desc_kb_redragon_k552">Redragon K552 RGB | 100% | Mechanical Blue Switches</p>
+                    <button class="buttonAcessoire btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+                </div>
+                <div class="product-card">
+                    <img class="product-img" src="photo.fichier/maxsize(800x800).png" alt="imgProcesseeur">
+                    <hr>
+                    <h3 class="product-title" data-key="kb_steelseries_apex5">SteelSeries Apex 5</h3>
+                    <h1 class="product-price">1.000 MAD</h1>
+                    <p data-key="desc_kb_steelseries_apex5">SteelSeries Apex 5 | 100% | Hybrid Mechanical | RGB</p>
+                    <button class="buttonAcessoire btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+                </div>
+                <div class="product-card">
+                    <img class="product-img" src="photo.fichier/redragonk552.webp" alt="imgProcesseeur">
+                    <hr>
+                    <h3 class="product-title" data-key="kb_corsair_k70">Corsair K70 kyboard</h3>
+                    <h1 class="product-price">1.700 MAD</h1>
+                    <p data-key="desc_kb_corsair_k70">Corsair K70 RGB PRO | Cherry MX | PBT</p>
+                    <button class="buttonAcessoire btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+                </div>
+                <div class="product-card">
+                    <img class="product-img" src="photo.fichier/razer Kyboard.png" alt="imgProcesseeur">
+                    <hr>
+                    <h3 class="product-title" data-key="kb_razer_v3_pro">Razer kyboard V3 Pro</h3>
+                    <h1 class="product-price">250 MAD</h1>
+                    <p data-key="desc_kb_razer_v3_pro">Razer Huntsman V3 Pro | Analog Optical | Rapid</p>
+                    <button class="buttonAcessoire btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+                </div>
+
+                <div class="product-card">
+                    <img class="product-img" src="photo.fichier/bdc3f08562a94e988898c0f520f82b19-2858.webp"
+                        alt="imgProcesseeur">
+                    <hr>
+                    <h3 class="product-title" data-key="kb_redragon_fizz_300">Redragon K617 Fizz</h3>
+                    <h1 class="product-price">300 MAD</h1>
+                    <p data-key="desc_kb_redragon_fizz_300">Redragon K617 Fizz | Blue Switches | TKL</p>
+                    <button class="buttonAcessoire btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+                </div>
+                <div class="product-card">
+                    <img class="product-img" src="photo.fichier/shieKyboard.webp" alt="imgProcesseeur">
+                    <hr>
+                    <h3 class="product-title" data-key="kb_redragon_k630">Redragon K630</h3>
+                    <h1 class="product-price">1.000 MAD</h1>
+                    <p data-key="desc_kb_redragon_k630">Redragon K630 RGB | Blue Switches | TKL</p>
+                    <button class="buttonAcessoire btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+                </div>
+                <div class="product-card">
+                    <img class="product-img" src="photo.fichier/readragon11111111222.png" alt="imgProcesseeur">
+                    <hr>
+                    <h3 class="product-title" data-key="kb_hyperx_alloy">HyperX Alloy TKL</h3>
+                    <h1 class="product-price">1.000 MAD</h1>
+                    <p data-key="desc_kb_hyperx_alloy">HyperX Alloy | Red Switches | TKL 80%</p>
+                    <button class="buttonAcessoire btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+                </div>
+                <div class="product-card">
+                    <img class="product-img" src="photo.fichier/kyb8.png" alt="imgProcesseeur">
+                    <hr>
+                    <h3 class="product-title" data-key="kb_redragon_fizz_900">Readragon K617 60%</h3>
+                    <h1 class="product-price">900 MAD</h1>
+                    <p data-key="desc_kb_redragon_fizz_900">Redragon K617 Fizz | Aqua Switches (Brown-like)</p>
+                    <button class="buttonAcessoire btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+                </div>
+                <div class="product-card">
+                    <img class="product-img" src="photo.fichier/kyb1.png" alt="imgProcesseeur">
+                    <hr>
+                    <h3 class="product-title" data-key="kb_steelseries_apex">SteelSeries Apex</h3>
+                    <h1 class="product-price">450 MAD</h1>
+                    <p data-key="desc_kb_steelseries_apex">SteelSeries Apex 4 | Hybrid Mechanical | RGB</p>
+                    <button class="buttonAcessoire btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+                </div>
+                <div class="product-card">
+                    <img class="product-img" src="photo.fichier/bdc3f08562a94e988898c0f520f82b19-2858.webp"
+                        alt="imgProcesseeur">
+                    <hr>
+                    <h3 class="product-title" data-key="kb_logitech_g715">Logitech G715</h3>
+                    <h1 class="product-price">1.000 MAD</h1>
+                    <p data-key="desc_kb_logitech_g715">Logitech G715 Wireless | Brown Switches | RGB</p>
+                    <button class="buttonAcessoire btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+                </div>
+                <div class="product-card">
+                    <img class="product-img" src="photo.fichier/K70_RGB_PRO_PBT_01.avif" alt="imgProcesseeur">
+                    <hr>
+                    <h3 class="product-title" data-key="mouse_razer_deathadder_v2_high">Razer DeathAdder</h3>
+                    <h1 class="product-price">1.700 MAD</h1>
+                    <p data-key="desc_mouse_razer_deathadder_v2_high">Razer DeathAdder V2 | Cherry MX | PBT</p>
+                    <button class="buttonAcessoire btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+                </div>
+                <div class="product-card">
+                    <img class="product-img" src="photo.fichier/kyb2.png" alt="imgProcesseeur">
+                    <hr>
+                    <h3 class="product-title" data-key="headset_logitech_g435_high">Logitech G435</h3>
+                    <h1 class="product-price">1.800 MAD</h1>
+                    <p data-key="desc_headset_logitech_g435_high">Logitech G435 Lightspeed | Wireless | Dolby Atmos</p>
+                    <button class="buttonAcessoire btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+                </div>
+
+                <div class="product-card">
+                    <img class="product-img" src="photo.fichier/kyb3.png" alt="imgProcesseeur">
+                    <hr>
+                    <h3 class="product-title" data-key="mouse_xtrmlab_vortex">XTRMLAB Vortex</h3>
+                    <h1 class="product-price">300 MAD</h1>
+                    <p data-key="desc_mouse_xtrmlab_vortex">XTRMLAB Vortex | 8K DPI | RGB 75% Browen Swsitches</p>
+                    <button class="buttonAcessoire btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+                </div>
+                <div class="product-card">
+                    <img class="product-img" src="photo.fichier/kyb4.png" alt="imgProcesseeur">
+                    <hr>
+                    <h3 class="product-title" data-key="mouse_xtrmlab_scope">XTRMLAB Scope</h3>
+                    <h1 class="product-price">600 MAD</h1>
+                    <p data-key="desc_mouse_xtrmlab_scope">XTRMLAB Scope | 20K Optical | Ergonomic</p>
+                    <button class="buttonAcessoire btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+                </div>
+                <div class="product-card">
+                    <img class="product-img" src="photo.fichier/kyb5.png" alt="imgProcesseeur">
+                    <hr>
+                    <h3 class="product-title" data-key="kb_xtrmlab_xgc">XTRMLAB XGC</h3>
+                    <h1 class="product-price">500 MAD</h1>
+                    <p data-key="desc_kb_xtrmlab_xgc">XTRMLAB XGC | Lightweight red switches 60%</p>
+                    <button class="buttonAcessoire btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+                </div>
+                <div class="product-card">
+                    <img class="product-img" src="photo.fichier/kyb6.png" alt="imgProcesseeur">
+                    <hr>
+                    <h3 class="product-title" data-key="mouse_xtrmlab_matrix">XTRMLAB Matrix</h3>
+                    <h1 class="product-price">800 MAD</h1>
+                    <p data-key="desc_mouse_xtrmlab_matrix">XTRMLAB Matrix | 8K DPI | RGB 60% Blue switches magnetique
+                    </p>
+                    <button class="buttonAcessoire btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+                </div>
+
+                <div class="product-card">
+                    <img class="product-img" src="photo.fichier/g203-mouse-top-angle-black-gallery-1.png"
+                        alt="imgProcesseeur">
+                    <hr>
+                    <h3 class="product-title" data-key="mouse_logitech_superlight">Logitech Superlight</h3>
+                    <h1 class="product-price">1.300 MAD</h1>
+                    <p data-key="desc_mouse_logitech_superlight">Logitech G Pro X Superlight | Wireless | 63g</p>
+                    <button class="buttonAcessoire btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+                </div>
+                <div class="product-card">
+                    <img class="product-img" src="photo.fichier/mouse razer.png" alt="imgProcesseeur">
+                    <hr>
+                    <h3 class="product-title" data-key="mouse_razer_viper_v3">Razer Viper V3</h3>
+                    <h1 class="product-price">1.600 MAD</h1>
+                    <p data-key="desc_mouse_razer_viper_v3">Razer Viper V3 Pro | 8K Polling | 35K DPI</p>
+                    <button class="buttonAcessoire btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+                </div>
+                <div class="product-card">
+                    <img class="product-img" src="photo.fichier/Mouse10.png" alt="imgProcesseeur">
+                    <hr>
+                    <h3 class="product-title" data-key="mouse_attack_shark_x3">Attack shark X3 pro</h3>
+                    <h1 class="product-price">2.300 MAD</h1>
+                    <p data-key="desc_mouse_attack_shark_x3">ASUS ROG Harpe Ace Extreme | Carbon Fiber | 42g</p>
+                    <button class="buttonAcessoire btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+                </div>
+                <div class="product-card">
+                    <img class="product-img" src="photo.fichier/mousev5.png" alt="imgProcesseeur">
+                    <hr>
+                    <h3 class="product-title" data-key="mouse_logitech_g502x">Logitech G502 X Plus</h3>
+                    <h1 class="product-price">1.550 MAD</h1>
+                    <p data-key="desc_mouse_logitech_g502x">Logitech G502 X Plus | LIGHTSPEED Wireless | RGB</p>
+                    <button class="buttonAcessoire btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+                </div>
+
+                <div class="product-card">
+                    <img class="product-img" src="photo.fichier/pro-x-superlight-black-gallery-6.png"
+                        alt="imgProcesseeur">
+                    <hr>
+                    <h3 class="product-title" data-key="mouse_logitech_gpro">Logitech G-Pro</h3>
+                    <h1 class="product-price">900 MAD</h1>
+                    <p data-key="desc_mouse_logitech_gpro">Logitech G-Pro (Wireless) | 8K DPI | RGB</p>
+                    <button class="buttonAcessoire btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+                </div>
+                <div class="product-card">
+                    <img class="product-img" src="photo.fichier/mouse razer v3.png" alt="imgProcesseeur">
+                    <hr>
+                    <h3 class="product-title" data-key="mouse_razer_deathadder_v2">Razer DeathAdder V2</h3>
+                    <h1 class="product-price">750 MAD</h1>
+                    <p data-key="desc_mouse_razer_deathadder_v2">Razer DeathAdder V2 | 20K Optical | Ergonomic</p>
+                    <button class="buttonAcessoire btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+                </div>
+                <div class="product-card">
+                    <img class="product-img"
+                        src="photo.fichier/pro-x-superlight-22222222-mice-top-angle-pink-gallery-1-new.png"
+                        alt="imgProcesseeur">
+                    <hr>
+                    <h3 class="product-title" data-key="mouse_logitech_superlight_pink">Logitech Superlight</h3>
+                    <h1 class="product-price">1.350 MAD</h1>
+                    <p data-key="desc_mouse_logitech_superlight_pink">Logitech Superlight | Pink | Tunable Weights</p>
+                    <button class="buttonAcessoire btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+                </div>
+                <div class="product-card">
+                    <img class="product-img" src="photo.fichier/mouse1.png" alt="imgProcesseeur">
+                    <hr>
+                    <h3 class="product-title" data-key="mouse_zowie_ec2">ZOWIE EC2-CW</h3>
+                    <h1 class="product-price">1.600 MAD</h1>
+                    <p data-key="desc_mouse_zowie_ec2">ZOWIE EC2-CW | Wireless | Pro CS/Valorant Choice</p>
+                    <button class="buttonAcessoire btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+                </div>
+
+                <div class="product-card">
+                    <img class="product-img" src="photo.fichier/mouse2.png" alt="imgProcesseeur">
+                    <hr>
+                    <h3 class="product-title" data-key="mouse_razer_viper_white">Razer Viper</h3>
+                    <h1 class="product-price">1.650 MAD</h1>
+                    <p data-key="desc_mouse_razer_viper_white">Razer Viper (V3 Pro White) | Wireless | 120h Battery</p>
+                    <button class="buttonAcessoire btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+                </div>
+                <div class="product-card">
+                    <img class="product-img" src="photo.fichier/mouse3.png" alt="imgProcesseeur">
+                    <hr>
+                    <h3 class="product-title" data-key="mouse_pulsar_x2">Pulsar X2</h3>
+                    <h1 class="product-price">1.100 MAD</h1>
+                    <p data-key="desc_mouse_pulsar_x2">Pulsar X2 | ANC | Red 1000hz 24000dpi</p>
+                    <button class="buttonAcessoire btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+                </div>
+                <div class="product-card">
+                    <img class="product-img" src="photo.fichier/mouse4.png" alt="imgProcesseeur">
+                    <hr>
+                    <h3 class="product-title" data-key="mouse_xtrmlab_matrix_wired">XTRMLAB Matrix</h3>
+                    <h1 class="product-price">350 MAD</h1>
+                    <p data-key="desc_mouse_xtrmlab_matrix_wired">XTRMLAB Matrix | Wired | PC/Android</p>
+                    <button class="buttonAcessoire btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+                </div>
+                <div class="product-card">
+                    <img class="product-img" src="photo.fichier/mousev8.png" alt="imgProcesseeur">
+                    <hr>
+                    <h3 class="product-title" data-key="mouse_razer_viper_v2">Razer Viper (V2 Pro)</h3>
+                    <h1 class="product-price">1.200 MAD</h1>
+                    <p data-key="desc_mouse_razer_viper_v2">Razer Viper (V2 Pro) | Wireless | 120h Battery | DTS:X</p>
+                    <button class="buttonAcessoire btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+                </div>
+
+                <div class="product-card">
+                    <img class="product-img" src="photo.fichier/mousev4.png" alt="imgProcesseeur">
+                    <hr>
+                    <h3 class="product-title" data-key="mouse_logitech_gpro_duplicate">Logitech G-Pro</h3>
+                    <h1 class="product-price">900 MAD</h1>
+                    <p data-key="desc_mouse_logitech_gpro_duplicate">Logitech G-Pro (Wireless) | 8K DPI | RGB</p>
+                    <button class="buttonAcessoire btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+                </div>
+                <div class="product-card">
+                    <img class="product-img" src="photo.fichier/mousev2.png" alt="imgProcesseeur">
+                    <hr>
+                    <h3 class="product-title" data-key="mouse_xtrmlab_morpheo">XTRMLAB Morpheo</h3>
+                    <h1 class="product-price">450 MAD</h1>
+                    <p data-key="desc_mouse_xtrmlab_morpheo">XTRMLAB Morpheo | Wired | PC/Android</p>
+                    <button class="buttonAcessoire btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+                </div>
+                <div class="product-card">
+                    <img class="product-img" src="photo.fichier/mousev3.png" alt="imgProcesseeur">
+                    <hr>
+                    <h3 class="product-title" data-key="mouse_attack_shark_r5">Attack shark R5</h3>
+                    <h1 class="product-price">1.500 MAD</h1>
+                    <p data-key="desc_mouse_attack_shark_r5">Attack shark R5 | Wireless | 120h Battery</p>
+                    <button class="buttonAcessoire btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+                </div>
+                <div class="product-card">
+                    <img class="product-img" src="photo.fichier/mousev7.png" alt="imgProcesseeur">
+                    <hr>
+                    <h3 class="product-title" data-key="mouse_logitech_g502_white">Logitech G502</h3>
+                    <h1 class="product-price">1.300 MAD</h1>
+                    <p data-key="desc_mouse_logitech_g502_white">Logitech G502 (X Wireless) White 1000hz</p>
+                    <button class="buttonAcessoire btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+                </div>
+
+                <div class="product-card">
+                    <img class="product-img" src="photo.fichier/g435-3qtr-front-left-angle-black-gallery-1.webp"
+                        alt="imgProcesseeur">
+                    <h3 class="product-title" data-key="headset_logitech_g435">LOGITECH G G435 Noir</h3>
+                    <hr>
+                    <h1 class="product-price">1.000 MAD</h1>
+                    <p data-key="desc_headset_logitech_g435">LOGITECH G G435 Noir 2.1 Sound Sterio audio</p>
+                    <button class="buttonAcessoire btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+                </div>
+                <div class="product-card">
+                    <img class="product-img" src="photo.fichier/casque2.png" alt="imgProcesseeur">
+                    <h3 class="product-title" data-key="headset_hyperx_cloud">HyperX Cloud Black</h3>
+                    <hr>
+                    <h1 class="product-price">1.300 MAD</h1>
+                    <p data-key="desc_headset_hyperx_cloud">HyperX Cloud Dual Chamber Drivers</p>
+                    <button class="buttonAcessoire btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+                </div>
+                <div class="product-card">
+                    <img class="product-img" src="photo.fichier/casque3.png" alt="imgProcesseeur">
+                    <h3 class="product-title" data-key="headset_logitech_zone">Logitech Zone 100</h3>
+                    <hr>
+                    <h1 class="product-price">1.000 MAD</h1>
+                    <p data-key="desc_headset_logitech_zone">Logitech Zone Vibe 100 | USB Connectivity</p>
+                    <button class="buttonAcessoire btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+                </div>
+                <div class="product-card">
+                    <img class="product-img" src="photo.fichier/casque14.png" alt="imgProcesseeur">
+                    <h3 class="product-title" data-key="headset_logitech_prox">Logitech PRO X (Pink)</h3>
+                    <hr>
+                    <h1 class="product-price">800 MAD</h1>
+                    <p data-key="desc_headset_logitech_prox">Nacon Revolution Unlimited Pro | Wireless | Customizable
+                        Weights</p>
+                    <button class="buttonAcessoire btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+                </div>
+
+                <div class="product-card">
+                    <img class="product-img" src="photo.fichier/casque5.png" alt="imgProcesseeur">
+                    <h3 class="product-title" data-key="headset_jbl_quantum">JBL Quantum 400</h3>
+                    <hr>
+                    <h1 class="product-price">2.000 MAD</h1>
+                    <p data-key="desc_headset_jbl_quantum">Hybrid Wired | Flip-up Boom Mic audio</p>
+                    <button class="buttonAcessoire btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+                </div>
+                <div class="product-card">
+                    <img class="product-img" src="photo.fichier/casque6.png" alt="imgProcesseeur">
+                    <h3 class="product-title" data-key="headset_razer_blackshark_v1">Razer Blackshark V1</h3>
+                    <hr>
+                    <h1 class="product-price">1.800 MAD</h1>
+                    <p data-key="desc_headset_razer_blackshark_v1">Xbox Elite Series 2 | Wireless | Interchangeable
+                        Paddles</p>
+                    <button class="buttonAcessoire btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+                </div>
+                <div class="product-card">
+                    <img class="product-img" src="photo.fichier/casque7.png" alt="imgProcesseeur">
+                    <h3 class="product-title" data-key="headset_razer_blackshark_v2">Razer Blackshark V2-X</h3>
+                    <hr>
+                    <h1 class="product-price">1.600 MAD</h1>
+                    <p>Flydigi Apex 4 | Force Feedback Triggers</p>
+                    <button class="buttonAcessoire btn-add-to-cart">Add To panier</button>
+                </div>
+
+                <div class="product-card">
+                    <img class="product-img" src="photo.fichier/casque8.png" alt="imgProcesseeur">
+                    <h3 class="product-title" data-key="headset_hyperx_cloud_iii">HyperX Cloud III Black</h3>
+                    <hr>
+                    <h1 class="product-price">1.800 MAD</h1>
+                    <p data-key="desc_headset_hyperx_cloud_iii">Next-Gen Gaming Headset | DTS Headphone:X Spatial Audio
+                    </p>
+                    <button class="buttonAcessoire btn-add-to-cart">Add To panier</button>
+                </div>
+
+                <div class="product-card">
+                    <img class="product-img" src="photo.fichier/casque9.png" alt="imgProcesseeur">
+                    <h3 class="product-title" data-key="headset_hyperx_cloud_ii">HyperX Cloud II Black</h3>
+                    <hr>
+                    <h1 class="product-price">600 MAD</h1>
+                    <p data-key="desc_headset_hyperx_cloud_ii">Best sound audio , Stereo gaming 4.0</p>
+                    <button class="buttonAcessoire btn-add-to-cart">Add To panier</button>
+                </div>
+
+                <div class="product-card">
+                    <img class="product-img" src="photo.fichier/casque15.png" alt="imgProcesseeur">
+                    <h3 class="product-title" data-key="headset_logitech_prox_black">Logitech PRO X (Black)</h3>
+                    <hr>
+                    <h1 class="product-price">1.600 MAD</h1>
+                    <p data-key="desc_headset_logitech_prox_black">Pro-Grade Gaming Headset | Blue VO!CE Mic Tech |
+                        Memory Foam</p>
+                    <button class="buttonAcessoire btn-add-to-cart">Add To panier</button>
+                </div>
+
+                <div class="product-card">
+                    <img class="product-img" src="photo.fichier/casque12.png" alt="imgProcesseeur">
+                    <h3 class="product-title" data-key="headset_logitech_g321_light">Logitech G321 light speed</h3>
+                    <hr>
+                    <h1 class="product-price">600 MAD</h1>
+                    <p data-key="desc_headset_logitech_g321_light">LIGHTSPEED Wireless Gaming Headset | Lightweight
+                        design</p>
+                    <button class="buttonAcessoire btn-add-to-cart">Add To panier</button>
+                </div>
+
+                <div class="product-card">
+                    <img class="product-img" src="photo.fichier/casque13.png" alt="imgProcesseeur">
+                    <h3 class="product-title" data-key="headset_logitech_g321_sans">Logitech G321 (sans fil)</h3>
+                    <hr>
+                    <h1 class="product-price">1.500 MAD</h1>
+                    <p data-key="desc_headset_logitech_g321_sans">Headset Tournament Edition Wireless | Extra Bass Audio
+                    </p>
+                    <button class="buttonAcessoire btn-add-to-cart">Add To panier</button>
+                </div>
+
+                <div class="product-card">
+                    <img class="product-img" src="photo.fichier/cont1.png" alt="imgProcesseeur">
+                    <h3 class="product-title" data-key="controller_ps4_blue">Controller PS4</h3>
+                    <hr>
+                    <h1 class="product-price">600 MAD</h1>
+                    <p data-key="desc_controller_ps4_blue">Wireless controller for PlayStation 4 (Blue)</p>
+                    <button class="buttonAcessoire btn-add-to-cart">Add To panier</button>
+                </div>
+
+                <div class="product-card">
+                    <img class="product-img" src="photo.fichier/cont0.png" alt="imgProcesseeur">
+                    <h3 class="product-title" data-key="controller_ps4_black">Controller PS4</h3>
+                    <hr>
+                    <h1 class="product-price">359.99 MAD</h1>
+                    <p data-key="desc_controller_ps4_black">Wireless controller for PlayStation 4 (Black)</p>
+                    <button class="buttonAcessoire btn-add-to-cart">Add To panier</button>
+                </div>
+
+                <div class="product-card">
+                    <img class="product-img" src="photo.fichier/cont3.png" alt="imgProcesseeur">
+                    <h3 class="product-title" data-key="controller_ps5_sky_blue">Controller PS5</h3>
+                    <hr>
+                    <h1 class="product-price">699.99 MAD</h1>
+                    <p data-key="desc_controller_ps5_sky_blue">Wireless controller for PlayStation 5 (Blue ciel)</p>
+                    <button class="buttonAcessoire btn-add-to-cart">Add To panier</button>
+                </div>
+
+                <div class="product-card">
+                    <img class="product-img" src="photo.fichier/cont4.png" alt="imgProcesseeur">
+                    <h3 class="product-title" data-key="controller_ps5_black">Controller PS5</h3>
+                    <hr>
+                    <h1 class="product-price">899.00 MAD</h1>
+                    <p data-key="desc_controller_ps5_black">Wireless controller for PlayStation 5 (Black)</p>
+                    <button class="buttonAcessoire btn-add-to-cart">Add To panier</button>
+                </div>
+
+                <div class="product-card">
+                    <img class="product-img" src="photo.fichier/cont5.png" alt="imgProcesseeur">
+                    <h3 class="product-title" data-key="controller_xbox_one_blue">Controller xbox one</h3>
+                    <hr>
+                    <h1 class="product-price">489.99 MAD</h1>
+                    <p data-key="desc_controller_xbox_one_blue">Wireless controller for Xbox One (Blue)</p>
+                    <button class="buttonAcessoire btn-add-to-cart">Add To panier</button>
+                </div>
+
+                <div class="product-card">
+                    <img class="product-img" src="photo.fichier/cont6.png" alt="imgProcesseeur">
+                    <h3 class="product-title" data-key="controller_emg_black">Controller EMG</h3>
+                    <hr>
+                    <h1 class="product-price">599.98 MAD</h1>
+                    <p data-key="desc_controller_emg_black">Wireless controller for EMG (Black) best quality for gaming
+                    </p>
+                    <button class="buttonAcessoire btn-add-to-cart">Add To panier</button>
+                </div>
+
+                <div class="product-card">
+                    <img class="product-img" src="photo.fichier/cont7.png" alt="imgProcesseeur">
+                    <h3 class="product-title" data-key="controller_emg_white">Controller EMG</h3>
+                    <hr>
+                    <h1 class="product-price">699.00 MAD</h1>
+                    <p data-key="desc_controller_emg_white">Wireless controller for EMG (White) best quality for gaming
+                    </p>
+                    <button class="buttonAcessoire btn-add-to-cart">Add To panier</button>
+                </div>
+
+                <div class="product-card">
+                    <img class="product-img" src="photo.fichier/cont8.png" alt="imgProcesseeur">
+                    <h3 class="product-title" data-key="controller_emg_gray_red">Controller EMG</h3>
+                    <hr>
+                    <h1 class="product-price">760.99 MAD</h1>
+                    <p data-key="desc_controller_emg_gray_red">Wireless controller for EMG (Gray and red)</p>
+                    <button class="buttonAcessoire btn-add-to-cart">Add To panier</button>
+                </div>
+
+                <div class="product-card">
+                    <img class="product-img" src="photo.fichier/cont10.png" alt="imgProcesseeur">
+                    <h3 class="product-title" data-key="controller_ps5_copie_white">Controller PS5 (Copie)</h3>
+                    <hr>
+                    <h1 class="product-price">299.99 MAD</h1>
+                    <p data-key="desc_controller_ps5_copie_white">Wireless controller for PlayStation 5 (White)</p>
+                    <button class="buttonAcessoire btn-add-to-cart">Add To panier</button>
+                </div>
+
+                <div class="product-card">
+                    <img class="product-img" src="photo.fichier/cont11.png" alt="imgProcesseeur">
+                    <h3 class="product-title" data-key="controller_ps5_copie_standard">Controller PS5 (Copie)</h3>
+                    <hr>
+                    <h1 class="product-price">350.96 MAD</h1>
+                    <p data-key="desc_controller_ps5_copie_standard">Wireless controller for PlayStation 5</p>
+                    <button class="buttonAcessoire btn-add-to-cart">Add To panier</button>
+                </div>
+
+                <div class="product-card">
+                    <img class="product-img" src="photo.fichier/cont12.png" alt="imgProcesseeur">
+                    <h3 class="product-title" data-key="controller_ps4_copie_white">Controller PS4 (copie)</h3>
+                    <hr>
+                    <h1 class="product-price">229.89 MAD</h1>
+                    <p data-key="desc_controller_ps4_copie_white">Wireless controller for PlayStation 4 (white)</p>
+                    <button class="buttonAcessoire btn-add-to-cart">Add To panier</button>
+                </div>
+
+                <div class="product-card">
+                    <img class="product-img" src="photo.fichier/cont13.webp" alt="imgProcesseeur">
+                    <h3 class="product-title" data-key="controller_ps5_rhythm_blue">Controller PS5 Rhythm Blue</h3>
+                    <hr>
+                    <h1 class="product-price">759.99 MAD</h1>
+                    <p data-key="desc_controller_ps5_rhythm_blue">PlayStation 5 Dualsense controller, Rhythm Blue</p>
+                    <button class="buttonAcessoire btn-add-to-cart">Add To panier</button>
+                </div>
+
+
+            </div>
+        </section>
+<footer class="main-footer">
+        <div class="footer-content">
+            <div class="footer-section about">
+                <h2 class="footer-logo"><span class="g-letter">G</span>-TECH</h2>
+                <p data-key="footer_desc">Your ultimate destination for high-performance gaming PCs and premium
+                    accessories.</p>
+                <div class="socials">
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-discord"></i></a>
+                    <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+            </div>
+            <div class="footer-section links">
+                <h3 data-key="footer_links_title">Quick Links</h3>
+                <ul>
+                    <li><a data-key="nav_home" href="Accueil.html">Home</a></li>
+                    <li><a data-key="nav_shop" href="Boutique.html">Shop</a></li>
+                    <li><a data-key="nav_builder" href="builder.html">Build PC</a></li>
+                    <li><a data-key="nav_about" href="about.html">About</a></li>
+                    <li><a data-key="nav_contact" href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section contact">
+                <h3 data-key="footer_contact_title">Contact Us</h3>
+                <p><i class="fa-solid fa-location-dot"></i><span> Oujda, Morocco</span></p>
+                <p><i class="fa-solid fa-envelope"></i> contact@g-tech.ma</p>
+                <p><i class="fa-solid fa-phone"></i> +212 600-000000</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 G-Tech | Designed by Oussama Jbari & Reda Ramadi</p>
+        </div>
+    </footer>
+
+
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+        <script>
+            AOS.init();
+        </script>
+        <script>
+            const langData = {
+                en: {
+                    nav_home: "Home",
+                    nav_shop: "Shop",
+                    nav_builder: "Pc builder",
+                    nav_about: "About",
+                    nav_contact: "Contact",
+                    lang_btn: "AR",
+                    btn_add_to_cart: "Add To panier",
+                    cat_cpu: "Processors",
+                    cat_gpu: "Graphics Cards",
+                    cat_mobo: "Motherboards",
+                    cat_ram: "Memory (RAM)",
+                    cat_cooling: "Cooling Systems",
+                    desc_i9_ks: "Extreme 6.2 GHz speed for world-record performance.",
+                    desc_i9_k: "Best for heavy multitasking and 8K video editing",
+                    desc_rtx_4090: "Ultimate GPU. Premium components",
+                    desc_kraken: "Premium AIO with a customizable LCD screen for real-time CPU temps",
+                    desc_ak620: "Modern look with a digital display on top showing real-time CPU temperature monitoring",
+                    gpu_asus_rog_4090: "NVIDIA GeForce RTX 4090",
+                    desc_asus_rog_4090: "Ultimate GPU. Premium components",
+                    card_rtx4090_btn: "Add To panier",
+                    btn_add_to_cart: "Add to Cart",
+                    gpu_msi_suprim_4090: "MSI RTX 4090 Suprim X",
+                    desc_msi_suprim_4090: "The pinnacle of luxury cold, and incredibly fast for 4K.",
+
+                    gpu_gigabyte_4080_super: "Gigabyte RTX 4080 Super",
+                    desc_gigabyte_4080_super: "LCD screen and massive heatsinks for overclocking.",
+
+                    gpu_asus_tuf_4070_super: "ASUS TUF RTX 4070 Super",
+                    desc_asus_tuf_4070_super: "Built components for long-term durability.",
+
+                    gpu_asus_rog_5070: "ASUS ROG Strix RTX 5070",
+                    desc_asus_rog_5070: "The latest next-gen AI performance wrapped.",
+
+                    gpu_gigabyte_4070_super: "Gigabyte RTX 4070 Super",
+                    desc_gigabyte_4070_super: "Factory overclocked for extra speed. Sleek gray design.",
+
+                    gpu_msi_dual_4060_ti: "MSI Dual RTX 4060 Ti",
+                    desc_msi_dual_4060_ti: "Iconic RGB design with Twin Frozr cooling high-FPS 1080p.",
+
+                    gpu_asus_dual_4060: "ASUS Dual OC RTX 4060",
+                    desc_asus_dual_4060: "Simple, effective, and reliable. Ideal for entry-level.",
+
+                    gpu_msi_ventus_3060: "MSI Ventus 2X RTX 3060",
+                    desc_msi_ventus_3060: "Compact dual-fan design. The best value.",
+
+                    gpu_msi_gaming_7900: "MSI Gaming Trio RX 7900",
+                    desc_msi_gaming_7900: "AMD powerhouse with MSI signature build quality.",
+
+                    gpu_asus_tuf_7900_xt: "ASUS TUF RX 7900 XT",
+                    desc_asus_tuf_7900_xt: "The 1440p value king. Durable build and DLSS.",
+
+                    gpu_asus_oc_7700_xt: "ASUS OC RX 7700 XT",
+                    desc_asus_oc_7700_xt: "High-speed 1440p gaming performance.",
+
+                    gpu_msi_ventus_3050: "MSI Ventus 2X RTX 3050 6GB",
+                    desc_msi_ventus_3050: "The most affordable way to get Ray Tracing and DLSS.",
+
+                    gpu_gigabyte_2060: "Gigabyte RTX 2060",
+                    desc_gigabyte_2060: "A classic high-performer. Still great for smooth 1080p.",
+
+                    gpu_asus_oc_6600: "ASUS OC RX 6600",
+                    desc_asus_oc_6600: "The king of budget gaming. Incredible raw performance.",
+
+                    gpu_gigabyte_6500_xt: "Gigabyte RX 6500 XT",
+                    desc_gigabyte_6500_xt: "Ultra-budget entry card. Perfect for Esports games.",
+
+                    mobo_asus_maximus_z790: "ASUS ROG Maximus Z790",
+                    desc_asus_maximus_z790: "Ultimate Intel board. High-end power delivery and WiFi 7.",
+
+                    mobo_msi_z790_carbon: "MSI MPG Z790 Carbon WiFi",
+                    desc_msi_z790_carbon: "Premium aesthetics with massive heatsinks.",
+
+                    mobo_gigabyte_b760: "Gigabyte B760 No-WIFI",
+                    desc_gigabyte_b760: "Excellent features for the price. Fast storage slots.",
+
+                    mobo_msi_h610m: "MSI PRO H610M-G",
+                    desc_msi_h610m: "The best Drawech entry-level board. Simple, effective, fastest.",
+
+                    mobo_asus_rog_x670e: "ASUS ROG X670E",
+                    desc_asus_rog_x670e: "Top-tier AM5 board. Ready for PCIe 5.0 and the fastest Ryzen available.",
+                    mobo_asus_a320m: "ASUS A320M-K",
+                    desc_asus_a320m: "Ultra-budget entry point. Ideal for basic office or light gaming PCs.",
+                    ram_gskill_trident_z5: "G.Skill Trident Z5 RGB 32GB",
+                    desc_gskill_trident_z5: "The gold standard for DDR5. Ultra-fast speeds with premium RGB.",
+                    ram_corsair_vengeance_32gb: "Corsair Vengeance 32GB",
+                    desc_corsair_vengeance_32gb: "Extremely popular and reliable. Optimized for both Intel XMP.",
+                    ram_kingston_fury_64gb: "Kingston FURY Beast 64GB",
+                    desc_kingston_fury_64gb: "Great entry-level DDR5. Low profile design that fits under any CPU.",
+                    ram_teamgroup_tforce_32gb: "TeamGroup T-Force 32GB",
+                    desc_teamgroup_tforce_32gb: "Bold 120° wide-angle RGB lighting. High-performance RAM.",
+                    ram_gskill_ripjaws_16gb: "G.Skill Ripjaws V 16GB",
+                    desc_gskill_ripjaws_16gb: "Excellent high-frequency DDR4. Classic design with great heat dispersion.",
+                    ram_corsair_lpx_16gb: "Corsair Vengeance LPX 16GB",
+                    desc_corsair_lpx_16gb: "The legendary budget king. No RGB, just pure performance.",
+                    ram_teamgroup_vulcan_16gb: "TeamGroup Vulcan Z 16GB",
+                    desc_teamgroup_vulcan_16gb: "The good choice. Solid build quality and very stable for everyday gaming.",
+                    ram_crucial_pro_32gb: "Crucial Pro 32GB DDR4",
+                    desc_crucial_pro_32gb: "Best for heavy multitasking and editing. Clean, professional look.",
+                    cooler_nzxt_kraken_360: "NZXT Kraken Elite 360",
+                    desc_nzxt_kraken_360: "Premium AIO with a customizable LCD screen for real-time CPU temps.",
+                    cooler_asus_ryujin_iii: "ASUS ROG Ryujin III 360mm",
+                    desc_cooler_asus_ryujin_iii: "Extreme cooling performance with an embedded fan and beautiful display.",
+                    cooler_msi_mag_m360: "MSI MAG Liquid M360",
+                    desc_msi_mag_m360: "Aggressive gaming design. Great performance for price.",
+                    cooler_deepcool_ls720: "DeepCool LS720 SE 360mm",
+                    desc_deepcool_ls720: "Clean infinity mirror design. Excellent value for high-end cooling.",
+                    cooler_corsair_rgb_tower: "Corsair RGB 360mm Tower",
+                    desc_corsair_rgb_tower: "The king of air coolers. Silent and powerful enough to compete with liquid coolers.",
+                    cooler_corsair_h100: "Corsair H100 RGB Tower",
+                    desc_cooler_corsair_h100: "Extremely quiet and stealthy. All-black design that looks professional and clean.",
+                    cooler_deepcool_ak620: "DeepCool AK620 Dual",
+                    desc_deepcool_ak620: "Modern look with a digital display on top showing real-time CPU temperature.",
+                    cooler_thermalright_x120: "Thermalright X120 Tower",
+                    desc_cooler_thermalright_x120: "Unbeatable value for cooling i5 or Ryzen 5 processors. Best performance.",
+                    cpu_ryzen5_7600x: "Ryzen 5 7600X",
+                    desc_ryzen5_7600x: "The perfect entry for the AM5 platform. High-speed DDR5 support.",
+                    cpu_ryzen5_5600: "Ryzen 5 5600",
+                    desc_ryzen5_5600: "The ultimate value king for budget 1080p gaming builds.",
+                    cpu_ryzen5_7500x: "Ryzen 5 7500X",
+                    desc_ryzen5_7500x: "Elite mid-range power that rivals previous-gen i9 models.",
+                    cpu_ryzen5_5800x: "Ryzen 5 5800X",
+                    desc_ryzen5_5800x: "High-performance 12-core CPU, great for gaming and production.",
+                    cpu_ryzen9_7950x3d: "Ryzen 9 7950X3D",
+                    desc_ryzen9_7950x3d: "The ultimate hybrid for pro work and elite gaming.",
+                    cpu_ryzen9_9900x: "Ryzen 9 9900X",
+                    desc_ryzen9_9900x: "Next-gen Zen 5 power for future-proof performance.",
+                    cpu_ryzen7_7800x3d: "Ryzen 7 7800X3D",
+                    desc_ryzen7_7800x3d: "The World's Best Gaming CPU. Maximum FPS.",
+                    cpu_ryzen7_9700x: "Ryzen 7 9700X",
+                    desc_ryzen7_9700x: "Ultra-efficient 8-core CPU for cool, fast gaming.",
+                    cpu_ryzen9_9950x: "Ryzen 9 9950X",
+                    desc_ryzen9_9950x: "16-core monster for intense workstation workloads.",
+                    cpu_i9_14900ks: "i9-14900KS",
+                    desc_i9_14900ks: "Extreme 6.2 GHz speed for world-record performance.",
+                    cpu_i9_13200k: "i9-13200K",
+                    desc_i9_13200k: "Best for heavy multitasking and 8K video editing.",
+                    cpu_intel_ultra_7265k: "Intel Ultra 7 265K",
+                    desc_intel_ultra_7265k: "High-end power with improved thermal efficiency.",
+                    cpu_i5_14600k: "i5-14600K",
+                    desc_i5_14600k: "The go-to choice for high-FPS mid-range gaming.",
+                    cpu_i7_13700k: "i7-13700K",
+                    desc_i7_13700k: "Reliable high-performance for gaming and streaming.",
+                    cpu_i5_13400f: "i5-13400F",
+                    desc_i5_13400f: "Budget-friendly king for cool and quiet gaming.",
+                    cpu_i5_14100f: "i5-14100F",
+                    desc_i5_14100f: "Solid entry-level quad-core for 1080p gaming.",
+                    pc_extreme_i9: "i9-14900KS | RTX 4090 OC | 96GB DDR5 | 4TB NVMe Gen5 SSD",
+                    pc_high_ryzen7: "Ryzen 7 7800X3D | RTX 4070 Ti Super | 32GB DDR5 | 2TB NVMe",
+                    pc_strix_ryzen9: "Ryzen 9 9950X | RTX 4090 Strix OC | 128GB DDR5 | 4TB NVMe",
+                    pc_threadripper_dual: "Threadripper 7970X | 2x RTX 4090 Dual | 256GB DDR5 ECC | 16TB",
+                    pc_mid_i5: "i5-13600K | RTX 4060 Ti | 32GB DDR5 | 1TB NVMe",
+                    pc_mid_i7: "i7-14700K | RTX 4070 Super | 32GB DDR5 | 2TB NVMe",
+                    pc_high_i9: "i9-14900K | RTX 4080 Super | 64GB DDR5 | 2TB NVMe",
+                    pc_elite_ryzen9: "Ryzen 9 7950X3D | RTX 4090 | 64GB DDR5 | 2TB",
+                    pc_budget_i3: "i3-12100F | RX 6500 XT | 16GB DDR4 | 500GB SSD",
+                    pc_budget_ryzen5: "Ryzen 5 5500 | RX 6600 | 16GB DDR4 | 500GB SSD",
+                    pc_entry_i3: "i3-13100F | RTX 3050 | 16GB DDR4 | 1TB SSD",
+                    pc_mid_ryzen5: "Ryzen 5 7600 | RTX 4060 | 16GB DDR5 | 1TB NVMe",
+                    kb_redragon_k552: "Redragon K552",
+                    desc_kb_redragon_k552: "Redragon K552 RGB | 100% | Mechanical Blue Switches",
+                    kb_steelseries_apex5: "SteelSeries Apex 5",
+                    desc_kb_steelseries_apex5: "SteelSeries Apex 5 | 100% | Hybrid Mechanical | RGB",
+                    kb_corsair_k70: "Corsair K70 Keyboard",
+                    desc_kb_corsair_k70: "Corsair K70 RGB PRO | Cherry MX | PBT",
+                    kb_razer_v3_pro: "Razer Keyboard V3 Pro",
+                    desc_kb_razer_v3_pro: "Razer Huntsman V3 Pro | Analog Optical | Rapid",
+                    kb_redragon_fizz_300: "Redragon K617 Fizz",
+                    desc_kb_redragon_fizz_300: "Redragon K617 Fizz | Blue Switches | TKL",
+                    kb_redragon_k630: "Redragon K630",
+                    desc_kb_redragon_k630: "Redragon K630 RGB | Blue Switches | TKL",
+                    kb_hyperx_alloy: "HyperX Alloy TKL",
+                    desc_kb_hyperx_alloy: "HyperX Alloy | Red Switches | TKL 80%",
+                    kb_redragon_fizz_900: "Redragon K617 60%",
+                    desc_kb_redragon_fizz_900: "Redragon K617 Fizz | Aqua Switches (Brown-like)",
+                    kb_steelseries_apex: "SteelSeries Apex",
+                    desc_kb_steelseries_apex: "SteelSeries Apex 4 | Hybrid Mechanical | RGB",
+                    kb_logitech_g715: "Logitech G715",
+                    desc_kb_logitech_g715: "Logitech G715 Wireless | Brown Switches | RGB",
+                    cooler_nzxt_kraken_360: "NZXT Kraken Elite 360",
+                    desc_nzxt_kraken_360: "Premium AIO with a customizable LCD screen for real-time CPU temps.",
+
+                    cooler_asus_ryujin_iii: "ASUS ROG Ryujin III 360mm",
+                    desc_cooler_asus_ryujin_iii: "Extreme cooling performance with an embedded fan and beautiful display.",
+
+                    cooler_msi_mag_m360: "MSI MAG Liquid M360",
+                    desc_msi_mag_m360: "Aggressive gaming design. Great performance for price.",
+
+                    cooler_deepcool_ls720: "DeepCool LS720 SE 360mm",
+                    desc_deepcool_ls720: "Clean infinity mirror design. Excellent value for high-end cooling.",
+
+                    cooler_corsair_rgb_tower: "Corsair RGB 360mm Tower",
+                    desc_cooler_corsair_rgb_tower: "The king of air coolers. Silent and powerful enough to compete with liquid coolers.",
+
+                    cooler_corsair_h100: "Corsair H100 RGB Tower",
+                    desc_cooler_corsair_h100: "Extremely quiet and stealthy. All-black design that looks professional and clean.",
+
+                    cooler_deepcool_ak620: "DeepCool AK620 Dual",
+                    desc_deepcool_ak620: "Modern look with a digital display on top showing real-time CPU temperature.",
+
+                    cooler_thermalright_x120: "Thermalright X120 Tower",
+                    desc_cooler_thermalright_x120: "Unbeatable value for cooling i5 or Ryzen 5 processors. Best performance.",
+                    cpu_ryzen5_7600x: "Ryzen 5 7600X",
+                    desc_ryzen5_7600x: "The perfect entry for the AM5 platform. High-speed DDR5 support.",
+
+                    cpu_ryzen5_5600: "Ryzen 5 5600",
+                    desc_ryzen5_5600: "The ultimate value king for budget 1080p gaming builds.",
+
+                    cpu_ryzen5_7500x: "Ryzen 5 7500X",
+                    kb_hyperx_alloy: "HyperX Alloy TKL",
+                    desc_kb_hyperx_alloy: "HyperX Alloy | Red Switches | TKL 80%",
+                    kb_redragon_fizz_900: "Redragon K617 60%",
+                    desc_kb_redragon_fizz_900: "Redragon K617 Fizz | Aqua Switches (Brown-like)",
+                    kb_steelseries_apex: "SteelSeries Apex",
+                    desc_kb_steelseries_apex: "SteelSeries Apex 4 | Hybrid Mechanical | RGB",
+                    kb_logitech_g715: "Logitech G715",
+                    desc_kb_logitech_g715: "Logitech G715 Wireless | Brown Switches | RGB",
+                    mouse_razer_deathadder_v2_high: "Razer DeathAdder",
+                    desc_mouse_razer_deathadder_v2_high: "Razer DeathAdder V2 | Cherry MX | PBT",
+                    headset_logitech_g435_high: "Logitech G435",
+                    desc_headset_logitech_g435_high: "Logitech G435 Lightspeed | Wireless | Dolby Atmos",
+                    mouse_xtrmlab_vortex: "XTRMLAB Vortex",
+                    desc_mouse_xtrmlab_vortex: "XTRMLAB Vortex | 8K DPI | RGB 75% Brown Switches",
+                    mouse_xtrmlab_scope: "XTRMLAB Scope",
+                    desc_mouse_xtrmlab_scope: "XTRMLAB Scope | 20K Optical | Ergonomic",
+                    kb_xtrmlab_xgc: "XTRMLAB XGC",
+                    desc_kb_xtrmlab_xgc: "XTRMLAB XGC | Lightweight red switches 60%",
+                    mouse_xtrmlab_matrix: "XTRMLAB Matrix",
+                    desc_mouse_xtrmlab_matrix: "XTRMLAB Matrix | 8K DPI | RGB 60% Blue Magnetic Switches",
+                    mouse_logitech_superlight: "Logitech Superlight",
+                    desc_mouse_logitech_superlight: "Logitech G Pro X Superlight | Wireless | 63g",
+                    mouse_razer_viper_v3: "Razer Viper V3",
+                    desc_mouse_razer_viper_v3: "Razer Viper V3 Pro | 8K Polling | 35K DPI",
+                    mouse_attack_shark_x3: "Attack Shark X3 Pro",
+                    desc_mouse_attack_shark_x3: "ASUS ROG Harpe Ace Extreme | Carbon Fiber | 42g",
+                    mouse_logitech_g502x: "Logitech G502 X Plus",
+                    desc_mouse_logitech_g502x: "Logitech G502 X Plus | LIGHTSPEED Wireless | RGB",
+                    mouse_logitech_gpro: "Logitech G-Pro",
+                    desc_mouse_logitech_gpro: "Logitech G-Pro (Wireless) | 8K DPI | RGB",
+                    mouse_razer_deathadder_v2: "Razer DeathAdder V2",
+                    desc_mouse_razer_deathadder_v2: "Razer DeathAdder V2 | 20K Optical | Ergonomic",
+                    mouse_logitech_superlight_pink: "Logitech Superlight",
+                    desc_mouse_logitech_superlight_pink: "Logitech Superlight | Pink | Tunable Weights",
+                    mouse_zowie_ec2: "ZOWIE EC2-CW",
+                    desc_mouse_zowie_ec2: "ZOWIE EC2-CW | Wireless | Pro CS/Valorant Choice",
+                    mouse_razer_viper_white: "Razer Viper",
+                    desc_mouse_razer_viper_white: "Razer Viper (V3 Pro White) | Wireless | 120h Battery",
+                    mouse_pulsar_x2: "Pulsar X2",
+                    desc_mouse_pulsar_x2: "Pulsar X2 | ANC | Red 1000hz 24000dpi",
+                    mouse_xtrmlab_matrix_wired: "XTRMLAB Matrix",
+                    desc_mouse_xtrmlab_matrix_wired: "XTRMLAB Matrix | Wired | PC/Android",
+                    mouse_razer_viper_v2: "Razer Viper (V2 Pro)",
+                    desc_mouse_razer_viper_v2: "Razer Viper (V2 Pro) | Wireless | 120h Battery | DTS:X",
+                    mouse_logitech_gpro_duplicate: "Logitech G-Pro",
+                    desc_mouse_logitech_gpro_duplicate: "Logitech G-Pro (Wireless) | 8K DPI | RGB",
+                    mouse_xtrmlab_morpheo: "XTRMLAB Morpheo",
+                    desc_mouse_xtrmlab_morpheo: "XTRMLAB Morpheo | Wired | PC/Android",
+                    mouse_attack_shark_r5: "Attack Shark R5",
+                    desc_mouse_attack_shark_r5: "Attack Shark R5 | Wireless | 120h Battery",
+                    mouse_logitech_g502_white: "Logitech G502",
+                    desc_mouse_logitech_g502_white: "Logitech G502 (X Wireless) White 1000hz",
+                    headset_logitech_g435: "LOGITECH G435 Noir",
+                    desc_headset_logitech_g435: "LOGITECH G435 Noir 2.1 Sound Stereo Audio",
+                    headset_hyperx_cloud: "HyperX Cloud Black",
+                    desc_headset_hyperx_cloud: "HyperX Cloud Dual Chamber Drivers",
+
+                    headset_logitech_zone: "Logitech Zone 100",
+                    desc_headset_logitech_zone: "Logitech Zone Vibe 100 | USB Connectivity",
+                    headset_logitech_prox: "Logitech PRO X (Pink)",
+                    desc_headset_logitech_prox: "Nacon Revolution Unlimited Pro | Wireless | Customizable Weights",
+                    headset_jbl_quantum: "JBL Quantum 400",
+                    desc_headset_jbl_quantum: "Hybrid Wired | Flip-up Boom Mic Audio",
+                    headset_razer_blackshark_v1: "Razer Blackshark V1",
+                    desc_headset_razer_blackshark_v1: "Xbox Elite Series 2 | Wireless | Interchangeable Paddles",
+                    headset_razer_blackshark_v2: "Razer Blackshark V2-X",
+                    desc_headset_razer_blackshark_v2: "Flydigi Apex 4 | Force Feedback Triggers",
+
+                    headset_hyperx_cloud_iii: "HyperX Cloud III Black",
+                    desc_headset_hyperx_cloud_iii: "Next-Gen Gaming Headset | DTS Headphone:X Spatial Audio",
+                    headset_hyperx_cloud_ii: "HyperX Cloud II Black",
+                    desc_headset_hyperx_cloud_ii: "Best Sound Audio, Stereo Gaming 4.0",
+                    headset_logitech_prox_black: "Logitech PRO X (Black)",
+                    desc_headset_logitech_prox_black: "Pro-Grade Gaming Headset | Blue VO!CE Mic Tech | Memory Foam",
+                    headset_logitech_g321_light: "Logitech G321 Lightspeed",
+                    desc_headset_logitech_g321_light: "LIGHTSPEED Wireless Gaming Headset | Lightweight Design",
+                    headset_logitech_g321_sans: "Logitech G321 (sans fil)",
+                    desc_headset_logitech_g321_sans: "Headset Tournament Edition Wireless | Extra Bass Audio",
+                    controller_ps4_blue: "Controller PS4 (Blue)",
+                    desc_controller_ps4_blue: "Wireless Controller for PlayStation 4 (Blue)",
+                    controller_ps4_black: "Controller PS4 (Black)",
+                    desc_controller_ps4_black: "Wireless Controller for PlayStation 4 (Black)",
+                    headset_hyperx_cloud_iii: "HyperX Cloud III Black",
+                    desc_headset_hyperx_cloud_iii: "Next-Gen Gaming Headset | DTS Headphone:X Spatial Audio",
+                    headset_hyperx_cloud_ii: "HyperX Cloud II Black",
+                    desc_headset_hyperx_cloud_ii: "Best sound audio , Stereo gaming 4.0",
+                    headset_logitech_prox_black: "Logitech PRO X (Black)",
+                    desc_headset_logitech_prox_black: "Pro-Grade Gaming Headset | Blue VO!CE Mic Tech | Memory Foam",
+                    headset_logitech_g321_light: "Logitech G321 light speed",
+                    desc_headset_logitech_g321_light: "LIGHTSPEED Wireless Gaming Headset | Lightweight design",
+                    headset_logitech_g321_sans: "Logitech G321 (sans fil)",
+                    desc_headset_logitech_g321_sans: "Headset Tournament Edition Wireless | Extra Bass Audio",
+                    controller_ps4_blue: "Controller PS4",
+                    desc_controller_ps4_blue: "Wireless controller for PlayStation 4 (Blue)",
+                    controller_ps4_black: "Controller PS4",
+                    desc_controller_ps4_black: "Wireless controller for PlayStation 4 (Black)",
+                    controller_ps5_sky_blue: "Controller PS5",
+                    desc_controller_ps5_sky_blue: "Wireless controller for PlayStation 5 (Blue ciel)",
+                    controller_ps5_black: "Controller PS5",
+                    desc_controller_ps5_black: "Wireless controller for PlayStation 5 (Black)",
+                    controller_xbox_one_blue: "Controller xbox one",
+                    desc_controller_xbox_one_blue: "Wireless controller for Xbox One (Blue)",
+                    controller_emg_black: "Controller EMG",
+                    desc_controller_emg_black: "Wireless controller for EMG (Black) best quality for gaming",
+                    controller_emg_white: "Controller EMG",
+                    desc_controller_emg_white: "Wireless controller for EMG (White) best quality for gaming",
+                    controller_emg_gray_red: "Controller EMG",
+                    desc_controller_emg_gray_red: "Wireless controller for EMG (Gray and red)",
+                    controller_ps5_copie_white: "Controller PS5 (Copie)",
+                    desc_controller_ps5_copie_white: "Wireless controller for PlayStation 5 (White)",
+                    controller_ps5_copie_standard: "Controller PS5 (Copie)",
+                    desc_controller_ps5_copie_standard: "Wireless controller for PlayStation 5",
+                    controller_ps4_copie_white: "Controller PS4 (copie)",
+                    desc_controller_ps4_copie_white: "Wireless controller for PlayStation 4 (white)",
+                    controller_ps5_rhythm_blue: "Controller PS5 Rhythm Blue",
+                    desc_controller_ps5_rhythm_blue: "PlayStation 5 Dualsense controller, Rhythm Blue"
+
+                   , footer_desc: "Your ultimate destination for high-performance gaming PCs and premium accessories.",
+                footer_links_title: "Quick Links",
+                footer_home: "Home",
+                footer_shop: "Shop",
+                footer_builder: "Build PC",
+                footer_support: "Support",
+                footer_contact_title: "Contact Us",
+                footer_location: " Oujda, Morocco",
+                footer_credits: "© 2026 G-Tech | Designed by Oussama Jbari & Reda Ramadi",
+                },
+                ar: {
+                    nav_home: "الرئيسية",
+                    nav_shop: "المتجر",
+                    nav_builder: "بناء الكمبيوتر",
+                    nav_about: "عنّا",
+                    nav_contact: "اتصل بنا",
+                    lang_btn: "AR",
+                    // Boutique UI
+                    btn_all: "الكل",
+                    btn_intel: "إنتل",
+                    btn_amd: "إيام دي",
+                    btn_pc_gamer: "كمبيوتر جيمنج",
+                    search_placeholder: "بحث عن منتج...",
+                    btn_add_to_cart: "أضف إلى السلة",
+                    cat_cpu: "المعالجات",
+                    cat_gpu: "بطاقات الشاشة",
+                    cat_mobo: "اللوحات الأم",
+                    cat_ram: "الرامات",
+                    cat_cooling: "أنظمة التبريد",
+                    desc_i9_ks: "سرعة فائقة تصل لـ 6.2 جيجاهرتز لأداء خيالي.",
+                    desc_i9_k: "الأفضل للمهام المتعددة الثقيلة وتحرير الفيديو بدقة 8K.",
+                    desc_rtx_4090: "أقوى بطاقة شاشة في العالم بمكونات فاخرة.",
+                    desc_kraken: "مبرد مائي ممتاز مع شاشة LCD قابلة للتخصيص.",
+                    desc_ak620: "مظهر عصري مع شاشة رقمية لعرض درجة الحرارة مباشرة.",
+                    gpu_asus_rog_4090: "إنفيديا جيفورس RTX 4090",
+                    desc_asus_rog_4090: "أقوى بطاقة شاشة في العالم بمكونات فاخرة.",
+                    card_rtx4090_btn: "أضف إلى السلة",
+
+                    btn_add_to_cart: "Add to Cart",
+
+                    btn_add_to_cart: "أضف إلى السلة",
+                    gpu_msi_suprim_4090: "إم إس إي آر تي إكس 4090 سوبريم إكس",
+                    desc_msi_suprim_4090: "قمة التبريد الفاخر، وسرعة فائقة لدقة 4K.",
+
+                    gpu_gigabyte_4080_super: "جيجابايت آر تي إكس 4080 سوبر",
+                    desc_gigabyte_4080_super: "شاشة LCD ومشتتات حرارية ضخمة لكسر السرعة.",
+
+                    gpu_asus_tuf_4070_super: "أسوس تاف آر تي إكس 4070 سوبر",
+                    desc_asus_tuf_4070_super: "مكونات مصممة لقوة تحمل طويلة الأمد.",
+
+                    gpu_asus_rog_5070: "أسوس روج ستريكس آر تي إكس 5070",
+                    desc_asus_rog_5070: "أحدث أداء للجيل القادم من الذكاء الاصطناعي متكامل.",
+
+                    gpu_gigabyte_4070_super: "جيجابايت آر تي إكس 4070 سوبر",
+                    desc_gigabyte_4070_super: "مكسورة السرعة مصنعياً لأداء إضافي. تصميم رمادي أنيق.",
+
+                    gpu_msi_dual_4060_ti: "إم إس إي دوال آر تي إكس 4060 تي آي",
+                    desc_msi_dual_4060_ti: "تصميم RGB مميز مع تبريد Twin Frozr لإطارات عالية بدقة 1080p.",
+
+                    gpu_asus_dual_4060: "أسوس دوال أو سي آر تي إكس 4060",
+                    desc_asus_dual_4060: "بسيطة، فعالة وموثوقة. مثالية للفئة الاقتصادية.",
+
+                    gpu_msi_ventus_3060: "إم إس إي فينتوس 2إكس آر تي إكس 3060",
+                    desc_msi_ventus_3060: "تصميم مدمج بمروحتين. أفضل قيمة مقابل السعر.",
+
+                    gpu_msi_gaming_7900: "إم إس إي جيمنج تريو آر إكس 7900",
+                    desc_msi_gaming_7900: "قوة AMD الخارقة مع جودة بناء إم إس إي المعهودة.",
+
+                    gpu_asus_tuf_7900_xt: "أسوس تاف آر إكس 7900 إكس تي",
+                    desc_asus_tuf_7900_xt: "ملك القيمة لدقة 1440p. بناء متين ودعم تقنية DLSS.",
+
+                    gpu_asus_oc_7700_xt: "أسوس أو سي آر إكس 7700 إكس تي",
+                    desc_asus_oc_7700_xt: "أداء ألعاب عالي السرعة بدقة 1440p.",
+
+                    gpu_msi_ventus_3050: "إم إس إي فينتوس 2إكس آر تي إكس 3050 6 جيجابايت",
+                    desc_msi_ventus_3050: "الطريقة الأكثر اقتصادية للحصول على تتبع الأشعة وتقنية DLSS.",
+
+                    gpu_gigabyte_2060: "جيجابايت آر تي إكس 2060",
+                    desc_gigabyte_2060: "أداء كلاسيكي عالي. لا تزال ممتازة لتجربة سلسة بدقة 1080p.",
+                    gpu_asus_oc_6600: "أسوس أو سي آر إكس 6600",
+                    desc_asus_oc_6600: "ملك الألعاب الاقتصادية. أداء خام مذهل.",
+                    gpu_gigabyte_6500_xt: "جيجابايت آر إكس 6500 إكس تي",
+                    desc_gigabyte_6500_xt: "بطاقة اقتصادية جداً. ممتازة لألعاب الرياضة الإلكترونية (Esports).",
+                    mobo_asus_maximus_z790: "أسوس روج ماكسيموس زد 790",
+                    desc_asus_maximus_z790: "لوحة إنเทل المثالية. توصيل طاقة فائق الجودة وتقنية واي فاي 7.",
+                    mobo_msi_z790_carbon: "إم إس إي إم بي جي زد 790 كربون واي فاي",
+                    desc_msi_z790_carbon: "جمالية ممتازة مع مشتتات حرارية ضخمة.",
+                    mobo_gigabyte_b760: "جيجابايت بي 760 بدون واي فاي",
+                    desc_gigabyte_b760: "ميزات ممتازة مقابل السعر. فتحات تخزين سريعة.",
+                    mobo_msi_h610m: "إم إس إي برو إتش 610 إم - جي",
+                    desc_msi_h610m: "أفضل لوحة اقتصادية للدراويش. بسيطة، فعالة والأسرع.",
+                    mobo_asus_rog_x670e: "أسوس روج إكس 670 إي",
+                    desc_asus_rog_x670e: "لوحة AM5 من الفئة العليا. جاهزة لـ PCIe 5.0 وأسرع معالجات رايزن متوفرة.",
+                    mobo_asus_a320m: "أسوس إيه 320 إم - كي",
+                    desc_asus_a320m: "خيار اقتصادي جداً. مثالي للمكاتب العادية أو أجهزة الألعاب الخفيفة.",
+                    ram_gskill_trident_z5: "جي سكيل ترايدنت زد 5 آر جي بي 32 جيجابايت",
+                    desc_gskill_trident_z5: "المعيار الذهبي لـ DDR5. سرعات فائقة مع إضاءة RGB مميزة.",
+                    ram_corsair_vengeance_32gb: "كورسير فينجينس 32 جيجابايت",
+                    desc_corsair_vengeance_32gb: "شعبية وموثوقة للغاية. محسنة لتوافق تام مع Intel XMP.",
+                    ram_corsair_vengeance_32gb: "كورسير فينجينس 32 جيجابايت",
+                    desc_corsair_vengeance_32gb: "شعبية وموثوقة للغاية. محسنة لتوافق تام مع Intel XMP.",
+                    ram_kingston_fury_64gb: "كينغستون فيوري بيست 64 جيجابايت",
+                    desc_kingston_fury_64gb: "ذاكرة DDR5 ممتازة للمبتدئين. تصميم منخفض الارتفاع يناسب أي مبرد معالج.",
+                    ram_teamgroup_tforce_32gb: "تيم جروب تي فورس 32 جيجابايت",
+                    desc_teamgroup_tforce_32gb: "إضاءة RGB بزاوية واسعة 120 درجة. أداء عالي الجودة.",
+                    ram_gskill_ripjaws_16gb: "جي سكيل ريبجاوز 5 فئة 16 جيجابايت",
+                    desc_gskill_ripjaws_16gb: "ذاكرة DDR4 ممتازة بتردد عالي. تصميم كلاسيكي وتشتيت حراري ممتاز.",
+                    ram_corsair_lpx_16gb: "كورسير فينجينس إل بي إكس 16 جيجابايت",
+                    desc_corsair_lpx_16gb: "ملك الميزانية الأسطوري. بدون RGB، أداء خالص فقط.",
+                    ram_teamgroup_vulcan_16gb: "تيم جروب فولكان زد 16 جيجابايت",
+                    desc_teamgroup_vulcan_16gb: "الخيار الجيد. جودة بناء متينة ومستقرة جداً للألعاب اليومية.",
+                    ram_crucial_pro_32gb: "كروشيال برو 32 جيجابايت DDR4",
+                    desc_crucial_pro_32gb: "الأفضل للمهام المتعددة الثقيلة والمونتاج. مظهر نظيف واحترافي.",
+                    cooler_nzxt_kraken_360: "أن زي إكس تي كراكين إيليت 360",
+                    desc_nzxt_kraken_360: "تبريد مائي ممتاز مع شاشة LCD قابلة للتخصيص لعرض حرارة المعالج مباشرة.",
+
+                    cooler_asus_ryujin_iii: "أسوس روج ريوجين III مقاس 360 ملم",
+                    desc_cooler_asus_ryujin_iii: "أداء تبريد فائق مع مروحة مدمجة وشاشة عرض رائعة.",
+
+                    cooler_msi_mag_m360: "إم إس إي ماج ليكويد M360",
+                    desc_msi_mag_m360: "تصميم ألعاب هجومي. أداء ممتاز مقابل السعر.",
+
+                    cooler_deepcool_ls720: "ديب كول LS720 SE مقاس 360 ملم",
+                    desc_deepcool_ls720: "تصميم مرآة إنفينيتي الأنيق. قيمة ممتازة للتبريد عالي الفئة.",
+
+                    cooler_corsair_rgb_tower: "مبرد كورسير RGB هوائي 360 ملم",
+                    desc_corsair_rgb_tower: "ملك المبردات الهوائية. هادئ وقوي بما يكفي لمنافسة التبريد المائي.",
+                    cooler_corsair_h100: "كورسير H100 RGB هوائي",
+                    desc_cooler_corsair_h100: "هادئ وخفي للغاية. تصميم أسود بالكامل يمنح مظهراً نظيفاً واحترافياً.",
+                    cooler_deepcool_ak620: "ديب كول AK620 المزدوج",
+                    desc_deepcool_ak620: "مظهر عصري مع شاشة رقمية في الأعلى تعرض درجة حرارة المعالج فورياً.",
+                    cooler_thermalright_x120: "ثرمال رايت X120 هوائي",
+                    desc_cooler_thermalright_x120: "قيمة لا تقبل المنافسة لتبريد معالجات i5 أو Ryzen 5. أفضل أداء.",
+                    cpu_ryzen5_7600x: "رايزن 5 7600X",
+                    desc_ryzen5_7600x: "المدخل المثالي لمنصة AM5. دعم ذاكرة DDR5 عالية السرعة.",
+                    cpu_ryzen5_5600: "رايزن 5 5600",
+                    desc_ryzen5_5600: "ملك القيمة المطلقة لتجميعات الألعاب الاقتصادية بدقة 1080p.",
+                    cpu_ryzen5_7500x: "رايزن 5 7500X",
+                    desc_ryzen5_7500x: "قوة متوسطة من الفئة النخبوية توازي معالجات i9 من الجيل السابق.",
+                    cpu_ryzen5_5800x: "رايزن 5 5800X",
+                    desc_ryzen5_5800x: "معالج عالي الأداء بـ 12 نواة، ممتاز جداً للألعاب والإنتاجية.",
+                    cpu_ryzen9_7950x3d: "رايزن 9 7950X3D",
+                    desc_ryzen9_7950x3d: "الهجين المثالي للعمل الاحترافي وألعاب النخبة.",
+                    cpu_ryzen9_9900x: "رايزن 9 9900X",
+                    desc_ryzen9_9900x: "قوة الجيل القادم مع هندسة Zen 5 لأداء مستقبلي مضمون.",
+                    cpu_ryzen7_7800x3d: "رايزن 7 7800X3D",
+                    desc_ryzen7_7800x3d: "أفضل معالج ألعاب في العالم. أعلى معدل إطارات (FPS).",
+                    cpu_ryzen7_9700x: "رايزن 7 9700X",
+                    desc_ryzen7_9700x: "معالج ثماني النواة فائق الكفاءة لألعاب باردة وسريعة.",
+                    cpu_ryzen9_9950x: "رايزن 9 9950X",
+                    desc_ryzen9_9950x: "وحش بـ 16 نواة مخصص لأحاسيب العمل والمونتاج المكثف.",
+                    cpu_i9_14900ks: "إنتل كور i9-14900KS",
+                    desc_i9_14900ks: "سرعة خارقة تصل إلى 6.2 جيجاهرتز لتحقيق أرقام قياسية عالمية.",
+                    cpu_i9_13200k: "إنتل كور i9-13200K",
+                    desc_i9_13200k: "الأفضل للمهام المتعددة الثقيلة وتحرير الفيديو بدقة 8K.",
+                    cpu_intel_ultra_7265k: "إنتل ألترا 7 265K",
+                    desc_intel_ultra_7265k: "طاقة من الفئة العليا مع كفاءة حرارية محسنة.",
+                    cpu_i5_14600k: "إنتل كور i5-14600K",
+                    desc_i5_14600k: "الخيار الأبرز لألعاب الفئة المتوسطة بإطارات عالية (High-FPS).",
+                    cpu_i7_13700k: "إنتل كور i7-13700K",
+                    desc_i7_13700k: "أداء قوي وموثوق للألعاب والبث المباشر (Streaming).",
+                    cpu_i5_13400f: "إنتل كور i5-13400F",
+                    desc_i5_13400f: "ملك الفئة الاقتصادية لألعاب باردة وهادئة.",
+                    cpu_i5_14100f: "إنتل كور i5-14100F",
+                    desc_i5_14100f: "معالج رباعي النواة اقتصادي وممتاز للألعاب بدقة 1080p.",
+                    pc_extreme_i9: "إنتل i9-14900KS | كارت RTX 4090 OC | رام 96GB DDR5 | مساحة 4TB NVMe Gen5",
+                    pc_high_ryzen7: "رايزن 7 7800X3D | كارت RTX 4070 Ti Super | رام 32GB DDR5 | مساحة 2TB NVMe",
+                    pc_strix_ryzen9: "رايزن 9 9950X | كارت RTX 4090 Strix OC | رام 128GB DDR5 | مساحة 4TB NVMe",
+                    pc_threadripper_dual: "ثريدريبر 7970X | كارتين 2x RTX 4090 | رام 256GB DDR5 ECC | مساحة 16TB",
+                    pc_mid_i5: "إنتل i5-13600K | كارت RTX 4060 Ti | رام 32GB DDR5 | مساحة 1TB NVMe",
+                    pc_mid_i7: "إنتل i7-14700K | كارت RTX 4070 Super | رام 32GB DDR5 | مساحة 2TB NVMe",
+                    pc_high_i9: "إنتل i9-14900K | كارت RTX 4080 Super | رام 64GB DDR5 | مساحة 2TB NVMe",
+                    pc_elite_ryzen9: "رايزن 9 7950X3D | كارت RTX 4090 | رام 64GB DDR5 | مساحة 2TB",
+                    pc_budget_i3: "إنتل i3-12100F | كارت RX 6500 XT | رام 16GB DDR4 | مساحة 500GB SSD",
+                    pc_budget_ryzen5: "رايزن 5 5500 | كارت RX 6600 | رام 16GB DDR4 | مساحة 500GB SSD",
+                    pc_entry_i3: "إنتل i3-13100F | كارت RTX 3050 | رام 16GB DDR4 | مساحة 1TB SSD",
+                    pc_mid_ryzen5: "رايزن 5 7600 | كارت RTX 4060 | رام 16GB DDR5 | مساحة 1TB NVMe",
+                    kb_redragon_k552: "ريدراغون K552",
+                    desc_kb_redragon_k552: "ريدراغون K552 RGB | حجم كامل 100% | سويتشات زرقاء ميكانيكية",
+                    kb_steelseries_apex5: "ستيل سيريز أيبكس 5",
+                    desc_kb_steelseries_apex5: "ستيل سيريز أيبكس 5 | حجم 100% | ميكانيكال هجين | إضاءة RGB",
+                    kb_corsair_k70: "لوحة مفاتيح كورسير K70",
+                    desc_kb_corsair_k70: "كورسير K70 RGB PRO | سويتشات Cherry MX | أغطية PBT",
+                    kb_razer_v3_pro: "لوحة مفاتيح ريزر V3 برو",
+                    desc_kb_razer_v3_pro: "ريزر هانتسمان V3 برو | أوبتيكال تناظري | استجابة فائقة السرعة",
+                    kb_redragon_fizz_300: "ريدراغون K617 فيز",
+                    desc_kb_redragon_fizz_300: "ريدراغون K617 فيز | سويتشات زرقاء | بدون لوحة أرقام TKL",
+                    kb_redragon_k630: "ريدراغون K630",
+                    desc_kb_redragon_k630: "ريدراغون K630 RGB | سويتشات زرقاء | بدون لوحة أرقام TKL",
+                    kb_hyperx_alloy: "هايبير إكس ألوي TKL",
+                    desc_kb_hyperx_alloy: "هايبير إكس ألوي | سويتشات حمراء | حجم 80%",
+                    kb_redragon_fizz_900: "ريدراغون K617 60%",
+                    desc_kb_redragon_fizz_900: "ريدراغون K617 فيز | سويتشات أكوا (شبه بنية)",
+                    kb_steelseries_apex: "ستيل سيريس أبيكس",
+                    desc_kb_steelseries_apex: "ستيل سيريس أبيكس 4 | ميكانيكي هجين | إضاءة RGB",
+                    kb_logitech_g715: "لوجيتك G715",
+                    desc_kb_logitech_g715: "لوجيتك G715 لاسلكي | سويتشات بنية | إضاءة RGB",
+                    mouse_razer_deathadder_v2_high: "ريزر ديث أدير",
+                    desc_mouse_razer_deathadder_v2_high: "ريزر ديث أدير V2 | شيري MX | أغطية PBT",
+                    headset_logitech_g435_high: "لوجيتك G435",
+                    desc_headset_logitech_g435_high: "لوجيتك G435 لايت سبيد | لاسلكية | تقنية دولبي أتموس",
+                    mouse_xtrmlab_vortex: "إكستريم لاب فورتيكس",
+                    desc_mouse_xtrmlab_vortex: "إكستريم لاب فورتيكس | 8K DPI | إضاءة RGB | سويتشات بنية",
+                    mouse_xtrmlab_scope: "إكستريم لاب سكوب",
+                    desc_mouse_xtrmlab_scope: "إكستريم لاب سكوب | مستشعر بصري 20K | مريح لليد",
+                    kb_xtrmlab_xgc: "إكستريم لاب XGC",
+                    desc_kb_xtrmlab_xgc: "إكستريم لاب XGC | سويتشات حمراء خفيفة الوزن 60%",
+                    mouse_xtrmlab_matrix: "إكستريم لاب ماتريكس",
+                    desc_mouse_xtrmlab_matrix: "إكستريم لاب ماتريكس | 8K DPI | إضاءة RGB 60% | سويتشات مغناطيسية زرقاء",
+                    mouse_logitech_superlight: "لوجيتك سوبر لايت",
+                    desc_mouse_logitech_superlight: "لوجيتك جي برو X سوبر لايت | لاسلكي | وزن 63 غرام",
+                    mouse_razer_viper_v3: "ريزر فايبير V3",
+                    desc_mouse_razer_viper_v3: "ريزر فايبير V3 برو | معدل استجابة 8K | 35K DPI",
+                    mouse_attack_shark_x3: "أتاك شارك X3 برو",
+                    desc_mouse_attack_shark_x3: "أسوس روج هاربي آيس إكستريم | ألياف الكربون | وزن 42 غرام",
+                    mouse_logitech_g502x: "لوجيتك G502 X بلس",
+                    desc_mouse_logitech_g502x: "لوجيتك G502 X بلس | لاسلكي لايت سبيد | إضاءة RGB",
+                    mouse_logitech_gpro: "لوجيتك جي برو",
+                    desc_mouse_logitech_gpro: "لوجيتك جي برو (لاسلكي) | 8K DPI | إضاءة RGB",
+                    mouse_razer_deathadder_v2: "ريزر ديث أدير V2",
+                    desc_mouse_razer_deathadder_v2: "ريزر ديث أدير V2 | مستشعر بصري 20K | مريح لليد",
+                    mouse_logitech_superlight_pink: "لوجيتك سوبر لايت",
+                    desc_mouse_logitech_superlight_pink: "لوجيتك سوبر لايت | وردي | أوزان قابلة للتعديل",
+                    mouse_zowie_ec2: "زوي EC2-CW",
+                    desc_mouse_zowie_ec2: "زوي EC2-CW | لاسلكي | الخيار الأفضل للاعبي كاونتر سترايك وفالورانت",
+                    mouse_razer_viper_white: "ريزر فايبير",
+                    desc_mouse_razer_viper_white: "ريزر فايبير (V3 برو أبيض) | لاسلكي | بطارية تدوم 120 ساعة",
+                    mouse_pulsar_x2: "بولسار X2",
+                    desc_mouse_pulsar_x2: "بولسار X2 | عزل ضوضاء ANC | أحمر 1000 هرتز 24000 DPI",
+                    mouse_xtrmlab_matrix_wired: "إكستريم لاب ماتريكس",
+                    desc_mouse_xtrmlab_matrix_wired: "إكستريم لاب ماتريكس | سلكي | متوافق مع الكمبيوتر والأندرويد",
+                    mouse_razer_viper_v2: "ريزر فايبير (V2 برو)",
+                    desc_mouse_razer_viper_v2: "ريزر فايبير (V2 برو) | لاسلكي | بطارية تدوم 120 ساعة | صوت DTS:X",
+                    mouse_logitech_gpro_duplicate: "لوجيتك جي برو",
+                    desc_mouse_logitech_gpro_duplicate: "لوجيتك جي برو (لاسلكي) | 8K DPI | إضاءة RGB",
+                    mouse_xtrmlab_morpheo: "إكستريم لاب مورفيو",
+                    desc_mouse_xtrmlab_morpheo: "إكستريم لاب مورفيو | سلكي | متوافق مع الكمبيوتر والأندرويد",
+                    mouse_attack_shark_r5: "أتاك شارك R5",
+                    desc_mouse_attack_shark_r5: "أتاك شارك R5 | لاسلكي | بطارية تدوم 120 ساعة",
+                    mouse_logitech_g502_white: "لوجيتك G502",
+                    desc_mouse_logitech_g502_white: "لوجيتك G502 (X لاسلكي) أبيض 1000 هرتز",
+                    headset_logitech_g435: "لوجيتك G435 أسود",
+                    desc_headset_logitech_g435: "لوجيتك G435 أسود | صوت ستيريو محيطي 2.1",
+                    headset_hyperx_cloud: "هايبير إكس كلاود أسود",
+                    desc_headset_hyperx_cloud: "هايبير إكس كلاود | محركات صوتية مزدوجة الغرف",
+                    headset_logitech_zone: "لوجيتك زون 100",
+                    desc_headset_logitech_zone: "لوجيتك زون فايب 100 | اتصال USB",
+                    headset_logitech_prox: "لوجيتك برو X (وردي)",
+                    desc_headset_logitech_prox: "ناكون ريفولوشن أنليميتد برو | لاسلكي | أوزان قابلة للتعديل",
+                    headset_jbl_quantum: "جي بي إل كوانتوم 400",
+                    desc_headset_jbl_quantum: "سلكي هجين | مايكروفون مدمج يغلق عند الرفع",
+                    headset_razer_blackshark_v1: "ريزر بلاك شارك V1",
+                    desc_headset_razer_blackshark_v1: "إكس بوكس إيليت سيريس 2 | لاسلكي | أزرار خلفية قابلة للتغيير",
+                    headset_razer_blackshark_v2: "ريزر بلاك شارك V2-X",
+                    desc_headset_razer_blackshark_v2: "فلاديجي أبكس 4 | أزرار تفاعلية بمقاومة متغيرة",
+                    headset_hyperx_cloud_iii: "هايبير إكس كلاود III أسود",
+                    desc_headset_hyperx_cloud_iii: "سماعة ألعاب جيل جديد | صوت محيطي ثلاثي الأبعاد DTS:X",
+                    headset_hyperx_cloud_ii: "هايبير إكس كلاود II أسود",
+                    desc_headset_hyperx_cloud_ii: "أفضل جودة صوت | سماعة ألعاب ستيريو 4.0",
+                    headset_logitech_prox_black: "لوجيتك برو X (أسود)",
+                    desc_headset_logitech_prox_black: "سماعة ألعاب احترافية | تقنية مايكروفون Blue VO!CE | ميموري فوم",
+                    headset_logitech_g321_light: "لوجيتك G321 لايت سبيد",
+                    desc_headset_logitech_g321_light: "سماعة ألعاب لاسلكية لايت سبيد | تصميم خفيف الوزن",
+                    headset_logitech_g321_sans: "لوجيتك G321 (لاسلكية)",
+                    desc_headset_logitech_g321_sans: "سماعة بطولات لاسلكية | صوت باس إضافي قوي",
+                    controller_ps4_blue: "يد تحكم PS4 (أزرق)",
+                    desc_controller_ps4_blue: "يد تحكم لاسلكية لجهاز بلاي ستيشن 4 (أزرق)",
+                    controller_ps4_black: "يد تحكم PS4 (أسود)",
+                    desc_controller_ps4_black: "يد تحكم لاسلكية لجهاز بلاي ستيشن 4 (أسود)",
+                    headset_hyperx_cloud_iii: "هايبير إكس كلاود III أسود",
+                    desc_headset_hyperx_cloud_iii: "سماعة ألعاب جيل جديد | صوت محيطي ثلاثي الأبعاد DTS Headphone:X",
+                    headset_hyperx_cloud_ii: "هايبير إكس كلاود II أسود",
+                    desc_headset_hyperx_cloud_ii: "أفضل جودة صوت | سماعة ألعاب ستيريو 4.0",
+                    headset_logitech_prox_black: "لوجيتك برو X (أسود)",
+                    desc_headset_logitech_prox_black: "سماعة ألعاب احترافية | تقنية مايكروفون Blue VO!CE | ميموري فوم",
+                    headset_logitech_g321_light: "لوجيتك G321 لايت سبيد",
+                    desc_headset_logitech_g321_light: "سماعة ألعاب لاسلكية لايت سبيد | تصميم خفيف الوزن",
+                    headset_logitech_g321_sans: "لوجيتك G321 (لاسلكية)",
+                    desc_headset_logitech_g321_sans: "سماعة بطولات لاسلكية | صوت باس إضافي قوي",
+                    controller_ps4_blue: "يد تحكم PS4",
+                    desc_controller_ps4_blue: "يد تحكم لاسلكية لجهاز بلاي ستيشن 4 (أزرق)",
+                    controller_ps4_black: "يد تحكم PS4",
+                    desc_controller_ps4_black: "يد تحكم لاسلكية لجهاز بلاي ستيشن 4 (أسود)",
+                    controller_ps5_sky_blue: "يد تحكم PS5",
+                    desc_controller_ps5_sky_blue: "يد تحكم لاسلكية لجهاز بلاي ستيشن 5 (أزرق سماوي)",
+                    controller_ps5_black: "يد تحكم PS5",
+                    desc_controller_ps5_black: "يد تحكم لاسلكية لجهاز بلاي ستيشن 5 (أسود)",
+                    controller_xbox_one_blue: "يد تحكم إكس بوكس ون",
+                    desc_controller_xbox_one_blue: "يد تحكم لاسلكية لجهاز إكس بوكس ون (أزرق)",
+                    controller_emg_black: "يد تحكم EMG",
+                    desc_controller_emg_black: "يد تحكم لاسلكية EMG (أسود) جودة ممتازة للألعاب",
+                    controller_emg_white: "يد تحكم EMG",
+                    desc_controller_emg_white: "يد تحكم لاسلكية EMG (أبيض) جودة ممتازة للألعاب",
+                    controller_emg_gray_red: "يد تحكم EMG",
+                    desc_controller_emg_gray_red: "يد تحكم لاسلكية EMG (رمادي وأحمر)",
+                    controller_ps5_copie_white: "يد تحكم PS5 (نسخة)",
+                    desc_controller_ps5_copie_white: "يد تحكم لاسلكية لجهاز بلاي ستيشن 5 (أبيض)",
+                    controller_ps5_copie_standard: "يد تحكم PS5 (نسخة)",
+                    desc_controller_ps5_copie_standard: "يد تحكم لاسلكية لجهاز بلاي ستيشن 5",
+                    controller_ps4_copie_white: "يد تحكم PS4 (نسخة)",
+                    desc_controller_ps4_copie_white: "يد تحكم لاسلكية لجهاز بلاي ستيشن 4 (أبيض)",
+                    controller_ps5_rhythm_blue: "يد تحكم PS5 ريذم بلو",
+                    desc_controller_ps5_rhythm_blue: "يد تحكم بلاي ستيشن 5 دوال سينس (أزرق ريذم)"
+
+                    ,footer_desc: "وجهتك المثالية لأجهزة الكمبيوتر المخصصة للألعاب عالية الأداء والإكسسوارات المميزة.",
+                footer_links_title: "روابط سريعة",
+                footer_home: "الرئيسية",
+                footer_shop: "المتجر",
+                footer_builder: "تجميع الكمبيوتر",
+                footer_support: "الدعم الفني",
+                footer_contact_title: "اتصل بنا",
+                footer_location: " وجدة، المغرب",
+                footer_credits: "© 2026 G-Tech | تم التطوير بواسطة أسامة جباري ورضا رمدي"
+                }
+
+
+            };
+
+            let currentLang = localStorage.getItem('lang') || 'en';
+        const langBtn = document.getElementById('lang-btn');
+
+        function applyLanguage(lang) {
+            document.querySelectorAll('[data-key]').forEach(el => {
+                const key = el.getAttribute('data-key');
+                if (langData[lang][key]) {
+                    if (el.tagName === "INPUT" && el.type === "submit") {
+                        el.value = langData[lang][key];
+                    } else {
+                        el.innerText = langData[lang][key];
+                    }
+                }
+            });
+            if (lang === 'ar') {
+                document.body.classList.add('rtl-mode');
+            } else {
+                document.body.classList.remove('rtl-mode');
+            }
+            langBtn.innerText = langData[lang].lang_btn;
+        }
+
+        langBtn.addEventListener('click', () => {
+            currentLang = (currentLang === 'en') ? 'ar' : 'en';
+            localStorage.setItem('lang', currentLang);
+            applyLanguage(currentLang);
+        });
+        applyLanguage(currentLang)
+        </script>
+
+
+
+        <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+
+        <script>
+            var swiper = new Swiper(".mySwiper", {
+                pagination: {
+                    el: ".swiper-pagination",
+
+                },
+                loop: true,
+                autoplay: {
+                    delay: 1500,
+                    disableOnInteraction: false, 
+                }
+            });
+        </script>
+
+
+        <script src="js/main2.js"></script>
+
+</body>
+
+</html>

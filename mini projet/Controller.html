@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/Boutique.css">
+    <title>Controller</title>
+    <style>
+        #scroll-top {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 40px;
+            height: 40px;
+            position: fixed;
+            padding-bottom: 1rem;
+            right: 4px;
+            bottom: 4px;
+            background-color: #a200ff;
+            color: white;
+            border-radius: 50%;
+            font-size: 1rem;
+            cursor: pointer;
+            z-index: 1000;
+            margin-right: 1.5rem;
+            margin-bottom: 2rem;
+
+        }
+    </style>
+</head>
+
+<body>
+    <div id="scrollIndicator" class="scrollIndicator"></div>
+    <div class="panierMenu"><i id="iconRemove" class="fa-solid fa-xmark"></i>
+        <h1 data-key="YourPanier" class="Yourpanier">Your Panier</h1>
+        <h1 id="containerPanier"></h1>
+    </div>
+    <div id="allBody2">
+        <header class="parentNavBar">
+            <i class="fa-solid fa-bars" id="burger-on"></i>
+            <nav class="navbar">
+                <div data-aos="fade-down" data-aos-duration="2000" class="menu">
+                    <i class="fa-solid fa-x" id="burger-off"></i>
+                    <div>
+                        <h1><span>G-</span>TECH</h1>
+                    </div>
+                    <div class="lang-switch">
+                        <button id="lang-btn">AR</button>
+                    </div>
+                    <a data-key="nav_home" href="Accueil.html">Home</a>
+                    <a data-key="nav_shop" class="boutiqueMenu" href="Boutique.html">Shop</a>
+                    <a data-key="nav_builder" href="builder.html">Pc builder</a>
+                    <a data-key="nav_about" href="about.html">About</a>
+                    <a data-key="nav_contact" href="contact.html">Contact</a>
+                </div>
+            </nav>
+            <div class="panier">
+                <i id="panier" class="fa-solid fa-cart-shopping"></i>
+            </div>
+
+        </header>
+
+        <div id="scroll-top">
+            <i class="fa-solid fa-angle-up"></i>
+        </div>
+
+        <div class="cardProcesseur">
+
+
+            <div class="product-card">
+                <img class="product-img" src="photo.fichier/cont1.png" alt="imgProcesseeur">
+                <h3 class="product-title" data-key="controller_ps4_blue">Controller PS4</h3>
+                <hr>
+                <h1 class="product-price">600 MAD</h1>
+                <p data-key="desc_controller_ps4_blue">Wireless controller for PlayStation 4 (Blue)</p>
+                <button class="buttonAcessoire btn-add-to-cart">Add To panier</button>
+            </div>
+
+            <div class="product-card">
+                <img class="product-img" src="photo.fichier/cont0.png" alt="imgProcesseeur">
+                <h3 class="product-title" data-key="controller_ps4_black">Controller PS4</h3>
+                <hr>
+                <h1 class="product-price">359.99 MAD</h1>
+                <p data-key="desc_controller_ps4_black">Wireless controller for PlayStation 4 (Black)</p>
+                <button class="buttonAcessoire btn-add-to-cart">Add To panier</button>
+            </div>
+
+            <div class="product-card">
+                <img class="product-img" src="photo.fichier/cont3.png" alt="imgProcesseeur">
+                <h3 class="product-title" data-key="controller_ps5_sky_blue">Controller PS5</h3>
+                <hr>
+                <h1 class="product-price">699.99 MAD</h1>
+                <p data-key="desc_controller_ps5_sky_blue">Wireless controller for PlayStation 5 (Blue ciel)</p>
+                <button class="buttonAcessoire btn-add-to-cart">Add To panier</button>
+            </div>
+
+            <div class="product-card">
+                <img class="product-img" src="photo.fichier/cont4.png" alt="imgProcesseeur">
+                <h3 class="product-title" data-key="controller_ps5_black">Controller PS5</h3>
+                <hr>
+                <h1 class="product-price">899.00 MAD</h1>
+                <p data-key="desc_controller_ps5_black">Wireless controller for PlayStation 5 (Black)</p>
+                <button class="buttonAcessoire btn-add-to-cart">Add To panier</button>
+            </div>
+
+            <div class="product-card">
+                <img class="product-img" src="photo.fichier/cont5.png" alt="imgProcesseeur">
+                <h3 class="product-title" data-key="controller_xbox_one_blue">Controller xbox one</h3>
+                <hr>
+                <h1 class="product-price">489.99 MAD</h1>
+                <p data-key="desc_controller_xbox_one_blue">Wireless controller for Xbox One (Blue)</p>
+                <button class="buttonAcessoire btn-add-to-cart">Add To panier</button>
+            </div>
+
+            <div class="product-card">
+                <img class="product-img" src="photo.fichier/cont6.png" alt="imgProcesseeur">
+                <h3 class="product-title" data-key="controller_emg_black">Controller EMG</h3>
+                <hr>
+                <h1 class="product-price">599.98 MAD</h1>
+                <p data-key="desc_controller_emg_black">Wireless controller for EMG (Black) best quality for gaming</p>
+                <button class="buttonAcessoire btn-add-to-cart">Add To panier</button>
+            </div>
+
+            <div class="product-card">
+                <img class="product-img" src="photo.fichier/cont7.png" alt="imgProcesseeur">
+                <h3 class="product-title" data-key="controller_emg_white">Controller EMG</h3>
+                <hr>
+                <h1 class="product-price">699.00 MAD</h1>
+                <p data-key="desc_controller_emg_white">Wireless controller for EMG (White) best quality for gaming</p>
+                <button class="buttonAcessoire btn-add-to-cart">Add To panier</button>
+            </div>
+
+            <div class="product-card">
+                <img class="product-img" src="photo.fichier/cont8.png" alt="imgProcesseeur">
+                <h3 class="product-title" data-key="controller_emg_gray_red">Controller EMG</h3>
+                <hr>
+                <h1 class="product-price">760.99 MAD</h1>
+                <p data-key="desc_controller_emg_gray_red">Wireless controller for EMG (Gray and red)</p>
+                <button class="buttonAcessoire btn-add-to-cart">Add To panier</button>
+            </div>
+
+            <div class="product-card">
+                <img class="product-img" src="photo.fichier/cont10.png" alt="imgProcesseeur">
+                <h3 class="product-title" data-key="controller_ps5_copie_white">Controller PS5 (Copie)</h3>
+                <hr>
+                <h1 class="product-price">299.99 MAD</h1>
+                <p data-key="desc_controller_ps5_copie_white">Wireless controller for PlayStation 5 (White)</p>
+                <button class="buttonAcessoire btn-add-to-cart">Add To panier</button>
+            </div>
+
+            <div class="product-card">
+                <img class="product-img" src="photo.fichier/cont11.png" alt="imgProcesseeur">
+                <h3 class="product-title" data-key="controller_ps5_copie_standard">Controller PS5 (Copie)</h3>
+                <hr>
+                <h1 class="product-price">350.96 MAD</h1>
+                <p data-key="desc_controller_ps5_copie_standard">Wireless controller for PlayStation 5</p>
+                <button class="buttonAcessoire btn-add-to-cart">Add To panier</button>
+            </div>
+
+            <div class="product-card">
+                <img class="product-img" src="photo.fichier/cont12.png" alt="imgProcesseeur">
+                <h3 class="product-title" data-key="controller_ps4_copie_white">Controller PS4 (copie)</h3>
+                <hr>
+                <h1 class="product-price">229.89 MAD</h1>
+                <p data-key="desc_controller_ps4_copie_white">Wireless controller for PlayStation 4 (white)</p>
+                <button class="buttonAcessoire btn-add-to-cart">Add To panier</button>
+            </div>
+
+            <div class="product-card">
+                <img class="product-img" src="photo.fichier/cont13.webp" alt="imgProcesseeur">
+                <h3 class="product-title" data-key="controller_ps5_rhythm_blue">Controller PS5 Rhythm Blue</h3>
+                <hr>
+                <h1 class="product-price">759.99 MAD</h1>
+                <p data-key="desc_controller_ps5_rhythm_blue">PlayStation 5 Dualsense controller, Rhythm Blue</p>
+                <button class="buttonAcessoire btn-add-to-cart">Add To panier</button>
+            </div>
+
+
+
+
+        </div>
+        <footer class="main-footer">
+            <div class="footer-content">
+                <div class="footer-section about">
+                    <h2 class="footer-logo"><span class="g-letter">G</span>-TECH</h2>
+                    <p data-key="footer_desc">Your ultimate destination for high-performance gaming PCs and premium
+                        accessories.</p>
+                    <div class="socials">
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#"><i class="fa-brands fa-discord"></i></a>
+                        <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section links">
+                    <h3 data-key="footer_links_title">Quick Links</h3>
+                    <ul>
+                        <li><a data-key="nav_home" href="Accueil.html">Home</a></li>
+                        <li><a data-key="nav_shop" href="Boutique.html">Shop</a></li>
+                        <li><a data-key="nav_builder" href="builder.html">Build PC</a></li>
+                        <li><a data-key="nav_about" href="about.html">About</a></li>
+                        <li><a data-key="nav_contact" href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section contact">
+                    <h3 data-key="footer_contact_title">Contact Us</h3>
+                    <p><i class="fa-solid fa-location-dot"></i><span> Oujda, Morocco</span></p>
+                    <p><i class="fa-solid fa-envelope"></i> contact@g-tech.ma</p>
+                    <p><i class="fa-solid fa-phone"></i> +212 600-000000</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 G-Tech | Designed by Oussama Jbari & Reda Ramadi</p>
+            </div>
+        </footer>
+
+
+
+
+        <script src="js/main2.js"></script>
+
+        <script>
+            const langData = {
+                en: {
+                    nav_home: "Home",
+                    nav_shop: "Shop",
+                    nav_builder: "Pc builder",
+                    nav_about: "About",
+                    nav_contact: "Contact",
+                    lang_btn: "AR",
+                    controller_ps4_blue: "Controller PS4",
+                    desc_controller_ps4_blue: "Wireless controller for PlayStation 4 (Blue)",
+                    controller_ps4_black: "Controller PS4",
+                    desc_controller_ps4_black: "Wireless controller for PlayStation 4 (Black)",
+
+
+                    controller_ps5_sky_blue: "Controller PS5",
+                    desc_controller_ps5_sky_blue: "Wireless controller for PlayStation 5 (Blue ciel)",
+                    controller_ps5_black: "Controller PS5",
+                    desc_controller_ps5_black: "Wireless controller for PlayStation 5 (Black)",
+                    controller_xbox_one_blue: "Controller xbox one",
+                    desc_controller_xbox_one_blue: "Wireless controller for Xbox One (Blue)",
+                    controller_emg_black: "Controller EMG",
+                    desc_controller_emg_black: "Wireless controller for EMG (Black) best quality for gaming",
+                    controller_emg_white: "Controller EMG",
+                    desc_controller_emg_white: "Wireless controller for EMG (White) best quality for gaming",
+                    controller_emg_gray_red: "Controller EMG",
+                    desc_controller_emg_gray_red: "Wireless controller for EMG (Gray and red)",
+                    controller_ps5_copie_white: "Controller PS5 (Copie)",
+                    desc_controller_ps5_copie_white: "Wireless controller for PlayStation 5 (White)",
+
+
+                    controller_ps5_copie_standard: "Controller PS5 (Copie)",
+                    desc_controller_ps5_copie_standard: "Wireless controller for PlayStation 5",
+                    controller_ps4_copie_white: "Controller PS4 (copie)",
+                    desc_controller_ps4_copie_white: "Wireless controller for PlayStation 4 (white)",
+                    controller_ps5_rhythm_blue: "Controller PS5 Rhythm Blue",
+                    desc_controller_ps5_rhythm_blue: "PlayStation 5 Dualsense controller, Rhythm Blue"
+
+
+
+
+                    , footer_desc: "Your ultimate destination for high-performance gaming PCs and premium accessories.",
+                    footer_links_title: "Quick Links",
+                    footer_home: "Home",
+                    footer_shop: "Shop",
+                    footer_builder: "Build PC",
+                    footer_support: "Support",
+                    footer_contact_title: "Contact Us",
+                    footer_location: " Oujda, Morocco",
+                    footer_credits: "© 2026 G-Tech | Designed by Oussama Jbari & Reda Ramadi",
+
+                },
+                ar: {
+                    nav_home: "الرئيسية",
+                    nav_shop: "المتجر",
+                    nav_builder: "بناء الكمبيوتر",
+                    nav_about: "عنّا",
+                    nav_contact: "اتصل بنا",
+                    lang_btn: "EN",
+
+                    controller_ps4_blue: "يد تحكم PS4",
+                    desc_controller_ps4_blue: "يد تحكم لاسلكية لجهاز بلاي ستيشن 4 (أزرق)",
+                    controller_ps4_black: "يد تحكم PS4",
+                    desc_controller_ps4_black: "يد تحكم لاسلكية لجهاز بلاي ستيشن 4 (أسود)",
+
+                    controller_ps5_sky_blue: "يد تحكم PS5",
+                    desc_controller_ps5_sky_blue: "يد تحكم لاسلكية لجهاز بلاي ستيشن 5 (أزرق سماوي)",
+                    controller_ps5_black: "يد تحكم PS5",
+                    desc_controller_ps5_black: "يد تحكم لاسلكية لجهاز بلاي ستيشن 5 (أسود)",
+                    controller_xbox_one_blue: "يد تحكم إكس بوكس ون",
+                    desc_controller_xbox_one_blue: "يد تحكم لاسلكية لجهاز إكس بوكس ون (أزرق)",
+                    controller_emg_black: "يد تحكم EMG",
+                    desc_controller_emg_black: "يد تحكم لاسلكية EMG (أسود) جودة ممتازة للألعاب",
+                    controller_emg_white: "يد تحكم EMG",
+                    desc_controller_emg_white: "يد تحكم لاسلكية EMG (أبيض) جودة ممتازة للألعاب",
+                    controller_emg_gray_red: "يد تحكم EMG",
+                    desc_controller_emg_gray_red: "يد تحكم لاسلكية EMG (رمادي وأحمر)",
+                    controller_ps5_copie_white: "يد تحكم PS5 (نسخة)",
+                    desc_controller_ps5_copie_white: "يد تحكم لاسلكية لجهاز بلاي ستيشن 5 (أبيض)",
+
+
+                    controller_ps5_copie_standard: "يد تحكم PS5 (نسخة)",
+                    desc_controller_ps5_copie_standard: "يد تحكم لاسلكية لجهاز بلاي ستيشن 5",
+                    controller_ps4_copie_white: "يد تحكم PS4 (نسخة)",
+                    desc_controller_ps4_copie_white: "يد تحكم لاسلكية لجهاز بلاي ستيشن 4 (أبيض)",
+                    controller_ps5_rhythm_blue: "يد تحكم PS5 ريذم بلو",
+                    desc_controller_ps5_rhythm_blue: "يد تحكم بلاي ستيشن 5 دوال سينس (أزرق ريذم)"
+                    , footer_desc: "وجهتك المثالية لأجهزة الكمبيوتر المخصصة للألعاب عالية الأداء والإكسسوارات المميزة.",
+                    footer_links_title: "روابط سريعة",
+                    footer_home: "الرئيسية",
+                    footer_shop: "المتجر",
+                    footer_builder: "تجميع الكمبيوتر",
+                    footer_support: "الدعم الفني",
+                    footer_contact_title: "اتصل بنا",
+                    footer_location: " وجدة، المغرب",
+                    footer_credits: "© 2026 G-Tech | تم التطوير بواسطة أسامة جباري ورضا رمدي"
+
+
+
+
+
+                }
+
+
+            };
+
+            let currentLang = localStorage.getItem('selectedLang') || 'en';
+            const langBtn = document.getElementById('lang-btn');
+            function applyLanguage(lang) {
+                document.querySelectorAll('[data-key]').forEach(el => {
+                    const key = el.getAttribute('data-key');
+                    if (langData[lang][key]) {
+                        el.innerText = langData[lang][key];
+                    }
+                });
+                if (lang === 'ar') {
+                    document.body.classList.add('rtl-mode');
+                } else {
+                    document.body.classList.remove('rtl-mode');
+                }
+                langBtn.innerText = langData[lang].lang_btn;
+            }
+            langBtn.addEventListener('click', () => {
+                currentLang = (currentLang === 'en') ? 'ar' : 'en';
+                localStorage.setItem('selectedLang', currentLang);
+                applyLanguage(currentLang);
+            });
+            applyLanguage(currentLang);
+
+
+
+
+
+        </script>
+
+
+</body>
+
+</html>

@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css"
+        integrity="sha512-1cK78a1o+ht2JcaW6g8OXYwqpev9+6GqOkz9xmBN9iUUhIndKtxwILGWYOSibOKjLsEdjyjZvYDq/cZwNeak0w=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+
+    <title>G-Tech | Home</title>
+</head>
+
+<body>
+    <div id="scrollIndicator" class="scrollIndicator"></div>
+
+    <div class="panierMenu"><i id="iconRemove" class="fa-solid fa-xmark">
+
+        </i>
+        <h1 data-key="YourPanier" class="Yourpanier">Your Panier</h1><br><br><br><br>
+        <h1 id="containerPanier"></h1>
+    </div>
+
+
+    <div id="allBody">
+        <header class="parentNavBar">
+            <i class="fa-solid fa-bars" id="burger-on"></i>
+            <nav class="navbar">
+                <div data-aos="fade-down" data-aos-duration="2000" class="menu">
+                    <i class="fa-solid fa-x" id="burger-off"></i>
+                    <div>
+                        <h1><span>G-</span>TECH</h1>
+                    </div>
+                    <div class="lang-switch">
+                        <button id="lang-btn">
+                            AR
+                        </button>
+                    </div>
+                    <a data-key="nav_home" href="Accueil.html">Home</a>
+                    <a data-key="nav_shop" class="boutiqueMenu" href="Boutique.html">Shop</a>
+                    <a data-key="nav_builder" href="builder.html">PC Builder</a>
+                    <a data-key="nav_about" href="about.html">About</a>
+                    <a data-key="nav_contact" href="contact.html">Contact</a>
+                </div>
+            </nav>
+                <div class="panier">
+                    <i id="panier" class="fa-solid fa-cart-shopping"></i>
+                </div>
+            
+        </header>
+        <section class="section1 hero">
+            <div data-aos="fade-right" data-aos-duration="2000" class="content">
+                <h1 data-key="hero_title1" class="title1">GAMING / TECH</h1>
+                <h1 data-key="hero_title2" class="title2">ACCESSOIRES</h1>
+
+                <p data-key="hero_p1">Upgrade your gaming setup with the</p>
+                <p data-key="hero_p2">best-peripherals and accessories</p>
+                <a href="Boutique.html"><button data-key="btn_shop">Shop Now</button></a>
+
+                <div class="socialmedia">
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+                    <a href="#"><i class="fa-brands fa-tiktok"></i></a>
+                </div>
+            </div>
+            <div data-aos="fade-left" data-aos-duration="2000" class="imagelogo">
+                <div class="SvgImg">
+                    <svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1014 1605">
+                        <defs>
+                            <style>
+                                .cls-1 {
+                                    fill: url(#New_Gradient_Swatch_11);
+                                }
+                            </style>
+                            <linearGradient id="New_Gradient_Swatch_11" x1="760.39" y1="-51.97" x2="431.99" y2="1537.89"
+                                gradientUnits="userSpaceOnUse">
+                                <stop offset="0" stop-color="#f4aadd" />
+                                <stop offset="0.5" stop-color="#7cbae5" />
+                                <stop offset="1" stop-color="#5562b2" />
+                            </linearGradient>
+                        </defs>
+                        <path class="cls-1"
+                            d="M905.68.53h108.87V1605.08s-291.7,15.66-448-313.55C464.73,1077.05,202.68,953.78,114.43,920.94,18.65,885.3-26.79,775.18,17.35,683c.59-1.23,1.19-2.46,1.8-3.7C238,236.24,715.09,64.51,715.09,64.51L905.68.58" />
+                    </svg>
+                </div>
+
+                <div class="hero-image">
+                    <div class="pc-rgb-glow"></div>
+
+                    <img src="photo.fichier/pcRgb.png" class="pc-rgb-effect" alt="RGB Gaming PC">
+                </div>
+            </div>
+        </section>
+        <section class="section2">
+            <div class="title">
+                <h1 data-key="featured_products">FEATURED PRODUCT</h1>
+            </div><br><br>
+
+            <div class="categorie">
+                <div class="card1 product-card">
+                    <img class="product-img" src="photo.fichier/f143bedf-738f-5ee5-91f9-6625bbfbfc21.jpg"
+                        alt=""><br><br>
+                    <h2 class="product-title" data-key="product1_subtitle">Mechanical</h2>
+                    <h2 data-key="product0_subtitle">Keyboard</h2>
+                    <h2 class="product-price" data-key="product1_price">799.99 MAD</h2><br>
+                    <button class="btn-add-to-cart btn" id="btnKyboard" data-key="btn_add_to_cart">Add to cart</button>
+
+                </div>
+                <div class="card2 product-card">
+                    <img class="product-img" src="photo.fichier/w=720,h=540,fit=pad,background=black.avif"
+                        alt=""><br><br>
+                    <h2 class="product-title h2Article" data-key="product2_title">Wired Gaming</h2>
+                    <h2 data-key="product2_subtitle">Mouse</h2>
+                    <h2 class="product-price" data-key="product2_price">449.00 MAD</h2><br>
+                    <button class="btn-add-to-cart btn" data-key="btn_add_to_cart">Add to cart</button>
+
+                </div>
+                <div class="card3 product-card">
+
+                    <img class="product-img" src="photo.fichier/1-AtlasAir-BLK.webp" alt=""><br><br>
+                    <h2 class="product-title" data-key="product3_title">Gaming Headset</h2>
+                    <h2 data-key="product3_subtitle">Audio</h2>
+                    <h2 class="product-price" data-key="product3_price">399.00 MAD</h2><br>
+                    <button class="btn-add-to-cart btn" data-key="btn_add_to_cart">Add to cart</button>
+                </div>
+                <div class="card4 product-card">
+                    <img class="product-img"
+                        src="photo.fichier/blue-gaming-controller-purple-background-with-illuminated-buttons_941468-8999.avif"
+                        alt=""><br><br>
+                    <h2 class="product-title" data-key="product4_title">Controller</h2>
+                    <h2 data-key="product4_subtitle">DualSense</h2>
+                    <h2 class="product-price" data-key="product4_price">300.00 MAD</h2><br>
+                    <button class="btn-add-to-cart btn" data-key="btn_add_to_cart">Add to cart</button>
+                </div>
+            </div>
+
+        </section>
+        <section class="section3">
+            <div>
+                <h1 data-key="shop_by_category">SHOP BY CATEGORIE</h1>
+            </div>
+
+            <div data-aos="fade-up" data-aos-duration="2000" class="seleCategorie">
+
+                <a href="Kyboard.html" class="category-card">
+                    <div>
+                        <i class="fa-solid fa-keyboard gradient-icon"></i>
+                        <h2 data-key="category1_title">Mechanical Keyboard</h2>
+                    </div>
+                </a>
+
+                <a href="Mouse.html" class="category-card">
+                    <div>
+                        <i class="fa-solid fa-computer-mouse gradient-icon"></i>
+                        <h2 data-key="category2_title">Gaming Mouse</h2>
+                    </div>
+                </a>
+
+                <a href="Headset.html" class="category-card">
+
+                    <div>
+                        <i class="fa-solid fa-headset gradient-icon"></i>
+                        <h2 data-key="category3_title">Gaming Headset</h2>
+                    </div>
+                </a>
+
+                <a href="Controller.html" class="category-card">
+                    <div>
+                        <i class="fa-solid fa-gamepad gradient-icon"></i>
+                        <h2 data-key="category4_title">Gaming Controller</h2>
+                    </div>
+                </a>
+
+            </div>
+            <div id="scroll-top">
+                <i class="fa-solid fa-angle-up"></i>
+            </div>
+        </section>
+
+        <section class="section4">
+            <div class="descrip" data-aos="fade-right" data-aos-duration="2000">
+                <h1 data-key="high_quality">HIGH-QUALITY</h1>
+                <h1 data-key="product">PRODUCT</h1>
+                <p data-key="paragraph">
+                    At G-TECH, we bring you the ultimate arsenal for your gaming journey. From high-performance
+                    mechanical
+                    keyboards and precision mice to immersive headsets and custom-built PC rigs, every product is
+                    handpicked
+                    to ensure peak performance and reliability. Whether you're a competitive pro or a rising creator,
+                    gear
+                    up with the best tech in Morocco and dominate the game.
+                </p>
+            </div>
+            <div class="imgdescr" data-aos="fade-left" data-aos-duration="2000">
+                <img src="photo.fichier/20260503_1855_image.png" alt="">
+            </div>
+
+
+        </section>
+
+        <section class="section5">
+            <h1 class="section-title" data-key="why_choose_gtech">Why Choose <span class="span">G-TECH</span>?</h1>
+            <div data-aos="fade-up" data-aos-duration="2000" class="container">
+
+                <div class="grid1">
+                    <i class="fas fa-shipping-fast"></i>
+                    <h3 data-key="fast_delivery">Fast Delivery</h3>
+                    <p data-key="fast_delivery_description">Express shipping to all Moroccan cities within 24-48 hours.
+                        Your gear, right at your doorstep.</p>
+                </div>
+                <div class="grid2">
+                    <i class="fas fa-shield-alt"></i>
+                    <h3 data-key="official_warranty">Official Warranty</h3>
+                    <p data-key="official_warranty_description">All products are 100% original with official brand
+                        warranty. Buy with total peace of mind.</p>
+                </div>
+                <div class="grid3">
+                    <i class="fas fa-headset"></i>
+                    <h3 data-key="expert_support">Expert Support</h3>
+                    <p data-key="expert_support_description">Our team of expert gamers is ready to help you choose the
+                        perfect setup for your needs.</p>
+                </div>
+            </div>
+
+        </section>
+
+
+        <section class="section6">
+            <div class="builder-container">
+                <div class="builder-image">
+                    <img src="photo.fichier/20260503_2115_image.png" alt="Custom RGB Gaming PC">
+
+                </div>
+
+                <div class="builder-content">
+                    <h2 class="builder-title" data-key="custom_build">Custom Built <span data-key="just_for_you">Just
+                            For You</span></h2>
+                    <p class="builder-description" data-key="custom_build_description">
+                        Tell us your budget and the games you play, and we'll build the perfect rig for you.
+                        Our experts ensure every component is optimized for maximum performance.
+                    </p>
+                    <a href="builder.html" class="builder-btn" data-key="start_build">Start Your Build</a>
+                </div>
+            </div>
+        </section>
+
+
+    </div>
+<footer class="main-footer">
+        <div class="footer-content">
+            <div class="footer-section about">
+                <h2 class="footer-logo"><span class="g-letter">G</span>-TECH</h2>
+                <p data-key="footer_desc">Your ultimate destination for high-performance gaming PCs and premium
+                    accessories.</p>
+                <div class="socials">
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-discord"></i></a>
+                    <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+            </div>
+            <div class="footer-section links">
+                <h3 data-key="footer_links_title">Quick Links</h3>
+                <ul>
+                    <li><a data-key="nav_home" href="Accueil.html">Home</a></li>
+                    <li><a data-key="nav_shop" href="Boutique.html">Shop</a></li>
+                    <li><a data-key="nav_builder" href="builder.html">Build PC</a></li>
+                    <li><a data-key="nav_about" href="about.html">About</a></li>
+                    <li><a data-key="nav_contact" href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section contact">
+                <h3 data-key="footer_contact_title">Contact Us</h3>
+                <p><i class="fa-solid fa-location-dot"></i><span> Oujda, Morocco</span></p>
+                <p><i class="fa-solid fa-envelope"></i> contact@g-tech.ma</p>
+                <p><i class="fa-solid fa-phone"></i> +212 600-000000</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 G-Tech | Designed by Oussama Jbari & Reda Ramadi</p>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    <script>
+        AOS.init();
+    </script>
+
+    <script>
+
+        const langData = {
+            en: {
+                nav_home: "Home",
+                nav_shop: "Shop",
+                nav_builder: "PC Builder",
+                nav_about: "About",
+                nav_contact: "Contact",
+                hero_title1: "GAMING / TECH",
+                hero_title2: "ACCESSORIES",
+                hero_p1: "Upgrade your gaming setup with the",
+                hero_p2: "accessories and devices",
+                btn_shop: "Shop Now",
+                lang_btn: "AR",
+                featured_products: "Featured Products",
+                product1_subtitle: "Mechanical",
+                product0_subtitle: "Keyboard",
+                product1_price: "799.99 MAD",
+                product2_title: "Wired Gaming",
+                product2_subtitle: "Mouse",
+                product2_price: "449.00 MAD",
+                product3_title: "Gaming Headset",
+                product3_subtitle: "Audio",
+                product3_price: "399.00 MAD",
+                YourPanier: "Your Panier",
+                product4_title: "Controller",
+                product4_subtitle: "DualSense",
+                product4_price: "309.00 MAD",
+                btn_add_to_cart: "Add to cart",
+                category1_title: "Mechanical Gaming",
+                category2_title: "Gaming Mouse",
+                category3_title: "Gaming Headset",
+                category4_title: "Gaming Controller",
+                shop_by_category: "Shop by Category",
+                high_quality: "High-Quality",
+                product: "Products",
+                paragraph: "At G-TECH, we bring you the ultimate arsenal for your gaming journey. From high-performance mechanical keyboards and precision mice to immersive headsets and custom-built PC rigs, every product is handpicked to ensure peak performance and reliability. Whether you're a competitive pro or a rising creator, gear up with the best tech in Morocco and dominate the game.",
+                why_choose_gtech: "Why Choose G-TECH?",
+                fast_delivery: "Fast Delivery",
+                fast_delivery_description: "Express shipping to all Moroccan cities within 24-48 hours. Your gear, right at your doorstep.",
+                official_warranty: "Official Warranty",
+                official_warranty_description: "All products are 100% original with official brand warranty. Buy with total peace of mind.",
+                expert_support: "Expert Support",
+                expert_support_description: "Our team of expert gamers is ready to help you choose the perfect setup for your needs.",
+                custom_build: "Custom Built",
+                just_for_you: "Just For You",
+                custom_build_description: "Tell us your budget and the games you play, and we'll build the perfect rig for you. Our experts ensure every component is optimized for maximum performance.",
+                start_build: "Start Your Build"
+                ,footer_desc: "Your ultimate destination for high-performance gaming PCs and premium accessories.",
+                footer_links_title: "Quick Links",
+                footer_home: "Home",
+                footer_shop: "Shop",
+                footer_builder: "Build PC",
+                footer_support: "Support",
+                footer_contact_title: "Contact Us",
+                footer_location: " Oujda, Morocco",
+                footer_credits: "© 2026 G-Tech | Designed by Oussama Jbari & Reda Ramadi",
+            },
+            ar: {
+                nav_home: "الرئيسية",
+                nav_shop: "المتجر",
+                nav_builder: "بناء الكمبيوتر",
+                nav_about: "عنّا",
+                nav_contact: "اتصل بنا",
+                hero_title1: "جيمنج / تقنية",
+                hero_title2: "اكسسوارات",
+                YourPanier: "سلة التسوق",
+                product1_subtitle: "للألعاب",
+                product0_subtitle: "لوحة المفاتيح",
+                product2_title: "الألعاب السلكية",
+                product2_subtitle: "فأرة",
+                product2_price: "449.00 درهم",
+                product3_title: "سماعة الألعاب",
+                product3_subtitle: "صوت",
+                product3_price: "399.99 درهم",
+                product4_title: "كونترولر",
+                product4_subtitle: "دويلاسنس",
+                product4_price: "309.00 درهم",
+                hero_p1: "طور ركن الجيمنج الخاص بك بأفضل",
+                hero_p2: "الملحقات والأجهزة",
+                btn_shop: "تسوق الآن",
+                lang_btn: "EN",
+                featured_products: "المنتجات المميزة",
+                product1_title: "لوحة مفاتيح ميكانيكية",
+                paragraph: "في جي-تك، نقدم لكم أفضل التجهيزات لرحلتكم في عالم الألعاب. من لوحات المفاتيح الميكانيكية عالية الأداء والفأرات الدقيقة إلى سماعات الرأس الغامرة وأجهزة الكمبيوتر المصممة خصيصًا، يتم اختيار كل منتج بعناية فائقة لضمان أعلى مستويات الأداء والموثوقية. سواء كنتم محترفين في المنافسات أو مبدعين صاعدين، جهزوا أنفسكم بأفضل التقنيات في المغرب وسيطروا على اللعبة",
+                product1_price: "799.99 درهم",
+                btn_add_to_cart: "أضف إلى السلة",
+                category1_title: "لوحات مفاتيح ميكانيكية",
+                category2_title: "فأرات الألعاب",
+                category3_title: "سماعات الألعاب",
+                category4_title: "أذرع التحكم",
+                shop_by_category: "تسوق حسب الفئة",
+                high_quality: "منتجات عالية الجودة",
+                product: "المنتجات",
+                why_choose_gtech: "لماذا تختار G-TECH؟",
+                fast_delivery: "توصيل سريع",
+                fast_delivery_description: "شحن سريع إلى جميع المدن المغربية خلال 24-48 ساعة. معداتك، عند باب منزلك.",
+                official_warranty: "ضمان رسمي",
+                official_warranty_description: "جميع المنتجات أصلية 100% مع ضمان رسمي من العلامة التجارية. اشترِ براحة تامة.",
+                expert_support: "دعم خبراء",
+                expert_support_description: "فريقنا من اللاعبين الخبراء جاهز لمساعدتك في اختيار الإعداد المثالي لاحتياجاتك.",
+                custom_build: "تجميع مخصص",
+                just_for_you: "مصمم خصيصًا لك",
+                custom_build_description: "أخبرنا بميزانيتك والألعاب التي تلعبها، وسنبني الجهاز المثالي لك. خبراؤنا يضمنون أن كل مكون مُحسّن لأداء أقصى.",
+                start_build: "ابدأ تجميعك",
+                footer_desc: "وجهتك المثالية لأجهزة الكمبيوتر المخصصة للألعاب عالية الأداء والإكسسوارات المميزة.",
+                footer_links_title: "روابط سريعة",
+                footer_home: "الرئيسية",
+                footer_shop: "المتجر",
+                footer_builder: "تجميع الكمبيوتر",
+                footer_support: "الدعم الفني",
+                footer_contact_title: "اتصل بنا",
+                footer_location: " وجدة، المغرب",
+                footer_credits: "© 2026 G-Tech | تم التطوير بواسطة أسامة جباري ورضا رمدي"
+            }
+        };
+
+        let currentLang = localStorage.getItem('selectedLang') || 'en';
+        const langBtn = document.getElementById('lang-btn');
+        function applyLanguage(lang) {
+            document.querySelectorAll('[data-key]').forEach(el => {
+                const key = el.getAttribute('data-key');
+                if (langData[lang][key]) {
+                    el.innerText = langData[lang][key];
+                }
+            });
+            if (lang === 'ar') {
+                document.body.classList.add('rtl-mode');
+            } else {
+                document.body.classList.remove('rtl-mode');
+            }
+            langBtn.innerText = langData[lang].lang_btn;
+        }
+        langBtn.addEventListener('click', () => {
+            currentLang = (currentLang === 'en') ? 'ar' : 'en';
+            localStorage.setItem('selectedLang', currentLang);
+            applyLanguage(currentLang);
+        });
+        applyLanguage(currentLang);
+
+    </script>
+    <script src="js/main1.js"></script>
+</body>
+
+</html>

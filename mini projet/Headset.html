@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/Boutique.css">
+    <title>Headset</title>
+    <style>
+        #scroll-top {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 40px;
+            height: 40px;
+            position: fixed;
+            padding-bottom: 1rem;
+            right: 4px;
+            bottom: 4px;
+            background-color: #a200ff;
+            color: white;
+            border-radius: 50%;
+            font-size: 1rem;
+            cursor: pointer;
+            z-index: 1000;
+            margin-right: 1.5rem;
+            margin-bottom: 2rem;
+
+        }
+    </style>
+</head>
+
+<body>
+    <div id="scrollIndicator" class="scrollIndicator"></div>
+    <div class="panierMenu"><i id="iconRemove" class="fa-solid fa-xmark"></i>
+        <h1 data-key="YourPanier" class="Yourpanier">Your Panier</h1>
+        <h1 id="containerPanier"></h1>
+    </div>
+
+    <div id="allBody2">
+        <header class="parentNavBar">
+            <i class="fa-solid fa-bars" id="burger-on"></i>
+            <nav class="navbar">
+                <div data-aos="fade-down" data-aos-duration="2000" class="menu">
+                    <i class="fa-solid fa-x" id="burger-off"></i>
+                    <div>
+                        <h1><span>G-</span>TECH</h1>
+                    </div>
+                    <div class="lang-switch">
+                        <button id="lang-btn">AR</button>
+                    </div>
+                    <a data-key="nav_home" href="Accueil.html">Home</a>
+                    <a data-key="nav_shop" class="boutiqueMenu" href="Boutique.html">Shop</a>
+                    <a data-key="nav_builder" href="builder.html">Pc builder</a>
+                    <a data-key="nav_about" href="about.html">About</a>
+                    <a data-key="nav_contact" href="contact.html">Contact</a>
+                </div>
+            </nav>
+            <div class="panier">
+                <i id="panier" class="fa-solid fa-cart-shopping"></i>
+            </div>
+
+        </header>
+        <div id="scroll-top">
+            <i class="fa-solid fa-angle-up"></i>
+        </div>
+
+        <div class="cardProcesseur">
+            <div class="product-card">
+                <img class="product-img" src="photo.fichier/g435-3qtr-front-left-angle-black-gallery-1.webp"
+                    alt="imgProcesseeur">
+                <h3 class="product-title" data-key="headset_logitech_g435">LOGITECH G G435 Noir</h3>
+                <hr>
+                <h1 class="product-price">1.000 MAD</h1>
+                <p data-key="desc_headset_logitech_g435">LOGITECH G G435 Noir 2.1 Sound Sterio audio</p>
+                <button class="buttonAcessoire btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+            </div>
+            <div class="product-card">
+                <img class="product-img" src="photo.fichier/casque2.png" alt="imgProcesseeur">
+                <h3 class="product-title" data-key="headset_hyperx_cloud">HyperX Cloud Black</h3>
+                <hr>
+                <h1 class="product-price">1.300 MAD</h1>
+                <p data-key="desc_headset_hyperx_cloud">HyperX Cloud Dual Chamber Drivers</p>
+                <button class="buttonAcessoire btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+            </div>
+            <div class="product-card">
+                <img class="product-img" src="photo.fichier/casque3.png" alt="imgProcesseeur">
+                <h3 class="product-title" data-key="headset_logitech_zone">Logitech Zone 100</h3>
+                <hr>
+                <h1 class="product-price">1.000 MAD</h1>
+                <p data-key="desc_headset_logitech_zone">Logitech Zone Vibe 100 | USB Connectivity</p>
+                <button class="buttonAcessoire btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+            </div>
+            <div class="product-card">
+                <img class="product-img" src="photo.fichier/casque14.png" alt="imgProcesseeur">
+                <h3 class="product-title" data-key="headset_logitech_prox">Logitech PRO X (Pink)</h3>
+                <hr>
+                <h1 class="product-price">800 MAD</h1>
+                <p data-key="desc_headset_logitech_prox">Nacon Revolution Unlimited Pro | Wireless | Customizable
+                    Weights</p>
+                <button class="buttonAcessoire btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+            </div>
+
+            <div class="product-card">
+                <img class="product-img" src="photo.fichier/casque5.png" alt="imgProcesseeur">
+                <h3 class="product-title" data-key="headset_jbl_quantum">JBL Quantum 400</h3>
+                <hr>
+                <h1 class="product-price">2.000 MAD</h1>
+                <p data-key="desc_headset_jbl_quantum">Hybrid Wired | Flip-up Boom Mic audio</p>
+                <button class="buttonAcessoire btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+            </div>
+            <div class="product-card">
+                <img class="product-img" src="photo.fichier/casque6.png" alt="imgProcesseeur">
+                <h3 class="product-title" data-key="headset_razer_blackshark_v1">Razer Blackshark V1</h3>
+                <hr>
+                <h1 class="product-price">1.800 MAD</h1>
+                <p data-key="desc_headset_razer_blackshark_v1">Xbox Elite Series 2 | Wireless | Interchangeable Paddles
+                </p>
+                <button class="buttonAcessoire btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+            </div>
+            <div class="product-card">
+                <img class="product-img" src="photo.fichier/casque7.png" alt="imgProcesseeur">
+                <h3 class="product-title" data-key="headset_razer_blackshark_v2">Razer Blackshark V2-X</h3>
+                <hr>
+                <h1 class="product-price">1.600 MAD</h1>
+                <p>Flydigi Apex 4 | Force Feedback Triggers</p>
+                <button class="buttonAcessoire btn-add-to-cart">Add To panier</button>
+            </div>
+
+            <div class="product-card">
+                <img class="product-img" src="photo.fichier/casque8.png" alt="imgProcesseeur">
+                <h3 class="product-title" data-key="headset_hyperx_cloud_iii">HyperX Cloud III Black</h3>
+                <hr>
+                <h1 class="product-price">1.800 MAD</h1>
+                <p data-key="desc_headset_hyperx_cloud_iii">Next-Gen Gaming Headset | DTS Headphone:X Spatial Audio</p>
+                <button class="buttonAcessoire btn-add-to-cart">Add To panier</button>
+            </div>
+
+            <div class="product-card">
+                <img class="product-img" src="photo.fichier/casque9.png" alt="imgProcesseeur">
+                <h3 class="product-title" data-key="headset_hyperx_cloud_ii">HyperX Cloud II Black</h3>
+                <hr>
+                <h1 class="product-price">600 MAD</h1>
+                <p data-key="desc_headset_hyperx_cloud_ii">Best sound audio , Stereo gaming 4.0</p>
+                <button class="buttonAcessoire btn-add-to-cart">Add To panier</button>
+            </div>
+
+            <div class="product-card">
+                <img class="product-img" src="photo.fichier/casque15.png" alt="imgProcesseeur">
+                <h3 class="product-title" data-key="headset_logitech_prox_black">Logitech PRO X (Black)</h3>
+                <hr>
+                <h1 class="product-price">1.600 MAD</h1>
+                <p data-key="desc_headset_logitech_prox_black">Pro-Grade Gaming Headset | Blue VO!CE Mic Tech | Memory
+                    Foam</p>
+                <button class="buttonAcessoire btn-add-to-cart">Add To panier</button>
+            </div>
+
+            <div class="product-card">
+                <img class="product-img" src="photo.fichier/casque12.png" alt="imgProcesseeur">
+                <h3 class="product-title" data-key="headset_logitech_g321_light">Logitech G321 light speed</h3>
+                <hr>
+                <h1 class="product-price">600 MAD</h1>
+                <p data-key="desc_headset_logitech_g321_light">LIGHTSPEED Wireless Gaming Headset | Lightweight design
+                </p>
+                <button class="buttonAcessoire btn-add-to-cart">Add To panier</button>
+            </div>
+
+            <div class="product-card">
+                <img class="product-img" src="photo.fichier/casque13.png" alt="imgProcesseeur">
+                <h3 class="product-title" data-key="headset_logitech_g321_sans">Logitech G321 (sans fil)</h3>
+                <hr>
+                <h1 class="product-price">1.500 MAD</h1>
+                <p data-key="desc_headset_logitech_g321_sans">Headset Tournament Edition Wireless | Extra Bass Audio</p>
+                <button class="buttonAcessoire btn-add-to-cart">Add To panier</button>
+            </div>
+        </div>
+
+        <footer class="main-footer">
+            <div class="footer-content">
+                <div class="footer-section about">
+                    <h2 class="footer-logo"><span class="g-letter">G</span>-TECH</h2>
+                    <p data-key="footer_desc">Your ultimate destination for high-performance gaming PCs and premium
+                        accessories.</p>
+                    <div class="socials">
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#"><i class="fa-brands fa-discord"></i></a>
+                        <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section links">
+                    <h3 data-key="footer_links_title">Quick Links</h3>
+                    <ul>
+                        <li><a data-key="nav_home" href="Accueil.html">Home</a></li>
+                        <li><a data-key="nav_shop" href="Boutique.html">Shop</a></li>
+                        <li><a data-key="nav_builder" href="builder.html">Build PC</a></li>
+                        <li><a data-key="nav_about" href="about.html">About</a></li>
+                        <li><a data-key="nav_contact" href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section contact">
+                    <h3 data-key="footer_contact_title">Contact Us</h3>
+                    <p><i class="fa-solid fa-location-dot"></i><span> Oujda, Morocco</span></p>
+                    <p><i class="fa-solid fa-envelope"></i> contact@g-tech.ma</p>
+                    <p><i class="fa-solid fa-phone"></i> +212 600-000000</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 G-Tech | Designed by Oussama Jbari & Reda Ramadi</p>
+            </div>
+        </footer>
+
+
+
+        <script src="js/main2.js"></script>
+
+
+        <script>
+            const langData = {
+                en: {
+                    nav_home: "Home",
+                    nav_shop: "Shop",
+                    nav_builder: "Pc builder",
+                    nav_about: "About",
+                    nav_contact: "Contact",
+                    lang_btn: "AR",
+                    headset_logitech_g435_high: "Logitech G435",
+                    desc_headset_logitech_g435_high: "Logitech G435 Lightspeed | Wireless | Dolby Atmos",
+                    mouse_xtrmlab_vortex: "XTRMLAB Vortex",
+                    desc_mouse_xtrmlab_vortex: "XTRMLAB Vortex | 8K DPI | RGB 75% Brown Switches",
+
+
+                    mouse_xtrmlab_scope: "XTRMLAB Scope",
+                    desc_mouse_xtrmlab_scope: "XTRMLAB Scope | 20K Optical | Ergonomic",
+                    kb_xtrmlab_xgc: "XTRMLAB XGC",
+                    desc_kb_xtrmlab_xgc: "XTRMLAB XGC | Lightweight red switches 60%",
+                    mouse_xtrmlab_matrix: "XTRMLAB Matrix",
+                    desc_mouse_xtrmlab_matrix: "XTRMLAB Matrix | 8K DPI | RGB 60% Blue Magnetic Switches",
+                    mouse_logitech_superlight: "Logitech Superlight",
+                    desc_mouse_logitech_superlight: "Logitech G Pro X Superlight | Wireless | 63g",
+                    mouse_razer_viper_v3: "Razer Viper V3",
+                    desc_mouse_razer_viper_v3: "Razer Viper V3 Pro | 8K Polling | 35K DPI",
+                    mouse_attack_shark_x3: "Attack Shark X3 Pro",
+                    desc_mouse_attack_shark_x3: "ASUS ROG Harpe Ace Extreme | Carbon Fiber | 42g",
+                    mouse_logitech_g502x: "Logitech G502 X Plus",
+                    desc_mouse_logitech_g502x: "Logitech G502 X Plus | LIGHTSPEED Wireless | RGB",
+
+                    // --- Image 3 ---
+                    mouse_logitech_gpro: "Logitech G-Pro",
+                    desc_mouse_logitech_gpro: "Logitech G-Pro (Wireless) | 8K DPI | RGB",
+                    mouse_razer_deathadder_v2: "Razer DeathAdder V2",
+                    desc_mouse_razer_deathadder_v2: "Razer DeathAdder V2 | 20K Optical | Ergonomic",
+                    mouse_logitech_superlight_pink: "Logitech Superlight",
+                    desc_mouse_logitech_superlight_pink: "Logitech Superlight | Pink | Tunable Weights",
+                    mouse_zowie_ec2: "ZOWIE EC2-CW",
+                    desc_mouse_zowie_ec2: "ZOWIE EC2-CW | Wireless | Pro CS/Valorant Choice",
+                    mouse_razer_viper_white: "Razer Viper",
+                    desc_mouse_razer_viper_white: "Razer Viper (V3 Pro White) | Wireless | 120h Battery",
+                    mouse_pulsar_x2: "Pulsar X2",
+                    desc_mouse_pulsar_x2: "Pulsar X2 | ANC | Red 1000hz 24000dpi",
+                    mouse_xtrmlab_matrix_wired: "XTRMLAB Matrix",
+                    desc_mouse_xtrmlab_matrix_wired: "XTRMLAB Matrix | Wired | PC/Android",
+
+
+                    mouse_razer_viper_v2: "Razer Viper (V2 Pro)",
+                    desc_mouse_razer_viper_v2: "Razer Viper (V2 Pro) | Wireless | 120h Battery | DTS:X",
+                    mouse_logitech_gpro_duplicate: "Logitech G-Pro",
+                    desc_mouse_logitech_gpro_duplicate: "Logitech G-Pro (Wireless) | 8K DPI | RGB",
+                    mouse_xtrmlab_morpheo: "XTRMLAB Morpheo",
+                    desc_mouse_xtrmlab_morpheo: "XTRMLAB Morpheo | Wired | PC/Android",
+                    mouse_attack_shark_r5: "Attack Shark R5",
+                    desc_mouse_attack_shark_r5: "Attack Shark R5 | Wireless | 120h Battery",
+                    mouse_logitech_g502_white: "Logitech G502",
+                    desc_mouse_logitech_g502_white: "Logitech G502 (X Wireless) White 1000hz",
+                    headset_logitech_g435: "LOGITECH G435 Noir",
+                    desc_headset_logitech_g435: "LOGITECH G435 Noir 2.1 Sound Stereo Audio",
+                    headset_hyperx_cloud: "HyperX Cloud Black",
+                    desc_headset_hyperx_cloud: "HyperX Cloud Dual Chamber Drivers",
+
+
+                    headset_logitech_zone: "Logitech Zone 100",
+                    desc_headset_logitech_zone: "Logitech Zone Vibe 100 | USB Connectivity",
+                    headset_logitech_prox: "Logitech PRO X (Pink)",
+                    desc_headset_logitech_prox: "Nacon Revolution Unlimited Pro | Wireless | Customizable Weights",
+                    headset_jbl_quantum: "JBL Quantum 400",
+                    desc_headset_jbl_quantum: "Hybrid Wired | Flip-up Boom Mic Audio",
+                    headset_razer_blackshark_v1: "Razer Blackshark V1",
+                    desc_headset_razer_blackshark_v1: "Xbox Elite Series 2 | Wireless | Interchangeable Paddles",
+                    headset_razer_blackshark_v2: "Razer Blackshark V2-X",
+                    desc_headset_razer_blackshark_v2: "Flydigi Apex 4 | Force Feedback Triggers",
+
+
+                    headset_hyperx_cloud_iii: "HyperX Cloud III Black",
+                    desc_headset_hyperx_cloud_iii: "Next-Gen Gaming Headset | DTS Headphone:X Spatial Audio",
+                    headset_hyperx_cloud_ii: "HyperX Cloud II Black",
+                    desc_headset_hyperx_cloud_ii: "Best Sound Audio, Stereo Gaming 4.0",
+                    headset_logitech_prox_black: "Logitech PRO X (Black)",
+                    desc_headset_logitech_prox_black: "Pro-Grade Gaming Headset | Blue VO!CE Mic Tech | Memory Foam",
+                    headset_logitech_g321_light: "Logitech G321 Lightspeed",
+                    desc_headset_logitech_g321_light: "LIGHTSPEED Wireless Gaming Headset | Lightweight Design",
+                    headset_logitech_g321_sans: "Logitech G321 (sans fil)",
+                    desc_headset_logitech_g321_sans: "Headset Tournament Edition Wireless | Extra Bass Audio",
+
+
+
+                    footer_desc: "Your ultimate destination for high-performance gaming PCs and premium accessories.",
+                    footer_links_title: "Quick Links",
+                    footer_home: "Home",
+                    footer_shop: "Shop",
+                    footer_builder: "Build PC",
+                    footer_support: "Support",
+                    footer_contact_title: "Contact Us",
+                    footer_location: " Oujda, Morocco",
+                    footer_credits: "© 2026 G-Tech | Designed by Oussama Jbari & Reda Ramadi",
+
+                },
+                ar: {
+                    nav_home: "الرئيسية",
+                    nav_shop: "المتجر",
+                    nav_builder: "بناء الكمبيوتر",
+                    nav_about: "عنّا",
+                    nav_contact: "اتصل بنا",
+                    lang_btn: "EN",
+
+                    headset_logitech_g435: "لوجيتك G435 أسود",
+                    desc_headset_logitech_g435: "لوجيتك G435 أسود | صوت ستيريو محيطي 2.1",
+                    headset_hyperx_cloud: "هايبير إكس كلاود أسود",
+                    desc_headset_hyperx_cloud: "هايبير إكس كلاود | محركات صوتية مزدوجة الغرف",
+
+                    headset_logitech_zone: "لوجيتك زون 100",
+                    desc_headset_logitech_zone: "لوجيتك زون فايب 100 | اتصال USB",
+                    headset_logitech_prox: "لوجيتك برو X (وردي)",
+                    desc_headset_logitech_prox: "ناكون ريفولوشن أنليميتد برو | لاسلكي | أوزان قابلة للتعديل",
+                    headset_jbl_quantum: "جي بي إل كوانتوم 400",
+                    desc_headset_jbl_quantum: "سلكي هجين | مايكروفون مدمج يغلق عند الرفع",
+                    headset_razer_blackshark_v1: "ريزر بلاك شارك V1",
+                    desc_headset_razer_blackshark_v1: "إكس بوكس إيليت سيريس 2 | لاسلكي | أزرار خلفية قابلة للتغيير",
+                    headset_razer_blackshark_v2: "ريزر بلاك شارك V2-X",
+                    desc_headset_razer_blackshark_v2: "فلاديجي أبكس 4 | أزرار تفاعلية بمقاومة متغيرة",
+
+
+                    headset_hyperx_cloud_iii: "هايبير إكس كلاود III أسود",
+                    desc_headset_hyperx_cloud_iii: "سماعة ألعاب جيل جديد | صوت محيطي ثلاثي الأبعاد DTS:X",
+                    headset_hyperx_cloud_ii: "هايبير إكس كلاود II أسود",
+                    desc_headset_hyperx_cloud_ii: "أفضل جودة صوت | سماعة ألعاب ستيريو 4.0",
+                    headset_logitech_prox_black: "لوجيتك برو X (أسود)",
+                    desc_headset_logitech_prox_black: "سماعة ألعاب احترافية | تقنية مايكروفون Blue VO!CE | ميموري فوم",
+                    headset_logitech_g321_light: "لوجيتك G321 لايت سبيد",
+                    desc_headset_logitech_g321_light: "سماعة ألعاب لاسلكية لايت سبيد | تصميم خفيف الوزن",
+                    headset_logitech_g321_sans: "لوجيتك G321 (لاسلكية)",
+                    desc_headset_logitech_g321_sans: "سماعة بطولات لاسلكية | صوت باس إضافي قوي",
+
+                    footer_desc: "وجهتك المثالية لأجهزة الكمبيوتر المخصصة للألعاب عالية الأداء والإكسسوارات المميزة.",
+                    footer_links_title: "روابط سريعة",
+                    footer_home: "الرئيسية",
+                    footer_shop: "المتجر",
+                    footer_builder: "تجميع الكمبيوتر",
+                    footer_support: "الدعم الفني",
+                    footer_contact_title: "اتصل بنا",
+                    footer_location: " وجدة، المغرب",
+                    footer_credits: "© 2026 G-Tech | تم التطوير بواسطة أسامة جباري ورضا رمدي"
+
+                }
+
+
+            };
+
+            let currentLang = localStorage.getItem('selectedLang') || 'en';
+            const langBtn = document.getElementById('lang-btn');
+            function applyLanguage(lang) {
+                document.querySelectorAll('[data-key]').forEach(el => {
+                    const key = el.getAttribute('data-key');
+                    if (langData[lang][key]) {
+                        el.innerText = langData[lang][key];
+                    }
+                });
+                if (lang === 'ar') {
+                    document.body.classList.add('rtl-mode');
+                } else {
+                    document.body.classList.remove('rtl-mode');
+                }
+                langBtn.innerText = langData[lang].lang_btn;
+            }
+            langBtn.addEventListener('click', () => {
+                currentLang = (currentLang === 'en') ? 'ar' : 'en';
+                localStorage.setItem('selectedLang', currentLang);
+                applyLanguage(currentLang);
+            });
+            applyLanguage(currentLang);
+
+
+
+
+
+        </script>
+
+
+
+</body>
+
+</html>

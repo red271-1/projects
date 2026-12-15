@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/Boutique.css">
+    <title>Mousse</title>
+    <style>
+        #scroll-top {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 40px;
+            height: 40px;
+            position: fixed;
+            padding-bottom: 1rem;
+            right: 4px;
+            bottom: 4px;
+            background-color: #a200ff;
+            color: white;
+            border-radius: 50%;
+            font-size: 1rem;
+            cursor: pointer;
+            z-index: 1000;
+            margin-right: 1.5rem;
+            margin-bottom: 2rem;
+
+        }
+    </style>
+</head>
+
+<body>
+    <div id="scrollIndicator" class="scrollIndicator"></div>
+    <div class="panierMenu"><i id="iconRemove" class="fa-solid fa-xmark"></i>
+        <h1 data-key="YourPanier" class="Yourpanier">Your Panier</h1>
+        <h1 id="containerPanier"></h1>
+    </div>
+    <div id="allBody2">
+        <header class="parentNavBar">
+            <i class="fa-solid fa-bars" id="burger-on"></i>
+            <nav class="navbar">
+                <div data-aos="fade-down" data-aos-duration="2000" class="menu">
+                    <i class="fa-solid fa-x" id="burger-off"></i>
+                    <div>
+                        <h1><span>G-</span>TECH</h1>
+                    </div>
+                    <div class="lang-switch">
+                        <button id="lang-btn">AR</button>
+                    </div>
+                    <a data-key="nav_home" href="Accueil.html">Home</a>
+                    <a data-key="nav_shop" class="boutiqueMenu" href="Boutique.html">Shop</a>
+                    <a data-key="nav_builder" href="builder.html">Pc builder</a>
+                    <a data-key="nav_about" href="about.html">About</a>
+                    <a data-key="nav_contact" href="contact.html">Contact</a>
+                </div>
+            </nav>
+            <div class="panier">
+                <i id="panier" class="fa-solid fa-cart-shopping"></i>
+            </div>
+
+        </header>
+
+        <div id="scroll-top">
+            <i class="fa-solid fa-angle-up"></i>
+        </div>
+
+        <div class="cardProcesseur">
+            <div class="product-card">
+                <img class="product-img" src="photo.fichier/g203-mouse-top-angle-black-gallery-1.png"
+                    alt="imgProcesseeur">
+                <hr>
+                <h3 class="product-title" data-key="mouse_logitech_superlight">Logitech Superlight</h3>
+                <h1 class="product-price">1.300 MAD</h1>
+                <p data-key="desc_mouse_logitech_superlight">Logitech G Pro X Superlight | Wireless | 63g</p>
+                <button class="buttonAcessoire btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+            </div>
+            <div class="product-card">
+                <img class="product-img" src="photo.fichier/mouse razer.png" alt="imgProcesseeur">
+                <hr>
+                <h3 class="product-title" data-key="mouse_razer_viper_v3">Razer Viper V3</h3>
+                <h1 class="product-price">1.600 MAD</h1>
+                <p data-key="desc_mouse_razer_viper_v3">Razer Viper V3 Pro | 8K Polling | 35K DPI</p>
+                <button class="buttonAcessoire btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+            </div>
+            <div class="product-card">
+                <img class="product-img" src="photo.fichier/Mouse10.png" alt="imgProcesseeur">
+                <hr>
+                <h3 class="product-title" data-key="mouse_attack_shark_x3">Attack shark X3 pro</h3>
+                <h1 class="product-price">2.300 MAD</h1>
+                <p data-key="desc_mouse_attack_shark_x3">ASUS ROG Harpe Ace Extreme | Carbon Fiber | 42g</p>
+                <button class="buttonAcessoire btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+            </div>
+            <div class="product-card">
+                <img class="product-img" src="photo.fichier/mousev5.png" alt="imgProcesseeur">
+                <hr>
+                <h3 class="product-title" data-key="mouse_logitech_g502x">Logitech G502 X Plus</h3>
+                <h1 class="product-price">1.550 MAD</h1>
+                <p data-key="desc_mouse_logitech_g502x">Logitech G502 X Plus | LIGHTSPEED Wireless | RGB</p>
+                <button class="buttonAcessoire btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+            </div>
+
+            <div class="product-card">
+                <img class="product-img" src="photo.fichier/pro-x-superlight-black-gallery-6.png" alt="imgProcesseeur">
+                <hr>
+                <h3 class="product-title" data-key="mouse_logitech_gpro">Logitech G-Pro</h3>
+                <h1 class="product-price">900 MAD</h1>
+                <p data-key="desc_mouse_logitech_gpro">Logitech G-Pro (Wireless) | 8K DPI | RGB</p>
+                <button class="buttonAcessoire btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+            </div>
+            <div class="product-card">
+                <img class="product-img" src="photo.fichier/mouse razer v3.png" alt="imgProcesseeur">
+                <hr>
+                <h3 class="product-title" data-key="mouse_razer_deathadder_v2">Razer DeathAdder V2</h3>
+                <h1 class="product-price">750 MAD</h1>
+                <p data-key="desc_mouse_razer_deathadder_v2">Razer DeathAdder V2 | 20K Optical | Ergonomic</p>
+                <button class="buttonAcessoire btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+            </div>
+            <div class="product-card">
+                <img class="product-img"
+                    src="photo.fichier/pro-x-superlight-22222222-mice-top-angle-pink-gallery-1-new.png"
+                    alt="imgProcesseeur">
+                <hr>
+                <h3 class="product-title" data-key="mouse_logitech_superlight_pink">Logitech Superlight</h3>
+                <h1 class="product-price">1.350 MAD</h1>
+                <p data-key="desc_mouse_logitech_superlight_pink">Logitech Superlight | Pink | Tunable Weights</p>
+                <button class="buttonAcessoire btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+            </div>
+            <div class="product-card">
+                <img class="product-img" src="photo.fichier/mouse1.png" alt="imgProcesseeur">
+                <hr>
+                <h3 class="product-title" data-key="mouse_zowie_ec2">ZOWIE EC2-CW</h3>
+                <h1 class="product-price">1.600 MAD</h1>
+                <p data-key="desc_mouse_zowie_ec2">ZOWIE EC2-CW | Wireless | Pro CS/Valorant Choice</p>
+                <button class="buttonAcessoire btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+            </div>
+
+            <div class="product-card">
+                <img class="product-img" src="photo.fichier/mouse2.png" alt="imgProcesseeur">
+                <hr>
+                <h3 class="product-title" data-key="mouse_razer_viper_white">Razer Viper</h3>
+                <h1 class="product-price">1.650 MAD</h1>
+                <p data-key="desc_mouse_razer_viper_white">Razer Viper (V3 Pro White) | Wireless | 120h Battery</p>
+                <button class="buttonAcessoire btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+            </div>
+            <div class="product-card">
+                <img class="product-img" src="photo.fichier/mouse3.png" alt="imgProcesseeur">
+                <hr>
+                <h3 class="product-title" data-key="mouse_pulsar_x2">Pulsar X2</h3>
+                <h1 class="product-price">1.100 MAD</h1>
+                <p data-key="desc_mouse_pulsar_x2">Pulsar X2 | ANC | Red 1000hz 24000dpi</p>
+                <button class="buttonAcessoire btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+            </div>
+            <div class="product-card">
+                <img class="product-img" src="photo.fichier/mouse4.png" alt="imgProcesseeur">
+                <hr>
+                <h3 class="product-title" data-key="mouse_xtrmlab_matrix_wired">XTRMLAB Matrix</h3>
+                <h1 class="product-price">350 MAD</h1>
+                <p data-key="desc_mouse_xtrmlab_matrix_wired">XTRMLAB Matrix | Wired | PC/Android</p>
+                <button class="buttonAcessoire btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+            </div>
+            <div class="product-card">
+                <img class="product-img" src="photo.fichier/mousev8.png" alt="imgProcesseeur">
+                <hr>
+                <h3 class="product-title" data-key="mouse_razer_viper_v2">Razer Viper (V2 Pro)</h3>
+                <h1 class="product-price">1.200 MAD</h1>
+                <p data-key="desc_mouse_razer_viper_v2">Razer Viper (V2 Pro) | Wireless | 120h Battery | DTS:X</p>
+                <button class="buttonAcessoire btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+            </div>
+
+            <div class="product-card">
+                <img class="product-img" src="photo.fichier/mousev4.png" alt="imgProcesseeur">
+                <hr>
+                <h3 class="product-title" data-key="mouse_logitech_gpro_duplicate">Logitech G-Pro</h3>
+                <h1 class="product-price">900 MAD</h1>
+                <p data-key="desc_mouse_logitech_gpro_duplicate">Logitech G-Pro (Wireless) | 8K DPI | RGB</p>
+                <button class="buttonAcessoire btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+            </div>
+            <div class="product-card">
+                <img class="product-img" src="photo.fichier/mousev2.png" alt="imgProcesseeur">
+                <hr>
+                <h3 class="product-title" data-key="mouse_xtrmlab_morpheo">XTRMLAB Morpheo</h3>
+                <h1 class="product-price">450 MAD</h1>
+                <p data-key="desc_mouse_xtrmlab_morpheo">XTRMLAB Morpheo | Wired | PC/Android</p>
+                <button class="buttonAcessoire btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+            </div>
+            <div class="product-card">
+                <img class="product-img" src="photo.fichier/mousev3.png" alt="imgProcesseeur">
+                <hr>
+                <h3 class="product-title" data-key="mouse_attack_shark_r5">Attack shark R5</h3>
+                <h1 class="product-price">1.500 MAD</h1>
+                <p data-key="desc_mouse_attack_shark_r5">Attack shark R5 | Wireless | 120h Battery</p>
+                <button class="buttonAcessoire btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+            </div>
+            <div class="product-card">
+                <img class="product-img" src="photo.fichier/mousev7.png" alt="imgProcesseeur">
+                <hr>
+                <h3 class="product-title" data-key="mouse_logitech_g502_white">Logitech G502</h3>
+                <h1 class="product-price">1.300 MAD</h1>
+                <p data-key="desc_mouse_logitech_g502_white">Logitech G502 (X Wireless) White 1000hz</p>
+                <button class="buttonAcessoire btn-add-to-cart" data-key="btn_add_to_cart">Add To panier</button>
+            </div>
+
+        </div>
+        <footer class="main-footer">
+            <div class="footer-content">
+                <div class="footer-section about">
+                    <h2 class="footer-logo"><span class="g-letter">G</span>-TECH</h2>
+                    <p data-key="footer_desc">Your ultimate destination for high-performance gaming PCs and premium
+                        accessories.</p>
+                    <div class="socials">
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#"><i class="fa-brands fa-discord"></i></a>
+                        <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section links">
+                    <h3 data-key="footer_links_title">Quick Links</h3>
+                    <ul>
+                        <li><a data-key="nav_home" href="Accueil.html">Home</a></li>
+                        <li><a data-key="nav_shop" href="Boutique.html">Shop</a></li>
+                        <li><a data-key="nav_builder" href="builder.html">Build PC</a></li>
+                        <li><a data-key="nav_about" href="about.html">About</a></li>
+                        <li><a data-key="nav_contact" href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section contact">
+                    <h3 data-key="footer_contact_title">Contact Us</h3>
+                    <p><i class="fa-solid fa-location-dot"></i><span> Oujda, Morocco</span></p>
+                    <p><i class="fa-solid fa-envelope"></i> contact@g-tech.ma</p>
+                    <p><i class="fa-solid fa-phone"></i> +212 600-000000</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 G-Tech | Designed by Oussama Jbari & Reda Ramadi</p>
+            </div>
+        </footer>
+
+
+        <script src="js/main2.js"></script>
+
+        <script>
+            const langData = {
+                en: {
+                    nav_home: "Home",
+                    nav_shop: "Shop",
+                    nav_builder: "Pc builder",
+                    nav_about: "About",
+                    nav_contact: "Contact",
+                    lang_btn: "AR",
+
+                    mouse_logitech_gpro: "Logitech G-Pro",
+
+                    desc_mouse_logitech_gpro: "Logitech G-Pro (Wireless) | 8K DPI | RGB",
+
+                    mouse_razer_deathadder_v2: "Razer DeathAdder V2",
+
+                    desc_mouse_razer_deathadder_v2: "Razer DeathAdder V2 | 20K Optical | Ergonomic",
+
+                    mouse_logitech_superlight_pink: "Logitech Superlight",
+
+                    desc_mouse_logitech_superlight_pink: "Logitech Superlight | Pink | Tunable Weights",
+
+                    mouse_zowie_ec2: "ZOWIE EC2-CW",
+
+                    desc_mouse_zowie_ec2: "ZOWIE EC2-CW | Wireless | Pro CS/Valorant Choice",
+
+                    mouse_razer_viper_white: "Razer Viper",
+
+                    desc_mouse_razer_viper_white: "Razer Viper (V3 Pro White) | Wireless | 120h Battery",
+
+                    mouse_pulsar_x2: "Pulsar X2",
+
+                    desc_mouse_pulsar_x2: "Pulsar X2 | ANC | Red 1000hz 24000dpi",
+
+                    mouse_xtrmlab_matrix_wired: "XTRMLAB Matrix",
+
+                    desc_mouse_xtrmlab_matrix_wired: "XTRMLAB Matrix | Wired | PC/Android",
+
+
+                    mouse_razer_viper_v2: "Razer Viper (V2 Pro)",
+
+                    desc_mouse_razer_viper_v2: "Razer Viper (V2 Pro) | Wireless | 120h Battery | DTS:X",
+
+                    mouse_logitech_gpro_duplicate: "Logitech G-Pro",
+
+                    desc_mouse_logitech_gpro_duplicate: "Logitech G-Pro (Wireless) | 8K DPI | RGB",
+
+                    mouse_xtrmlab_morpheo: "XTRMLAB Morpheo",
+
+                    desc_mouse_xtrmlab_morpheo: "XTRMLAB Morpheo | Wired | PC/Android",
+
+                    mouse_attack_shark_r5: "Attack Shark R5",
+
+                    desc_mouse_attack_shark_r5: "Attack Shark R5 | Wireless | 120h Battery",
+
+                    mouse_logitech_g502_white: "Logitech G502",
+
+                    desc_mouse_logitech_g502_white: "Logitech G502 (X Wireless) White 1000hz",
+
+
+
+                    footer_desc: "Your ultimate destination for high-performance gaming PCs and premium accessories.",
+                    footer_links_title: "Quick Links",
+                    footer_home: "Home",
+                    footer_shop: "Shop",
+                    footer_builder: "Build PC",
+                    footer_support: "Support",
+                    footer_contact_title: "Contact Us",
+                    footer_location: " Oujda, Morocco",
+                    footer_credits: "© 2026 G-Tech | Designed by Oussama Jbari & Reda Ramadi",
+
+                },
+                ar: {
+                    nav_home: "الرئيسية",
+                    nav_shop: "المتجر",
+                    nav_builder: "بناء الكمبيوتر",
+                    nav_about: "عنّا",
+                    nav_contact: "اتصل بنا",
+                    lang_btn: "EN",
+
+
+                    mouse_logitech_gpro: "لوجيتك جي برو",
+                    desc_mouse_logitech_gpro: "لوجيتك جي برو (لاسلكي) | 8K DPI | إضاءة RGB",
+                    mouse_razer_deathadder_v2: "ريزر ديث أدير V2",
+                    desc_mouse_razer_deathadder_v2: "ريزر ديث أدير V2 | مستشعر بصري 20K | مريح لليد",
+                    mouse_logitech_superlight_pink: "لوجيتك سوبر لايت",
+                    desc_mouse_logitech_superlight_pink: "لوجيتك سوبر لايت | وردي | أوزان قابلة للتعديل",
+                    mouse_zowie_ec2: "زوي EC2-CW",
+                    desc_mouse_zowie_ec2: "زوي EC2-CW | لاسلكي | الخيار الأفضل للاعبي كاونتر سترايك وفالورانت",
+                    mouse_razer_viper_white: "ريزر فايبير",
+                    desc_mouse_razer_viper_white: "ريزر فايبير (V3 برو أبيض) | لاسلكي | بطارية تدوم 120 ساعة",
+                    mouse_pulsar_x2: "بولسار X2",
+                    desc_mouse_pulsar_x2: "بولسار X2 | عزل ضوضاء ANC | أحمر 1000 هرتز 24000 DPI",
+                    mouse_xtrmlab_matrix_wired: "إكستريم لاب ماتريكس",
+                    desc_mouse_xtrmlab_matrix_wired: "إكستريم لاب ماتريكس | سلكي | متوافق مع الكمبيوتر والأندرويد",
+
+
+                    mouse_razer_viper_v2: "ريزر فايبير (V2 برو)",
+                    desc_mouse_razer_viper_v2: "ريزر فايبير (V2 برو) | لاسلكي | بطارية تدوم 120 ساعة | صوت DTS:X",
+                    mouse_logitech_gpro_duplicate: "لوجيتك جي برو",
+                    desc_mouse_logitech_gpro_duplicate: "لوجيتك جي برو (لاسلكي) | 8K DPI | إضاءة RGB",
+                    mouse_xtrmlab_morpheo: "إكستريم لاب مورفيو",
+                    desc_mouse_xtrmlab_morpheo: "إكستريم لاب مورفيو | سلكي | متوافق مع الكمبيوتر والأندرويد",
+                    mouse_attack_shark_r5: "أتاك شارك R5",
+                    desc_mouse_attack_shark_r5: "أتاك شارك R5 | لاسلكي | بطارية تدوم 120 ساعة",
+                    mouse_logitech_g502_white: "لوجيتك G502",
+                    desc_mouse_logitech_g502_white: "لوجيتك G502 (X لاسلكي) أبيض 1000 هرتز",
+                    footer_desc: "وجهتك المثالية لأجهزة الكمبيوتر المخصصة للألعاب عالية الأداء والإكسسوارات المميزة.",
+                    footer_links_title: "روابط سريعة",
+                    footer_home: "الرئيسية",
+                    footer_shop: "المتجر",
+                    footer_builder: "تجميع الكمبيوتر",
+                    footer_support: "الدعم الفني",
+                    footer_contact_title: "اتصل بنا",
+                    footer_location: " وجدة، المغرب",
+                    footer_credits: "© 2026 G-Tech | تم التطوير بواسطة أسامة جباري ورضا رمدي"
+
+                }
+
+
+            };
+
+            let currentLang = localStorage.getItem('selectedLang') || 'en';
+            const langBtn = document.getElementById('lang-btn');
+            function applyLanguage(lang) {
+                document.querySelectorAll('[data-key]').forEach(el => {
+                    const key = el.getAttribute('data-key');
+                    if (langData[lang][key]) {
+                        el.innerText = langData[lang][key];
+                    }
+                });
+                if (lang === 'ar') {
+                    document.body.classList.add('rtl-mode');
+                } else {
+                    document.body.classList.remove('rtl-mode');
+                }
+                langBtn.innerText = langData[lang].lang_btn;
+            }
+            langBtn.addEventListener('click', () => {
+                currentLang = (currentLang === 'en') ? 'ar' : 'en';
+                localStorage.setItem('selectedLang', currentLang);
+                applyLanguage(currentLang);
+            });
+            applyLanguage(currentLang);
+
+
+
+
+
+        </script>
+
+</body>
+
+</html>

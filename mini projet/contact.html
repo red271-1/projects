@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>G-Tech | Contact</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css"
+        integrity="sha512-1cK78a1o+ht2JcaW6g8OXYwqpev9+6GqOkz9xmBN9iUUhIndKtxwILGWYOSibOKjLsEdjyjZvYDq/cZwNeak0w=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+        crossorigin="anonymous" />
+    <link rel="stylesheet" href="css/stylem.css">
+</head>
+
+<body>
+
+    <div class="panierMenu">
+        <i id="iconRemove" class="fa-solid fa-xmark"></i>
+        <h1 data-key="YourPanier" class="Yourpanier">Your Panier</h1><br><br><br><br>
+        <h1 id="containerPanier"></h1>
+    </div>
+    <div id="allBody">
+    <header>
+        <div class="container">
+            <nav class="navbar">
+                <i class="fa-solid fa-bars" id="burger-on"></i>
+
+                <div data-aos="fade-down" data-aos-duration="2000" class="menu links-side">
+
+                    <i class="fa-solid fa-xmark" id="burger-off"></i>
+
+                    <h1><span>G-</span>TECH</h1>
+
+                    <div class="lang-switch">
+                        <button id="lang-btn">AR</button>
+                    </div>
+
+                    <a data-key="nav_home" href="Accueil.html">Home</a>
+                    <a data-key="nav_shop"class="boutiqueMenu" href="Boutique.html">Shop</a>
+                    <a data-key="nav_builder"  href="builder.html">Builder pc</a>
+                    <a data-key="nav_about" href="about.html">About</a>
+                    <a data-key="nav_contact" href="contact.html">Contact</a>
+                    <i id="panier" class="fa-solid fa-cart-shopping"></i>
+
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section>
+            <div class="container">
+                <h1 data-key="contact_title" class="title">Contact-us</h1>
+                <div class="parts">
+                    <form action="" class="part">
+                        <div class="input-part">
+                            <label data-key="label_fullname" for="name">Full name</label>
+                            <input type="text" name="" id="name" required><br>
+                        </div>
+
+                        <div class="input-part">
+                            <label data-key="label_email" for="email">Email adress</label>
+                            <input type="email"><br><br>
+                        </div>
+
+
+                        <div class="input-part">
+                            <label data-key="label_phone" for="number">Phone number</label>
+                            <input type="tel" required><br><br>
+                        </div>
+
+                        <div class="input-part select">
+                            <label data-key="label_subject" for="">Sujet</label><br>
+                            <select name="" id="" required>
+                                <option data-key="select_pc_quote" value="PC Quote">PC Quote</option>
+                                <option data-key="select_tech_support" value="Tech support">Tech support</option>
+                                <option data-key="select_other" value="Other">Other</option>
+                                <option data-key="select_shipping" value="Shipping">Shipping</option>
+                                <option data-key="select_spare_parts" value="Spare parts">Spare parts</option>
+                                <option data-key="select_other" value="Other">Other</option>
+                            </select>
+                        </div>
+
+                        <div class="pieces">
+                            <label data-key="label_attachment" for="">Attachment <span
+                                    style="font-style: italic; font-weight: 100;">(Accepted files: image, .pdf, TXT (max
+                                    5 MB) )</span></label>
+                            <input type="file" name="" id="file" accept="image/*,.jpg,.jpeg,.pdf,.txt"
+                                style="display:none;">
+                            <button data-key="btn_upload_folder" class="pieces-button"
+                                onclick="document.querySelector('#file').click()">Upload folder</button>
+                        </div>
+
+
+                        <div>
+                            <textarea data-key="placeholder_message" name="" id="">Your Message</textarea><br>
+                            <input data-key="btn_send" type="submit" id="submit" value="SEND MESSAGE">
+                        </div>
+                    </form>
+
+                    <div class="part info">
+                        <div data-key="team_availability_title" class="title-info">Team availability: </div><br>
+                        <p data-key="team_availability_hours"> 9h - 22h . Monday - Friday</p><br>
+
+
+                        <div data-key="our_emails_title" class="title-info">Our Emails: </div><br>
+                        <div> <i class="fa-solid fa-envelope"></i> contact@g-tech.ma</div>
+                        <div> <i class="fa-solid fa-envelope"></i> G-tech@gmail.com</div>
+                        <p data-key="response_note" id="note">We usually respond in less than 24 hours.</p>
+                    </div>
+                    <div class="part map-div">
+                        <h2 data-key="hours_title">Notre emplacement</h2>
+                        <div class="map">
+                            <h4 data-key="hours_sub">Horaires d'ouverture :</h4>
+                            <p><span data-key="hours_weekdays">Lundi - Vendredi : 09:00 - 17:00</span></p>
+                            <p><span data-key="hours_weekend">Samedi - Dimanche : Fermé (Maintenance des
+                                    serveurs)</span></p>
+                            <iframe
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d120092.93721414538!2d-2.048871408090338!3d34.79386091419082!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd78668ebf247d53%3A0x92c94fed0d9b76c5!2sTechnopole%20Oujda!5e1!3m2!1sfr!2sma!4v1778163185312!5m2!1sfr!2sma"
+                                width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                                referrerpolicy="no-referrer-when-downgrade"></iframe>
+                        </div>
+                    </div>
+                </div>
+                <div class="image-contact">
+                    <img src="contact-images/contact.png" alt="">
+                    <img src="contact-images/contact3.png" alt="">
+                </div>
+        </section>
+    </main>
+
+
+    <footer class="main-footer">
+        <div class="footer-content">
+            <div class="footer-section about">
+                <h2 class="footer-logo"><span class="g-letter">G</span>-TECH</h2>
+                <p data-key="footer_desc">Your ultimate destination for high-performance gaming PCs and premium
+                    accessories.</p>
+                <div class="socials">
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-discord"></i></a>
+                    <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+            </div>
+            <div class="footer-section links">
+                <h3 data-key="footer_links_title">Quick Links</h3>
+                <ul>
+                    <li><a data-key="nav_home" href="Accueil.html">Home</a></li>
+                    <li><a data-key="nav_shop" href="Boutique.html">Shop</a></li>
+                    <li><a data-key="nav_builder" href="builder.html">Build PC</a></li>
+                    <li><a data-key="nav_about" href="about.html">About</a></li>
+                    <li><a data-key="nav_contact" href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section contact">
+                <h3 data-key="footer_contact_title">Contact Us</h3>
+                <p><i class="fa-solid fa-location-dot"></i><span> Oujda, Morocco</span></p>
+                <p><i class="fa-solid fa-envelope"></i> contact@g-tech.ma</p>
+                <p><i class="fa-solid fa-phone"></i> +212 600-000000</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 G-Tech | Designed by Oussama Jbari & Reda Ramadi</p>
+        </div>
+    </footer>
+    </div>
+
+
+    <script>
+        const langData = {
+            en: {
+                lang_btn: "AR",
+                YourPanier: "Your Panier",
+                nav_home: "Home",
+                nav_shop: "Shop",
+                nav_builder: "Builder pc",
+                nav_about: "About",
+                nav_contact: "Contact",
+                contact_header: "Keep In Touch",
+                btn_send: "Send Message",
+                footer_desc: "Your ultimate destination for high-performance gaming PCs and premium accessories.",
+                footer_links_title: "Quick Links",
+                footer_contact_title: "Contact Us",
+                contact_title: "Contact-Us",
+                label_fullname: "Full name",
+                label_email: "Email adress",
+                label_phone: "Phone number",
+                label_subject: "Sujet",
+                select_pc_quote: "PC Quote",
+                placeholder_message: "Your Message",
+                btn_send: "SEND MESSAGE",
+                team_availability_title: "Team availability:",
+                team_availability_hours: "9h - 22h . Monday - Friday",
+                our_emails_title: "Our Emails:",
+                select_tech_support: "Tech support",
+                select_other: "Other",
+                select_shipping: "Shipping",
+                select_spare_parts: "Spare parts",
+                btn_send: "SEND MESSAGE",
+                label_attachment: "Attachment (Accepted files: image, .pdf, TXT (max 5 MB))",
+                btn_upload_folder: "Upload folder",
+                response_note: "We usually respond in less than 24 hours.",
+                hours_title: "Our Location",
+                hours_sub: "Opening hours:",
+                hours_weekdays: "Monday - Friday : 09:00 - 17:00",
+                hours_weekend: "Saturday - Sunday : Closed (Server maintenance)",
+
+
+            },
+            ar: {
+                lang_btn: "EN",
+                YourPanier: "سلتك",
+                nav_home: "الرئيسية",
+                nav_shop: "المتجر",
+                nav_builder: "بناء الكمبيوتر",
+                nav_about: "عنّا",
+                nav_contact: "اتصل بنا",
+                contact_header: "ابقَ على اتصال",
+                btn_send: "إرسال الرسالة",
+                footer_desc: "وجهتك المثالية لأجهزة الكمبيوتر المخصصة للألعاب عالية الأداء والإكسسوارات المميزة.",
+                footer_links_title: "روابط سريعة",
+                footer_contact_title: "اتصل بنا",
+                contact_title: "اتصل بنا",
+                label_fullname: "الاسم الكامل",
+                label_email: "البريد الإلكتروني",
+                label_phone: "رقم الهاتف",
+                label_subject: "الموضوع",
+                select_pc_quote: "عرض سعر PC",
+                placeholder_message: "رسالتك",
+                btn_send: "إرسال الرسالة",
+                team_availability_title: ":أوقات الفريق",
+                team_availability_hours: "9h - 22h . الاثنين - الجمعة",
+                our_emails_title: ":بريدنا الإلكتروني",
+                select_tech_support: "الدعم التقني",
+                select_other: "أخرى",
+                select_shipping: "الشحن",
+                select_spare_parts: "قطع الغيار",
+                btn_send: "إرسال",
+                label_attachment: "   (الحد الأقصى 5 ميغابايت) .pdf،TXT،الملفات المقبولة: صورة",
+                btn_upload_folder: "رفع مجلد",
+                response_note: ".عادة ما نرد في أقل من 24 ساعة",
+                hours_title: "موقعنا",
+                hours_sub: "ساعات العمل:",
+                hours_weekdays: "الإثنين - الجمعة : 09:00 - 17:00",
+                hours_weekend: "السبت - الأحد : مغلق (صيانة الخوادم)",
+            }
+        };
+
+        let currentLang = localStorage.getItem('lang') || 'en';
+        const langBtn = document.getElementById('lang-btn');
+
+        function applyLanguage(lang) {
+            document.querySelectorAll('[data-key]').forEach(el => {
+                const key = el.getAttribute('data-key');
+                if (langData[lang][key]) {
+                    if (el.tagName === "INPUT" && el.type === "submit") {
+                        el.value = langData[lang][key];
+                    } else {
+                        el.innerText = langData[lang][key];
+                    }
+                }
+            });
+            if (lang === 'ar') {
+                document.body.classList.add('rtl-mode');
+            } else {
+                document.body.classList.remove('rtl-mode');
+            }
+            langBtn.innerText = langData[lang].lang_btn;
+        }
+
+        langBtn.addEventListener('click', () => {
+            currentLang = (currentLang === 'en') ? 'ar' : 'en';
+            localStorage.setItem('lang', currentLang);
+            applyLanguage(currentLang);
+        });
+        applyLanguage(currentLang)
+    </script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    <script>AOS.init();</script>
+    <script src="js/script.js"></script>
+</body>
+
+</html>
